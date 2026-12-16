@@ -1,0 +1,5481 @@
+date,country,revenue
+2023-01-01,United States,1130.67
+2023-01-02,United States,1057.11
+2023-01-03,United States,1445.08
+2023-01-04,United States,1511.72
+2023-01-05,United States,983.23
+2023-01-06,United States,979.28
+2023-01-07,United States,1101.44
+2023-01-08,United States,1074.61
+2023-01-09,United States,1234.27
+2023-01-10,United States,1218.35
+2023-01-11,United States,1537.37
+2023-01-12,United States,1436.75
+2023-01-13,United States,1197.31
+2023-01-14,United States,1260.3
+2023-01-15,United States,1207.06
+2023-01-16,United States,1134.84
+2023-01-17,United States,1449.87
+2023-01-18,United States,1258.66
+2023-01-19,United States,1485.51
+2023-01-20,United States,1207.33
+2023-01-21,United States,1109.74
+2023-01-22,United States,1072.8
+2023-01-23,United States,1482.84
+2023-01-24,United States,1392.4
+2023-01-25,United States,1378.4
+2023-01-26,United States,1314.67
+2023-01-27,United States,1319.66
+2023-01-28,United States,1209.63
+2023-01-29,United States,1251.71
+2023-01-30,United States,1388.09
+2023-01-31,United States,1819.8
+2023-02-01,United States,1410.21
+2023-02-02,United States,1314.11
+2023-02-03,United States,1141.48
+2023-02-04,United States,1268.86
+2023-02-05,United States,1380.45
+2023-02-06,United States,1326.73
+2023-02-07,United States,1326.4
+2023-02-08,United States,1360.79
+2023-02-09,United States,1537.33
+2023-02-10,United States,1402.92
+2023-02-11,United States,1281.14
+2023-02-12,United States,1138.47
+2023-02-13,United States,1406.74
+2023-02-14,United States,1521.52
+2023-02-15,United States,1576.12
+2023-02-16,United States,1601.42
+2023-02-17,United States,1344.34
+2023-02-18,United States,1321.77
+2023-02-19,United States,1267.15
+2023-02-20,United States,1438.24
+2023-02-21,United States,1638.99
+2023-02-22,United States,1286.39
+2023-02-23,United States,1414.85
+2023-02-24,United States,1253.27
+2023-02-25,United States,1144.59
+2023-02-26,United States,1232.45
+2023-02-27,United States,1661.83
+2023-02-28,United States,1383.58
+2023-03-01,United States,1762.97
+2023-03-02,United States,1189.24
+2023-03-03,United States,1290.86
+2023-03-04,United States,1279.32
+2023-03-05,United States,1380.5
+2023-03-06,United States,1547.14
+2023-03-07,United States,1710.2
+2023-03-08,United States,1530.09
+2023-03-09,United States,1422.64
+2023-03-10,United States,1498.88
+2023-03-11,United States,1238.46
+2023-03-12,United States,1103.09
+2023-03-13,United States,1243.38
+2023-03-14,United States,1402.08
+2023-03-15,United States,1707.3
+2023-03-16,United States,1545.16
+2023-03-17,United States,1483.8
+2023-03-18,United States,1212.19
+2023-03-19,United States,1337.45
+2023-03-20,United States,1558.53
+2023-03-21,United States,1528.18
+2023-03-22,United States,1710.96
+2023-03-23,United States,1407.52
+2023-03-24,United States,1318.59
+2023-03-25,United States,1226.24
+2023-03-26,United States,1130.31
+2023-03-27,United States,1542.35
+2023-03-28,United States,1504.97
+2023-03-29,United States,1631.86
+2023-03-30,United States,1624.0
+2023-03-31,United States,1458.19
+2023-04-01,United States,1392.7
+2023-04-02,United States,1308.36
+2023-04-03,United States,1387.26
+2023-04-04,United States,1583.71
+2023-04-05,United States,1302.51
+2023-04-06,United States,1271.33
+2023-04-07,United States,1166.31
+2023-04-08,United States,1136.93
+2023-04-09,United States,1388.98
+2023-04-10,United States,1303.65
+2023-04-11,United States,1527.08
+2023-04-12,United States,1888.01
+2023-04-13,United States,1472.41
+2023-04-14,United States,1508.26
+2023-04-15,United States,1145.83
+2023-04-16,United States,1291.23
+2023-04-17,United States,1293.93
+2023-04-18,United States,1531.86
+2023-04-19,United States,1794.3
+2023-04-20,United States,1216.41
+2023-04-21,United States,1453.91
+2023-04-22,United States,1323.2
+2023-04-23,United States,1225.38
+2023-04-24,United States,1202.62
+2023-04-25,United States,1604.3
+2023-04-26,United States,1519.9
+2023-04-27,United States,1570.14
+2023-04-28,United States,1378.78
+2023-04-29,United States,1525.88
+2023-04-30,United States,1274.58
+2023-05-01,United States,1269.06
+2023-05-02,United States,1614.93
+2023-05-03,United States,1655.31
+2023-05-04,United States,1764.85
+2023-05-05,United States,1502.51
+2023-05-06,United States,1325.06
+2023-05-07,United States,1531.12
+2023-05-08,United States,1230.71
+2023-05-09,United States,1447.76
+2023-05-10,United States,1421.44
+2023-05-11,United States,1433.89
+2023-05-12,United States,1129.87
+2023-05-13,United States,1354.91
+2023-05-14,United States,1255.69
+2023-05-15,United States,1170.61
+2023-05-16,United States,1363.26
+2023-05-17,United States,1642.37
+2023-05-18,United States,1638.09
+2023-05-19,United States,1659.64
+2023-05-20,United States,1680.36
+2023-05-21,United States,1338.91
+2023-05-22,United States,1238.2
+2023-05-23,United States,1141.59
+2023-05-24,United States,1613.93
+2023-05-25,United States,1326.63
+2023-05-26,United States,1256.12
+2023-05-27,United States,1138.79
+2023-05-28,United States,1237.56
+2023-05-29,United States,1563.71
+2023-05-30,United States,1541.86
+2023-05-31,United States,1512.84
+2023-06-01,United States,1269.36
+2023-06-02,United States,1041.34
+2023-06-03,United States,1140.66
+2023-06-04,United States,1232.4
+2023-06-05,United States,1655.54
+2023-06-06,United States,1513.87
+2023-06-07,United States,1697.76
+2023-06-08,United States,1341.59
+2023-06-09,United States,1100.43
+2023-06-10,United States,1054.09
+2023-06-11,United States,1114.3
+2023-06-12,United States,1686.83
+2023-06-13,United States,1321.61
+2023-06-14,United States,1643.77
+2023-06-15,United States,1251.16
+2023-06-16,United States,1402.13
+2023-06-17,United States,1225.93
+2023-06-18,United States,1176.94
+2023-06-19,United States,1313.82
+2023-06-20,United States,1327.23
+2023-06-21,United States,1545.62
+2023-06-22,United States,1302.94
+2023-06-23,United States,1056.35
+2023-06-24,United States,974.16
+2023-06-25,United States,1202.03
+2023-06-26,United States,1541.67
+2023-06-27,United States,1440.98
+2023-06-28,United States,1419.37
+2023-06-29,United States,1398.86
+2023-06-30,United States,1405.73
+2023-07-01,United States,1158.64
+2023-07-02,United States,1098.37
+2023-07-03,United States,1440.21
+2023-07-04,United States,1458.2
+2023-07-05,United States,1672.54
+2023-07-06,United States,1355.63
+2023-07-07,United States,1016.71
+2023-07-08,United States,925.32
+2023-07-09,United States,1357.39
+2023-07-10,United States,1504.6
+2023-07-11,United States,1330.56
+2023-07-12,United States,1321.08
+2023-07-13,United States,1528.68
+2023-07-14,United States,1013.32
+2023-07-15,United States,968.92
+2023-07-16,United States,1196.57
+2023-07-17,United States,1164.5
+2023-07-18,United States,1332.5
+2023-07-19,United States,1331.12
+2023-07-20,United States,1326.93
+2023-07-21,United States,1339.38
+2023-07-22,United States,1075.97
+2023-07-23,United States,1173.49
+2023-07-24,United States,903.86
+2023-07-25,United States,1300.02
+2023-07-26,United States,1196.97
+2023-07-27,United States,1067.95
+2023-07-28,United States,1005.6
+2023-07-29,United States,1002.39
+2023-07-30,United States,1186.27
+2023-07-31,United States,989.1
+2023-08-01,United States,1288.03
+2023-08-02,United States,1231.14
+2023-08-03,United States,1179.64
+2023-08-04,United States,1236.34
+2023-08-05,United States,1091.56
+2023-08-06,United States,1218.06
+2023-08-07,United States,1133.98
+2023-08-08,United States,1155.4
+2023-08-09,United States,1249.75
+2023-08-10,United States,1241.81
+2023-08-11,United States,1107.66
+2023-08-12,United States,876.84
+2023-08-13,United States,1043.28
+2023-08-14,United States,1167.45
+2023-08-15,United States,1614.79
+2023-08-16,United States,1548.21
+2023-08-17,United States,1065.99
+2023-08-18,United States,1030.93
+2023-08-19,United States,818.23
+2023-08-20,United States,944.43
+2023-08-21,United States,1161.85
+2023-08-22,United States,1398.9
+2023-08-23,United States,1136.57
+2023-08-24,United States,1079.01
+2023-08-25,United States,781.73
+2023-08-26,United States,960.07
+2023-08-27,United States,875.23
+2023-08-28,United States,1034.87
+2023-08-29,United States,1079.77
+2023-08-30,United States,1216.41
+2023-08-31,United States,912.96
+2023-09-01,United States,857.67
+2023-09-02,United States,1215.59
+2023-09-03,United States,838.93
+2023-09-04,United States,949.55
+2023-09-05,United States,1457.8
+2023-09-06,United States,1642.99
+2023-09-07,United States,984.98
+2023-09-08,United States,985.91
+2023-09-09,United States,999.15
+2023-09-10,United States,1188.12
+2023-09-11,United States,956.36
+2023-09-12,United States,1150.64
+2023-09-13,United States,1322.46
+2023-09-14,United States,1197.82
+2023-09-15,United States,978.74
+2023-09-16,United States,938.85
+2023-09-17,United States,817.16
+2023-09-18,United States,1048.51
+2023-09-19,United States,1142.34
+2023-09-20,United States,1238.12
+2023-09-21,United States,1058.57
+2023-09-22,United States,1079.4
+2023-09-23,United States,1067.03
+2023-09-24,United States,994.43
+2023-09-25,United States,1122.65
+2023-09-26,United States,1185.72
+2023-09-27,United States,1203.22
+2023-09-28,United States,1035.24
+2023-09-29,United States,1060.16
+2023-09-30,United States,940.52
+2023-10-01,United States,1222.25
+2023-10-02,United States,1282.01
+2023-10-03,United States,1234.72
+2023-10-04,United States,1095.26
+2023-10-05,United States,984.54
+2023-10-06,United States,1170.8
+2023-10-07,United States,984.97
+2023-10-08,United States,1037.15
+2023-10-09,United States,856.32
+2023-10-10,United States,1317.66
+2023-10-11,United States,1278.04
+2023-10-12,United States,990.39
+2023-10-13,United States,972.32
+2023-10-14,United States,991.55
+2023-10-15,United States,993.74
+2023-10-16,United States,1052.87
+2023-10-17,United States,1180.22
+2023-10-18,United States,1185.09
+2023-10-19,United States,1173.76
+2023-10-20,United States,1223.79
+2023-10-21,United States,671.51
+2023-10-22,United States,969.1
+2023-10-23,United States,1125.91
+2023-10-24,United States,1250.99
+2023-10-25,United States,1180.71
+2023-10-26,United States,920.33
+2023-10-27,United States,1094.17
+2023-10-28,United States,1186.21
+2023-10-29,United States,824.38
+2023-10-30,United States,1233.05
+2023-10-31,United States,1176.36
+2023-11-01,United States,1244.05
+2023-11-02,United States,1033.56
+2023-11-03,United States,1025.47
+2023-11-04,United States,1153.09
+2023-11-05,United States,1097.81
+2023-11-06,United States,1370.97
+2023-11-07,United States,1420.39
+2023-11-08,United States,1341.22
+2023-11-09,United States,1454.85
+2023-11-10,United States,1144.05
+2023-11-11,United States,1115.88
+2023-11-12,United States,1007.27
+2023-11-13,United States,1164.92
+2023-11-14,United States,1161.51
+2023-11-15,United States,1452.2
+2023-11-16,United States,1052.7
+2023-11-17,United States,1211.87
+2023-11-18,United States,1011.3
+2023-11-19,United States,1214.97
+2023-11-20,United States,1285.25
+2023-11-21,United States,1576.1
+2023-11-22,United States,1441.08
+2023-11-23,United States,1015.58
+2023-11-24,United States,1122.2
+2023-11-25,United States,908.42
+2023-11-26,United States,1020.56
+2023-11-27,United States,1423.18
+2023-11-28,United States,1423.07
+2023-11-29,United States,1240.7
+2023-11-30,United States,1124.03
+2023-12-01,United States,1161.34
+2023-12-02,United States,923.27
+2023-12-03,United States,1023.48
+2023-12-04,United States,1278.59
+2023-12-05,United States,1540.08
+2023-12-06,United States,1487.08
+2023-12-07,United States,949.58
+2023-12-08,United States,1227.29
+2023-12-09,United States,1116.25
+2023-12-10,United States,1196.19
+2023-12-11,United States,1506.61
+2023-12-12,United States,1042.08
+2023-12-13,United States,1318.51
+2023-12-14,United States,1436.4
+2023-12-15,United States,982.54
+2023-12-16,United States,1334.3
+2023-12-17,United States,1218.9
+2023-12-18,United States,1423.93
+2023-12-19,United States,1321.58
+2023-12-20,United States,1595.83
+2023-12-21,United States,1550.28
+2023-12-22,United States,1277.1
+2023-12-23,United States,1193.96
+2023-12-24,United States,1234.69
+2023-12-25,United States,1187.08
+2023-12-26,United States,1427.79
+2023-12-27,United States,1462.17
+2023-12-28,United States,1472.45
+2023-12-29,United States,1425.42
+2023-12-30,United States,1038.5
+2023-12-31,United States,1206.63
+2024-01-01,United States,1598.82
+2024-01-02,United States,1356.95
+2024-01-03,United States,1375.98
+2024-01-04,United States,1477.75
+2024-01-05,United States,1436.45
+2024-01-06,United States,1220.7
+2024-01-07,United States,1455.35
+2024-01-08,United States,1532.62
+2024-01-09,United States,1679.2
+2024-01-10,United States,1666.45
+2024-01-11,United States,1888.96
+2024-01-12,United States,1301.85
+2024-01-13,United States,947.43
+2024-01-14,United States,1531.35
+2024-01-15,United States,1343.53
+2024-01-16,United States,1580.1
+2024-01-17,United States,1849.08
+2024-01-18,United States,1219.49
+2024-01-19,United States,1159.6
+2024-01-20,United States,1030.01
+2024-01-21,United States,1187.38
+2024-01-22,United States,1529.35
+2024-01-23,United States,1694.02
+2024-01-24,United States,1686.48
+2024-01-25,United States,1280.59
+2024-01-26,United States,1007.16
+2024-01-27,United States,1310.24
+2024-01-28,United States,1263.88
+2024-01-29,United States,1564.35
+2024-01-30,United States,1763.24
+2024-01-31,United States,1692.93
+2024-02-01,United States,1716.27
+2024-02-02,United States,1460.05
+2024-02-03,United States,1411.6
+2024-02-04,United States,1250.13
+2024-02-05,United States,1478.37
+2024-02-06,United States,1696.07
+2024-02-07,United States,1863.38
+2024-02-08,United States,1526.07
+2024-02-09,United States,1537.27
+2024-02-10,United States,1307.88
+2024-02-11,United States,1370.16
+2024-02-12,United States,1690.3
+2024-02-13,United States,1282.33
+2024-02-14,United States,1456.7
+2024-02-15,United States,1338.83
+2024-02-16,United States,1058.74
+2024-02-17,United States,1261.08
+2024-02-18,United States,1538.83
+2024-02-19,United States,1507.94
+2024-02-20,United States,1751.94
+2024-02-21,United States,1980.0
+2024-02-22,United States,1915.91
+2024-02-23,United States,1479.56
+2024-02-24,United States,1618.57
+2024-02-25,United States,1447.44
+2024-02-26,United States,1423.67
+2024-02-27,United States,1610.59
+2024-02-28,United States,1458.93
+2024-02-29,United States,1495.46
+2024-03-01,United States,1445.78
+2024-03-02,United States,1545.41
+2024-03-03,United States,1747.91
+2024-03-04,United States,1335.63
+2024-03-05,United States,1836.73
+2024-03-06,United States,1569.81
+2024-03-07,United States,1788.29
+2024-03-08,United States,1502.51
+2024-03-09,United States,1111.02
+2024-03-10,United States,1626.06
+2024-03-11,United States,1499.18
+2024-03-12,United States,1656.89
+2024-03-13,United States,1577.55
+2024-03-14,United States,1572.57
+2024-03-15,United States,1618.31
+2024-03-16,United States,1402.71
+2024-03-17,United States,1532.54
+2024-03-18,United States,1699.27
+2024-03-19,United States,2065.45
+2024-03-20,United States,1747.23
+2024-03-21,United States,1413.23
+2024-03-22,United States,1747.12
+2024-03-23,United States,1386.28
+2024-03-24,United States,1680.85
+2024-03-25,United States,1712.37
+2024-03-26,United States,1763.46
+2024-03-27,United States,1907.17
+2024-03-28,United States,2128.83
+2024-03-29,United States,1942.45
+2024-03-30,United States,1461.03
+2024-03-31,United States,1516.08
+2024-04-01,United States,1854.04
+2024-04-02,United States,1614.17
+2024-04-03,United States,1908.24
+2024-04-04,United States,1723.15
+2024-04-05,United States,1616.28
+2024-04-06,United States,1305.91
+2024-04-07,United States,1205.08
+2024-04-08,United States,1234.49
+2024-04-09,United States,1556.32
+2024-04-10,United States,1734.18
+2024-04-11,United States,1667.44
+2024-04-12,United States,1918.79
+2024-04-13,United States,1642.31
+2024-04-14,United States,1315.76
+2024-04-15,United States,1709.41
+2024-04-16,United States,1706.57
+2024-04-17,United States,1768.95
+2024-04-18,United States,1762.53
+2024-04-19,United States,1668.1
+2024-04-20,United States,1386.72
+2024-04-21,United States,1671.89
+2024-04-22,United States,1411.01
+2024-04-23,United States,1788.59
+2024-04-24,United States,2392.26
+2024-04-25,United States,1762.37
+2024-04-26,United States,1811.03
+2024-04-27,United States,1453.99
+2024-04-28,United States,1577.37
+2024-04-29,United States,1614.65
+2024-04-30,United States,1740.17
+2024-05-01,United States,1642.75
+2024-05-02,United States,1793.15
+2024-05-03,United States,1377.81
+2024-05-04,United States,1541.91
+2024-05-05,United States,1654.19
+2024-05-06,United States,1684.07
+2024-05-07,United States,1701.68
+2024-05-08,United States,1895.08
+2024-05-09,United States,1627.8
+2024-05-10,United States,1691.73
+2024-05-11,United States,1103.85
+2024-05-12,United States,1391.37
+2024-05-13,United States,1215.81
+2024-05-14,United States,1431.61
+2024-05-15,United States,2069.84
+2024-05-16,United States,1852.29
+2024-05-17,United States,1374.66
+2024-05-18,United States,1146.86
+2024-05-19,United States,923.44
+2024-05-20,United States,1475.97
+2024-05-21,United States,2224.68
+2024-05-22,United States,1848.94
+2024-05-23,United States,1541.06
+2024-05-24,United States,1568.54
+2024-05-25,United States,1122.47
+2024-05-26,United States,1364.15
+2024-05-27,United States,1576.54
+2024-05-28,United States,1683.05
+2024-05-29,United States,1897.5
+2024-05-30,United States,1696.23
+2024-05-31,United States,1581.95
+2024-06-01,United States,1248.79
+2024-06-02,United States,1544.05
+2024-06-03,United States,1834.76
+2024-06-04,United States,1479.96
+2024-06-05,United States,1524.74
+2024-06-06,United States,1860.66
+2024-06-07,United States,1408.4
+2024-06-08,United States,1565.25
+2024-06-09,United States,1298.62
+2024-06-10,United States,1773.39
+2024-06-11,United States,1673.37
+2024-06-12,United States,1730.12
+2024-06-13,United States,1872.68
+2024-06-14,United States,1355.49
+2024-06-15,United States,1167.91
+2024-06-16,United States,1275.15
+2024-06-17,United States,1563.9
+2024-06-18,United States,1314.26
+2024-06-19,United States,1774.37
+2024-06-20,United States,1448.27
+2024-06-21,United States,1583.06
+2024-06-22,United States,921.25
+2024-06-23,United States,1198.11
+2024-06-24,United States,1161.34
+2024-06-25,United States,1430.8
+2024-06-26,United States,1665.55
+2024-06-27,United States,1486.59
+2024-06-28,United States,1323.6
+2024-06-29,United States,1243.86
+2024-06-30,United States,1329.4
+2024-07-01,United States,1255.25
+2024-07-02,United States,1689.8
+2024-07-03,United States,1712.33
+2024-07-04,United States,1558.62
+2024-07-05,United States,1427.92
+2024-07-06,United States,1287.54
+2024-07-07,United States,1583.03
+2024-07-08,United States,1385.42
+2024-07-09,United States,1470.77
+2024-07-10,United States,1414.34
+2024-07-11,United States,1279.49
+2024-07-12,United States,1116.15
+2024-07-13,United States,1088.76
+2024-07-14,United States,1236.58
+2024-07-15,United States,1427.42
+2024-07-16,United States,1506.04
+2024-07-17,United States,1384.21
+2024-07-18,United States,1586.21
+2024-07-19,United States,1400.36
+2024-07-20,United States,1171.87
+2024-07-21,United States,1126.87
+2024-07-22,United States,1434.03
+2024-07-23,United States,1500.71
+2024-07-24,United States,1234.82
+2024-07-25,United States,1392.33
+2024-07-26,United States,1301.02
+2024-07-27,United States,1045.25
+2024-07-28,United States,1226.55
+2024-07-29,United States,1089.41
+2024-07-30,United States,1670.63
+2024-07-31,United States,1685.95
+2024-08-01,United States,1335.73
+2024-08-02,United States,1291.87
+2024-08-03,United States,817.5
+2024-08-04,United States,1013.88
+2024-08-05,United States,1250.13
+2024-08-06,United States,1231.91
+2024-08-07,United States,1563.6
+2024-08-08,United States,1677.39
+2024-08-09,United States,1044.46
+2024-08-10,United States,1016.58
+2024-08-11,United States,1189.74
+2024-08-12,United States,1520.12
+2024-08-13,United States,1186.22
+2024-08-14,United States,1458.67
+2024-08-15,United States,1621.93
+2024-08-16,United States,959.45
+2024-08-17,United States,941.27
+2024-08-18,United States,1081.11
+2024-08-19,United States,1175.94
+2024-08-20,United States,1502.67
+2024-08-21,United States,1435.82
+2024-08-22,United States,1032.29
+2024-08-23,United States,1252.52
+2024-08-24,United States,1020.7
+2024-08-25,United States,1295.23
+2024-08-26,United States,1144.31
+2024-08-27,United States,1248.03
+2024-08-28,United States,1467.0
+2024-08-29,United States,1413.93
+2024-08-30,United States,1227.93
+2024-08-31,United States,864.56
+2024-09-01,United States,1182.26
+2024-09-02,United States,1071.88
+2024-09-03,United States,1374.47
+2024-09-04,United States,1130.33
+2024-09-05,United States,1351.03
+2024-09-06,United States,1042.31
+2024-09-07,United States,908.46
+2024-09-08,United States,1194.95
+2024-09-09,United States,1248.53
+2024-09-10,United States,1228.18
+2024-09-11,United States,1588.24
+2024-09-12,United States,1205.63
+2024-09-13,United States,1150.42
+2024-09-14,United States,1101.13
+2024-09-15,United States,1012.6
+2024-09-16,United States,1274.64
+2024-09-17,United States,1234.44
+2024-09-18,United States,1279.62
+2024-09-19,United States,1474.53
+2024-09-20,United States,998.9
+2024-09-21,United States,755.16
+2024-09-22,United States,1301.33
+2024-09-23,United States,1571.27
+2024-09-24,United States,1251.91
+2024-09-25,United States,1031.39
+2024-09-26,United States,1218.43
+2024-09-27,United States,1101.23
+2024-09-28,United States,1038.21
+2024-09-29,United States,944.81
+2024-09-30,United States,1287.44
+2024-10-01,United States,1399.98
+2024-10-02,United States,1104.22
+2024-10-03,United States,1374.25
+2024-10-04,United States,1424.51
+2024-10-05,United States,1087.29
+2024-10-06,United States,1049.69
+2024-10-07,United States,1187.5
+2024-10-08,United States,1420.09
+2024-10-09,United States,1070.9
+2024-10-10,United States,1299.33
+2024-10-11,United States,1095.34
+2024-10-12,United States,1309.18
+2024-10-13,United States,1077.88
+2024-10-14,United States,1459.71
+2024-10-15,United States,1155.58
+2024-10-16,United States,1457.93
+2024-10-17,United States,1333.74
+2024-10-18,United States,1038.12
+2024-10-19,United States,1104.2
+2024-10-20,United States,1272.92
+2024-10-21,United States,1180.5
+2024-10-22,United States,1072.43
+2024-10-23,United States,1373.57
+2024-10-24,United States,1158.09
+2024-10-25,United States,1124.14
+2024-10-26,United States,1083.33
+2024-10-27,United States,894.66
+2024-10-28,United States,1002.66
+2024-10-29,United States,1442.11
+2024-10-30,United States,1307.52
+2024-10-31,United States,911.48
+2024-11-01,United States,1300.96
+2024-11-02,United States,1146.3
+2024-11-03,United States,1043.93
+2024-11-04,United States,1063.31
+2024-11-05,United States,1523.51
+2024-11-06,United States,1476.8
+2024-11-07,United States,1720.92
+2024-11-08,United States,1269.8
+2024-11-09,United States,1181.45
+2024-11-10,United States,1138.29
+2024-11-11,United States,1411.16
+2024-11-12,United States,1515.26
+2024-11-13,United States,1660.09
+2024-11-14,United States,1277.87
+2024-11-15,United States,1167.31
+2024-11-16,United States,1084.4
+2024-11-17,United States,1296.49
+2024-11-18,United States,1546.13
+2024-11-19,United States,1358.49
+2024-11-20,United States,1397.4
+2024-11-21,United States,1443.45
+2024-11-22,United States,1220.06
+2024-11-23,United States,1308.8
+2024-11-24,United States,882.42
+2024-11-25,United States,1205.7
+2024-11-26,United States,1330.75
+2024-11-27,United States,1085.58
+2024-11-28,United States,1257.17
+2024-11-29,United States,1143.85
+2024-11-30,United States,1171.83
+2024-12-01,United States,1401.44
+2024-12-02,United States,1328.53
+2024-12-03,United States,1316.31
+2024-12-04,United States,1528.49
+2024-12-05,United States,1637.46
+2024-12-06,United States,1160.79
+2024-12-07,United States,1094.55
+2024-12-08,United States,1350.11
+2024-12-09,United States,1363.77
+2024-12-10,United States,1657.11
+2024-12-11,United States,1572.96
+2024-12-12,United States,1614.38
+2024-12-13,United States,1178.99
+2024-12-14,United States,1256.45
+2024-12-15,United States,1262.96
+2024-12-16,United States,1225.42
+2024-12-17,United States,1279.3
+2024-12-18,United States,1746.41
+2024-12-19,United States,1460.83
+2024-12-20,United States,1209.68
+2024-12-21,United States,1273.92
+2024-12-22,United States,1506.8
+2024-12-23,United States,1067.37
+2024-12-24,United States,1323.28
+2024-12-25,United States,1469.73
+2024-12-26,United States,1835.91
+2024-12-27,United States,1460.1
+2024-12-28,United States,1441.51
+2024-12-29,United States,1173.24
+2024-12-30,United States,1302.82
+2024-12-31,United States,1740.54
+2025-01-01,United States,1700.35
+2025-01-02,United States,1700.82
+2025-01-03,United States,1410.13
+2025-01-04,United States,1393.31
+2025-01-05,United States,1414.64
+2025-01-06,United States,1680.57
+2025-01-07,United States,1850.23
+2025-01-08,United States,1392.31
+2025-01-09,United States,1192.72
+2025-01-10,United States,1653.73
+2025-01-11,United States,1576.23
+2025-01-12,United States,1246.4
+2025-01-13,United States,1221.49
+2025-01-14,United States,1745.91
+2025-01-15,United States,1964.95
+2025-01-16,United States,2030.24
+2025-01-17,United States,1602.9
+2025-01-18,United States,1347.44
+2025-01-19,United States,1296.2
+2025-01-20,United States,1609.19
+2025-01-21,United States,1699.74
+2025-01-22,United States,1585.83
+2025-01-23,United States,2125.26
+2025-01-24,United States,1871.78
+2025-01-25,United States,1636.47
+2025-01-26,United States,1318.42
+2025-01-27,United States,1808.63
+2025-01-28,United States,1937.41
+2025-01-29,United States,1940.41
+2025-01-30,United States,2001.24
+2025-01-31,United States,1692.19
+2025-02-01,United States,1599.0
+2025-02-02,United States,1626.65
+2025-02-03,United States,1740.4
+2025-02-04,United States,1441.2
+2025-02-05,United States,1896.18
+2025-02-06,United States,1654.4
+2025-02-07,United States,1355.35
+2025-02-08,United States,1797.07
+2025-02-09,United States,1857.44
+2025-02-10,United States,1979.18
+2025-02-11,United States,1922.83
+2025-02-12,United States,2219.17
+2025-02-13,United States,1805.41
+2025-02-14,United States,1667.66
+2025-02-15,United States,1320.47
+2025-02-16,United States,1637.68
+2025-02-17,United States,1741.29
+2025-02-18,United States,1598.73
+2025-02-19,United States,1927.19
+2025-02-20,United States,1812.6
+2025-02-21,United States,2008.66
+2025-02-22,United States,1707.58
+2025-02-23,United States,1587.78
+2025-02-24,United States,1805.39
+2025-02-25,United States,1931.23
+2025-02-26,United States,1917.41
+2025-02-27,United States,1613.42
+2025-02-28,United States,1643.27
+2025-03-01,United States,1421.77
+2025-03-02,United States,1364.34
+2025-03-03,United States,1883.02
+2025-03-04,United States,2034.89
+2025-03-05,United States,1561.6
+2025-03-06,United States,1847.39
+2025-03-07,United States,1893.95
+2025-03-08,United States,1778.68
+2025-03-09,United States,1821.3
+2025-03-10,United States,1800.24
+2025-03-11,United States,1763.43
+2025-03-12,United States,1745.49
+2025-03-13,United States,1970.22
+2025-03-14,United States,1784.29
+2025-03-15,United States,1837.27
+2025-03-16,United States,1850.66
+2025-03-17,United States,1777.25
+2025-03-18,United States,1681.98
+2025-03-19,United States,1943.49
+2025-03-20,United States,1954.68
+2025-03-21,United States,1676.19
+2025-03-22,United States,1490.35
+2025-03-23,United States,1694.51
+2025-03-24,United States,1706.26
+2025-03-25,United States,1837.91
+2025-03-26,United States,2106.91
+2025-03-27,United States,1821.64
+2025-03-28,United States,1775.91
+2025-03-29,United States,1660.63
+2025-03-30,United States,1425.06
+2025-03-31,United States,1717.08
+2025-04-01,United States,2337.92
+2025-04-02,United States,1752.67
+2025-04-03,United States,1431.37
+2025-04-04,United States,1342.79
+2025-04-05,United States,1616.51
+2025-04-06,United States,1659.42
+2025-04-07,United States,1798.78
+2025-04-08,United States,2286.47
+2025-04-09,United States,1384.24
+2025-04-10,United States,2010.41
+2025-04-11,United States,2052.98
+2025-04-12,United States,1392.36
+2025-04-13,United States,1576.86
+2025-04-14,United States,1658.03
+2025-04-15,United States,1779.18
+2025-04-16,United States,1954.9
+2025-04-17,United States,2243.63
+2025-04-18,United States,2105.49
+2025-04-19,United States,1541.42
+2025-04-20,United States,2024.04
+2025-04-21,United States,1824.68
+2025-04-22,United States,2404.09
+2025-04-23,United States,2004.14
+2025-04-24,United States,1937.66
+2025-04-25,United States,1792.85
+2025-04-26,United States,2208.41
+2025-04-27,United States,1806.61
+2025-04-28,United States,1653.88
+2025-04-29,United States,2204.63
+2025-04-30,United States,1927.37
+2025-05-01,United States,1784.39
+2025-05-02,United States,1892.4
+2025-05-03,United States,1593.66
+2025-05-04,United States,1681.95
+2025-05-05,United States,1796.93
+2025-05-06,United States,2038.98
+2025-05-07,United States,2100.74
+2025-05-08,United States,1443.15
+2025-05-09,United States,1827.12
+2025-05-10,United States,1388.29
+2025-05-11,United States,1333.61
+2025-05-12,United States,1764.65
+2025-05-13,United States,1960.47
+2025-05-14,United States,1814.28
+2025-05-15,United States,2046.58
+2025-05-16,United States,1404.46
+2025-05-17,United States,1480.82
+2025-05-18,United States,1483.05
+2025-05-19,United States,1747.27
+2025-05-20,United States,1982.75
+2025-05-21,United States,1719.13
+2025-05-22,United States,1998.4
+2025-05-23,United States,1666.02
+2025-05-24,United States,1188.3
+2025-05-25,United States,1204.53
+2025-05-26,United States,1731.64
+2025-05-27,United States,1842.89
+2025-05-28,United States,1905.31
+2025-05-29,United States,1807.25
+2025-05-30,United States,1674.55
+2025-05-31,United States,1687.84
+2025-06-01,United States,1344.98
+2025-06-02,United States,1468.48
+2025-06-03,United States,1620.27
+2025-06-04,United States,1966.04
+2025-06-05,United States,2052.37
+2025-06-06,United States,1522.07
+2025-06-07,United States,1043.89
+2025-06-08,United States,1214.93
+2025-06-09,United States,1513.22
+2025-06-10,United States,1711.79
+2025-06-11,United States,1777.26
+2025-06-12,United States,1763.99
+2025-06-13,United States,1519.08
+2025-06-14,United States,1650.96
+2025-06-15,United States,1379.2
+2025-06-16,United States,1481.15
+2025-06-17,United States,1906.01
+2025-06-18,United States,1497.51
+2025-06-19,United States,1805.2
+2025-06-20,United States,1568.81
+2025-06-21,United States,1414.27
+2025-06-22,United States,1754.4
+2025-06-23,United States,1500.63
+2025-06-24,United States,2206.4
+2025-06-25,United States,1752.83
+2025-06-26,United States,1432.87
+2025-06-27,United States,1533.23
+2025-06-28,United States,1229.98
+2025-06-29,United States,1315.02
+2025-06-30,United States,1666.36
+2025-07-01,United States,1850.58
+2025-07-02,United States,1634.76
+2025-07-03,United States,1855.85
+2025-07-04,United States,1697.84
+2025-07-05,United States,1623.37
+2025-07-06,United States,1507.0
+2025-07-07,United States,1814.31
+2025-07-08,United States,1316.78
+2025-07-09,United States,1665.58
+2025-07-10,United States,1457.1
+2025-07-11,United States,1482.01
+2025-07-12,United States,1264.06
+2025-07-13,United States,1361.03
+2025-07-14,United States,1873.23
+2025-07-15,United States,1632.7
+2025-07-16,United States,1781.33
+2025-07-17,United States,1549.41
+2025-07-18,United States,1444.97
+2025-07-19,United States,1331.03
+2025-07-20,United States,1434.3
+2025-07-21,United States,1707.16
+2025-07-22,United States,1956.53
+2025-07-23,United States,1725.29
+2025-07-24,United States,1672.91
+2025-07-25,United States,1209.92
+2025-07-26,United States,1290.24
+2025-07-27,United States,1485.07
+2025-07-28,United States,1621.2
+2025-07-29,United States,1642.64
+2025-07-30,United States,1804.97
+2025-07-31,United States,1622.69
+2025-08-01,United States,1575.39
+2025-08-02,United States,1323.73
+2025-08-03,United States,1253.51
+2025-08-04,United States,1499.25
+2025-08-05,United States,1019.35
+2025-08-06,United States,1675.02
+2025-08-07,United States,845.82
+2025-08-08,United States,1072.52
+2025-08-09,United States,1324.52
+2025-08-10,United States,1359.9
+2025-08-11,United States,1218.39
+2025-08-12,United States,1412.98
+2025-08-13,United States,1832.86
+2025-08-14,United States,1393.12
+2025-08-15,United States,1687.41
+2025-08-16,United States,1235.4
+2025-08-17,United States,1327.23
+2025-08-18,United States,1663.52
+2025-08-19,United States,1544.53
+2025-08-20,United States,1363.16
+2025-08-21,United States,1437.26
+2025-08-22,United States,1304.01
+2025-08-23,United States,1018.09
+2025-08-24,United States,1208.7
+2025-08-25,United States,1251.14
+2025-08-26,United States,1665.85
+2025-08-27,United States,1534.85
+2025-08-28,United States,1388.34
+2025-08-29,United States,1276.17
+2025-08-30,United States,1234.28
+2025-08-31,United States,1322.8
+2025-09-01,United States,1194.22
+2025-09-02,United States,1296.83
+2025-09-03,United States,1711.58
+2025-09-04,United States,1351.06
+2025-09-05,United States,1061.51
+2025-09-06,United States,1253.17
+2025-09-07,United States,1287.31
+2025-09-08,United States,1097.25
+2025-09-09,United States,1509.03
+2025-09-10,United States,1630.31
+2025-09-11,United States,1472.89
+2025-09-12,United States,1365.04
+2025-09-13,United States,981.86
+2025-09-14,United States,1258.91
+2025-09-15,United States,1286.64
+2025-09-16,United States,1374.78
+2025-09-17,United States,1644.83
+2025-09-18,United States,1650.7
+2025-09-19,United States,1534.25
+2025-09-20,United States,1360.85
+2025-09-21,United States,1189.87
+2025-09-22,United States,1386.41
+2025-09-23,United States,1588.33
+2025-09-24,United States,1506.57
+2025-09-25,United States,1420.38
+2025-09-26,United States,1384.45
+2025-09-27,United States,1165.23
+2025-09-28,United States,1099.02
+2025-09-29,United States,1263.14
+2025-09-30,United States,1564.82
+2025-10-01,United States,1485.88
+2025-10-02,United States,1456.56
+2025-10-03,United States,1362.79
+2025-10-04,United States,1122.6
+2025-10-05,United States,1316.44
+2025-10-06,United States,1393.19
+2025-10-07,United States,1242.41
+2025-10-08,United States,1748.41
+2025-10-09,United States,1320.45
+2025-10-10,United States,1015.23
+2025-10-11,United States,1032.99
+2025-10-12,United States,1064.59
+2025-10-13,United States,1348.58
+2025-10-14,United States,1419.26
+2025-10-15,United States,1439.62
+2025-10-16,United States,1519.95
+2025-10-17,United States,1328.36
+2025-10-18,United States,1235.6
+2025-10-19,United States,1283.53
+2025-10-20,United States,1451.91
+2025-10-21,United States,1106.37
+2025-10-22,United States,1448.47
+2025-10-23,United States,1055.11
+2025-10-24,United States,1295.25
+2025-10-25,United States,1202.74
+2025-10-26,United States,1392.4
+2025-10-27,United States,1562.71
+2025-10-28,United States,1535.4
+2025-10-29,United States,1441.57
+2025-10-30,United States,1531.66
+2025-10-31,United States,1224.01
+2025-11-01,United States,1219.65
+2025-11-02,United States,1403.01
+2025-11-03,United States,1294.62
+2025-11-04,United States,1668.14
+2025-11-05,United States,1683.42
+2025-11-06,United States,1301.41
+2025-11-07,United States,1482.64
+2025-11-08,United States,1343.5
+2025-11-09,United States,1290.88
+2025-11-10,United States,1281.8
+2025-11-11,United States,1387.67
+2025-11-12,United States,1481.89
+2025-11-13,United States,1593.37
+2025-11-14,United States,1196.54
+2025-11-15,United States,1328.67
+2025-11-16,United States,1105.52
+2025-11-17,United States,1402.41
+2025-11-18,United States,1597.7
+2025-11-19,United States,2088.85
+2025-11-20,United States,1273.39
+2025-11-21,United States,1622.09
+2025-11-22,United States,1311.12
+2025-11-23,United States,1391.14
+2025-11-24,United States,1488.25
+2025-11-25,United States,1695.91
+2025-11-26,United States,1618.75
+2025-11-27,United States,1830.0
+2025-11-28,United States,1331.17
+2025-11-29,United States,1494.79
+2025-11-30,United States,1250.06
+2025-12-01,United States,1489.03
+2025-12-02,United States,1434.16
+2025-12-03,United States,1778.26
+2025-12-04,United States,1869.66
+2025-12-05,United States,1426.97
+2025-12-06,United States,1314.31
+2025-12-07,United States,1200.62
+2025-12-08,United States,1492.35
+2025-12-09,United States,1362.25
+2025-12-10,United States,1536.55
+2025-12-11,United States,1675.11
+2025-12-12,United States,1707.62
+2025-12-13,United States,1842.44
+2025-12-14,United States,1319.0
+2025-12-15,United States,1841.67
+2025-12-16,United States,1774.74
+2025-12-17,United States,1734.75
+2025-12-18,United States,1756.47
+2025-12-19,United States,1520.85
+2025-12-20,United States,1429.72
+2025-12-21,United States,1381.79
+2025-12-22,United States,1338.96
+2025-12-23,United States,1438.73
+2025-12-24,United States,1951.2
+2025-12-25,United States,1653.21
+2025-12-26,United States,1435.39
+2025-12-27,United States,1446.45
+2025-12-28,United States,1629.84
+2025-12-29,United States,1683.16
+2025-12-30,United States,1665.8
+2025-12-31,United States,2125.29
+2023-01-01,United Kingdom,821.74
+2023-01-02,United Kingdom,810.37
+2023-01-03,United Kingdom,937.71
+2023-01-04,United Kingdom,988.54
+2023-01-05,United Kingdom,923.33
+2023-01-06,United Kingdom,789.24
+2023-01-07,United Kingdom,736.37
+2023-01-08,United Kingdom,751.55
+2023-01-09,United Kingdom,680.14
+2023-01-10,United Kingdom,931.9
+2023-01-11,United Kingdom,737.44
+2023-01-12,United Kingdom,752.9
+2023-01-13,United Kingdom,870.02
+2023-01-14,United Kingdom,773.97
+2023-01-15,United Kingdom,853.06
+2023-01-16,United Kingdom,775.24
+2023-01-17,United Kingdom,757.75
+2023-01-18,United Kingdom,874.81
+2023-01-19,United Kingdom,861.53
+2023-01-20,United Kingdom,776.54
+2023-01-21,United Kingdom,816.56
+2023-01-22,United Kingdom,707.82
+2023-01-23,United Kingdom,853.58
+2023-01-24,United Kingdom,791.92
+2023-01-25,United Kingdom,970.02
+2023-01-26,United Kingdom,869.68
+2023-01-27,United Kingdom,714.92
+2023-01-28,United Kingdom,713.15
+2023-01-29,United Kingdom,738.64
+2023-01-30,United Kingdom,808.81
+2023-01-31,United Kingdom,1111.79
+2023-02-01,United Kingdom,927.83
+2023-02-02,United Kingdom,860.82
+2023-02-03,United Kingdom,599.52
+2023-02-04,United Kingdom,668.0
+2023-02-05,United Kingdom,745.66
+2023-02-06,United Kingdom,781.8
+2023-02-07,United Kingdom,1089.14
+2023-02-08,United Kingdom,937.53
+2023-02-09,United Kingdom,1042.77
+2023-02-10,United Kingdom,821.8
+2023-02-11,United Kingdom,765.14
+2023-02-12,United Kingdom,775.26
+2023-02-13,United Kingdom,867.18
+2023-02-14,United Kingdom,1146.33
+2023-02-15,United Kingdom,701.93
+2023-02-16,United Kingdom,697.67
+2023-02-17,United Kingdom,775.12
+2023-02-18,United Kingdom,775.41
+2023-02-19,United Kingdom,862.0
+2023-02-20,United Kingdom,930.32
+2023-02-21,United Kingdom,920.43
+2023-02-22,United Kingdom,1108.1
+2023-02-23,United Kingdom,1047.01
+2023-02-24,United Kingdom,859.8
+2023-02-25,United Kingdom,875.79
+2023-02-26,United Kingdom,833.61
+2023-02-27,United Kingdom,832.27
+2023-02-28,United Kingdom,1059.75
+2023-03-01,United Kingdom,1013.6
+2023-03-02,United Kingdom,943.93
+2023-03-03,United Kingdom,1002.33
+2023-03-04,United Kingdom,560.99
+2023-03-05,United Kingdom,677.89
+2023-03-06,United Kingdom,774.2
+2023-03-07,United Kingdom,945.86
+2023-03-08,United Kingdom,980.48
+2023-03-09,United Kingdom,781.38
+2023-03-10,United Kingdom,758.93
+2023-03-11,United Kingdom,719.86
+2023-03-12,United Kingdom,1068.15
+2023-03-13,United Kingdom,1108.48
+2023-03-14,United Kingdom,948.79
+2023-03-15,United Kingdom,975.89
+2023-03-16,United Kingdom,829.47
+2023-03-17,United Kingdom,669.12
+2023-03-18,United Kingdom,797.86
+2023-03-19,United Kingdom,731.71
+2023-03-20,United Kingdom,908.79
+2023-03-21,United Kingdom,812.14
+2023-03-22,United Kingdom,933.37
+2023-03-23,United Kingdom,985.62
+2023-03-24,United Kingdom,911.51
+2023-03-25,United Kingdom,854.68
+2023-03-26,United Kingdom,703.36
+2023-03-27,United Kingdom,1017.55
+2023-03-28,United Kingdom,913.05
+2023-03-29,United Kingdom,1110.34
+2023-03-30,United Kingdom,971.19
+2023-03-31,United Kingdom,731.78
+2023-04-01,United Kingdom,785.83
+2023-04-02,United Kingdom,875.3
+2023-04-03,United Kingdom,993.7
+2023-04-04,United Kingdom,995.57
+2023-04-05,United Kingdom,1224.49
+2023-04-06,United Kingdom,1092.18
+2023-04-07,United Kingdom,850.99
+2023-04-08,United Kingdom,891.57
+2023-04-09,United Kingdom,1034.21
+2023-04-10,United Kingdom,1144.22
+2023-04-11,United Kingdom,863.83
+2023-04-12,United Kingdom,919.45
+2023-04-13,United Kingdom,1147.76
+2023-04-14,United Kingdom,766.12
+2023-04-15,United Kingdom,687.55
+2023-04-16,United Kingdom,789.53
+2023-04-17,United Kingdom,971.58
+2023-04-18,United Kingdom,998.89
+2023-04-19,United Kingdom,951.71
+2023-04-20,United Kingdom,893.21
+2023-04-21,United Kingdom,800.38
+2023-04-22,United Kingdom,728.79
+2023-04-23,United Kingdom,1064.46
+2023-04-24,United Kingdom,954.48
+2023-04-25,United Kingdom,1114.53
+2023-04-26,United Kingdom,967.59
+2023-04-27,United Kingdom,945.83
+2023-04-28,United Kingdom,796.37
+2023-04-29,United Kingdom,552.65
+2023-04-30,United Kingdom,693.67
+2023-05-01,United Kingdom,717.19
+2023-05-02,United Kingdom,730.94
+2023-05-03,United Kingdom,874.89
+2023-05-04,United Kingdom,1113.79
+2023-05-05,United Kingdom,860.3
+2023-05-06,United Kingdom,929.37
+2023-05-07,United Kingdom,865.55
+2023-05-08,United Kingdom,994.51
+2023-05-09,United Kingdom,885.79
+2023-05-10,United Kingdom,1076.55
+2023-05-11,United Kingdom,1036.0
+2023-05-12,United Kingdom,797.88
+2023-05-13,United Kingdom,850.88
+2023-05-14,United Kingdom,872.57
+2023-05-15,United Kingdom,840.91
+2023-05-16,United Kingdom,850.75
+2023-05-17,United Kingdom,860.01
+2023-05-18,United Kingdom,952.43
+2023-05-19,United Kingdom,881.21
+2023-05-20,United Kingdom,713.53
+2023-05-21,United Kingdom,810.38
+2023-05-22,United Kingdom,950.78
+2023-05-23,United Kingdom,1043.66
+2023-05-24,United Kingdom,1174.77
+2023-05-25,United Kingdom,1073.69
+2023-05-26,United Kingdom,736.67
+2023-05-27,United Kingdom,935.67
+2023-05-28,United Kingdom,746.46
+2023-05-29,United Kingdom,988.12
+2023-05-30,United Kingdom,966.27
+2023-05-31,United Kingdom,928.42
+2023-06-01,United Kingdom,718.88
+2023-06-02,United Kingdom,808.39
+2023-06-03,United Kingdom,623.63
+2023-06-04,United Kingdom,876.78
+2023-06-05,United Kingdom,1022.44
+2023-06-06,United Kingdom,853.75
+2023-06-07,United Kingdom,996.68
+2023-06-08,United Kingdom,825.15
+2023-06-09,United Kingdom,751.19
+2023-06-10,United Kingdom,825.21
+2023-06-11,United Kingdom,769.42
+2023-06-12,United Kingdom,1028.62
+2023-06-13,United Kingdom,874.81
+2023-06-14,United Kingdom,1059.31
+2023-06-15,United Kingdom,899.08
+2023-06-16,United Kingdom,875.0
+2023-06-17,United Kingdom,702.32
+2023-06-18,United Kingdom,755.16
+2023-06-19,United Kingdom,824.59
+2023-06-20,United Kingdom,820.73
+2023-06-21,United Kingdom,1002.98
+2023-06-22,United Kingdom,940.96
+2023-06-23,United Kingdom,840.25
+2023-06-24,United Kingdom,863.12
+2023-06-25,United Kingdom,875.56
+2023-06-26,United Kingdom,783.91
+2023-06-27,United Kingdom,935.52
+2023-06-28,United Kingdom,843.68
+2023-06-29,United Kingdom,858.97
+2023-06-30,United Kingdom,714.28
+2023-07-01,United Kingdom,853.98
+2023-07-02,United Kingdom,763.65
+2023-07-03,United Kingdom,784.17
+2023-07-04,United Kingdom,1004.14
+2023-07-05,United Kingdom,661.46
+2023-07-06,United Kingdom,637.05
+2023-07-07,United Kingdom,826.91
+2023-07-08,United Kingdom,706.24
+2023-07-09,United Kingdom,739.1
+2023-07-10,United Kingdom,663.92
+2023-07-11,United Kingdom,858.84
+2023-07-12,United Kingdom,1087.86
+2023-07-13,United Kingdom,905.18
+2023-07-14,United Kingdom,755.16
+2023-07-15,United Kingdom,651.24
+2023-07-16,United Kingdom,670.21
+2023-07-17,United Kingdom,576.37
+2023-07-18,United Kingdom,870.54
+2023-07-19,United Kingdom,947.16
+2023-07-20,United Kingdom,654.96
+2023-07-21,United Kingdom,668.1
+2023-07-22,United Kingdom,580.49
+2023-07-23,United Kingdom,609.98
+2023-07-24,United Kingdom,764.1
+2023-07-25,United Kingdom,621.03
+2023-07-26,United Kingdom,905.59
+2023-07-27,United Kingdom,863.91
+2023-07-28,United Kingdom,690.45
+2023-07-29,United Kingdom,464.48
+2023-07-30,United Kingdom,595.97
+2023-07-31,United Kingdom,855.24
+2023-08-01,United Kingdom,541.82
+2023-08-02,United Kingdom,793.3
+2023-08-03,United Kingdom,667.56
+2023-08-04,United Kingdom,766.39
+2023-08-05,United Kingdom,596.78
+2023-08-06,United Kingdom,696.98
+2023-08-07,United Kingdom,781.4
+2023-08-08,United Kingdom,974.36
+2023-08-09,United Kingdom,793.55
+2023-08-10,United Kingdom,798.73
+2023-08-11,United Kingdom,564.54
+2023-08-12,United Kingdom,729.6
+2023-08-13,United Kingdom,593.99
+2023-08-14,United Kingdom,671.25
+2023-08-15,United Kingdom,783.33
+2023-08-16,United Kingdom,650.2
+2023-08-17,United Kingdom,772.78
+2023-08-18,United Kingdom,754.75
+2023-08-19,United Kingdom,650.7
+2023-08-20,United Kingdom,521.02
+2023-08-21,United Kingdom,698.46
+2023-08-22,United Kingdom,842.89
+2023-08-23,United Kingdom,611.07
+2023-08-24,United Kingdom,645.94
+2023-08-25,United Kingdom,737.1
+2023-08-26,United Kingdom,640.25
+2023-08-27,United Kingdom,666.71
+2023-08-28,United Kingdom,856.06
+2023-08-29,United Kingdom,807.25
+2023-08-30,United Kingdom,840.73
+2023-08-31,United Kingdom,971.14
+2023-09-01,United Kingdom,642.33
+2023-09-02,United Kingdom,554.49
+2023-09-03,United Kingdom,660.66
+2023-09-04,United Kingdom,729.01
+2023-09-05,United Kingdom,708.7
+2023-09-06,United Kingdom,675.99
+2023-09-07,United Kingdom,927.06
+2023-09-08,United Kingdom,678.9
+2023-09-09,United Kingdom,554.46
+2023-09-10,United Kingdom,691.69
+2023-09-11,United Kingdom,678.06
+2023-09-12,United Kingdom,728.05
+2023-09-13,United Kingdom,817.79
+2023-09-14,United Kingdom,609.23
+2023-09-15,United Kingdom,676.64
+2023-09-16,United Kingdom,743.03
+2023-09-17,United Kingdom,654.46
+2023-09-18,United Kingdom,652.73
+2023-09-19,United Kingdom,701.89
+2023-09-20,United Kingdom,725.32
+2023-09-21,United Kingdom,696.4
+2023-09-22,United Kingdom,617.68
+2023-09-23,United Kingdom,668.81
+2023-09-24,United Kingdom,489.68
+2023-09-25,United Kingdom,752.79
+2023-09-26,United Kingdom,712.2
+2023-09-27,United Kingdom,796.5
+2023-09-28,United Kingdom,620.73
+2023-09-29,United Kingdom,750.0
+2023-09-30,United Kingdom,692.78
+2023-10-01,United Kingdom,689.93
+2023-10-02,United Kingdom,558.84
+2023-10-03,United Kingdom,821.74
+2023-10-04,United Kingdom,800.68
+2023-10-05,United Kingdom,580.98
+2023-10-06,United Kingdom,646.88
+2023-10-07,United Kingdom,631.2
+2023-10-08,United Kingdom,662.52
+2023-10-09,United Kingdom,700.53
+2023-10-10,United Kingdom,777.19
+2023-10-11,United Kingdom,903.3
+2023-10-12,United Kingdom,830.15
+2023-10-13,United Kingdom,428.17
+2023-10-14,United Kingdom,585.53
+2023-10-15,United Kingdom,613.07
+2023-10-16,United Kingdom,545.75
+2023-10-17,United Kingdom,765.42
+2023-10-18,United Kingdom,889.94
+2023-10-19,United Kingdom,634.83
+2023-10-20,United Kingdom,685.34
+2023-10-21,United Kingdom,547.04
+2023-10-22,United Kingdom,580.78
+2023-10-23,United Kingdom,822.08
+2023-10-24,United Kingdom,715.3
+2023-10-25,United Kingdom,826.13
+2023-10-26,United Kingdom,572.73
+2023-10-27,United Kingdom,815.73
+2023-10-28,United Kingdom,667.28
+2023-10-29,United Kingdom,625.87
+2023-10-30,United Kingdom,756.45
+2023-10-31,United Kingdom,644.39
+2023-11-01,United Kingdom,906.38
+2023-11-02,United Kingdom,720.13
+2023-11-03,United Kingdom,660.05
+2023-11-04,United Kingdom,594.46
+2023-11-05,United Kingdom,604.56
+2023-11-06,United Kingdom,778.77
+2023-11-07,United Kingdom,812.42
+2023-11-08,United Kingdom,870.03
+2023-11-09,United Kingdom,761.15
+2023-11-10,United Kingdom,730.7
+2023-11-11,United Kingdom,610.54
+2023-11-12,United Kingdom,838.47
+2023-11-13,United Kingdom,594.22
+2023-11-14,United Kingdom,924.29
+2023-11-15,United Kingdom,957.05
+2023-11-16,United Kingdom,697.1
+2023-11-17,United Kingdom,889.35
+2023-11-18,United Kingdom,733.79
+2023-11-19,United Kingdom,753.28
+2023-11-20,United Kingdom,749.22
+2023-11-21,United Kingdom,797.86
+2023-11-22,United Kingdom,818.02
+2023-11-23,United Kingdom,829.9
+2023-11-24,United Kingdom,836.96
+2023-11-25,United Kingdom,684.06
+2023-11-26,United Kingdom,613.84
+2023-11-27,United Kingdom,838.47
+2023-11-28,United Kingdom,929.77
+2023-11-29,United Kingdom,925.09
+2023-11-30,United Kingdom,882.98
+2023-12-01,United Kingdom,708.82
+2023-12-02,United Kingdom,608.36
+2023-12-03,United Kingdom,631.53
+2023-12-04,United Kingdom,627.36
+2023-12-05,United Kingdom,880.98
+2023-12-06,United Kingdom,868.91
+2023-12-07,United Kingdom,785.67
+2023-12-08,United Kingdom,483.93
+2023-12-09,United Kingdom,595.99
+2023-12-10,United Kingdom,818.82
+2023-12-11,United Kingdom,735.45
+2023-12-12,United Kingdom,915.11
+2023-12-13,United Kingdom,748.82
+2023-12-14,United Kingdom,996.14
+2023-12-15,United Kingdom,754.77
+2023-12-16,United Kingdom,742.89
+2023-12-17,United Kingdom,945.62
+2023-12-18,United Kingdom,967.63
+2023-12-19,United Kingdom,865.51
+2023-12-20,United Kingdom,855.23
+2023-12-21,United Kingdom,836.27
+2023-12-22,United Kingdom,834.99
+2023-12-23,United Kingdom,726.2
+2023-12-24,United Kingdom,721.48
+2023-12-25,United Kingdom,986.37
+2023-12-26,United Kingdom,907.95
+2023-12-27,United Kingdom,1203.62
+2023-12-28,United Kingdom,901.25
+2023-12-29,United Kingdom,978.74
+2023-12-30,United Kingdom,785.73
+2023-12-31,United Kingdom,865.49
+2024-01-01,United Kingdom,784.99
+2024-01-02,United Kingdom,846.93
+2024-01-03,United Kingdom,1020.19
+2024-01-04,United Kingdom,1022.12
+2024-01-05,United Kingdom,830.04
+2024-01-06,United Kingdom,652.87
+2024-01-07,United Kingdom,665.19
+2024-01-08,United Kingdom,729.43
+2024-01-09,United Kingdom,761.03
+2024-01-10,United Kingdom,1002.62
+2024-01-11,United Kingdom,1061.39
+2024-01-12,United Kingdom,843.95
+2024-01-13,United Kingdom,575.68
+2024-01-14,United Kingdom,794.67
+2024-01-15,United Kingdom,882.76
+2024-01-16,United Kingdom,1236.43
+2024-01-17,United Kingdom,835.08
+2024-01-18,United Kingdom,911.36
+2024-01-19,United Kingdom,1041.13
+2024-01-20,United Kingdom,851.1
+2024-01-21,United Kingdom,887.41
+2024-01-22,United Kingdom,932.7
+2024-01-23,United Kingdom,1049.35
+2024-01-24,United Kingdom,1130.3
+2024-01-25,United Kingdom,881.74
+2024-01-26,United Kingdom,975.5
+2024-01-27,United Kingdom,688.6
+2024-01-28,United Kingdom,881.93
+2024-01-29,United Kingdom,959.13
+2024-01-30,United Kingdom,953.79
+2024-01-31,United Kingdom,1051.82
+2024-02-01,United Kingdom,921.7
+2024-02-02,United Kingdom,784.21
+2024-02-03,United Kingdom,804.88
+2024-02-04,United Kingdom,750.31
+2024-02-05,United Kingdom,993.99
+2024-02-06,United Kingdom,904.57
+2024-02-07,United Kingdom,1166.14
+2024-02-08,United Kingdom,870.62
+2024-02-09,United Kingdom,854.03
+2024-02-10,United Kingdom,791.49
+2024-02-11,United Kingdom,1020.15
+2024-02-12,United Kingdom,1012.2
+2024-02-13,United Kingdom,1040.31
+2024-02-14,United Kingdom,1157.93
+2024-02-15,United Kingdom,770.57
+2024-02-16,United Kingdom,926.53
+2024-02-17,United Kingdom,1077.86
+2024-02-18,United Kingdom,908.38
+2024-02-19,United Kingdom,996.89
+2024-02-20,United Kingdom,1155.13
+2024-02-21,United Kingdom,1228.23
+2024-02-22,United Kingdom,795.77
+2024-02-23,United Kingdom,754.14
+2024-02-24,United Kingdom,904.11
+2024-02-25,United Kingdom,828.91
+2024-02-26,United Kingdom,1160.2
+2024-02-27,United Kingdom,1056.84
+2024-02-28,United Kingdom,862.77
+2024-02-29,United Kingdom,898.8
+2024-03-01,United Kingdom,641.07
+2024-03-02,United Kingdom,867.6
+2024-03-03,United Kingdom,896.8
+2024-03-04,United Kingdom,962.44
+2024-03-05,United Kingdom,1254.72
+2024-03-06,United Kingdom,1299.46
+2024-03-07,United Kingdom,1049.63
+2024-03-08,United Kingdom,719.14
+2024-03-09,United Kingdom,968.57
+2024-03-10,United Kingdom,988.37
+2024-03-11,United Kingdom,1061.82
+2024-03-12,United Kingdom,1253.25
+2024-03-13,United Kingdom,986.04
+2024-03-14,United Kingdom,1341.36
+2024-03-15,United Kingdom,862.64
+2024-03-16,United Kingdom,990.75
+2024-03-17,United Kingdom,744.71
+2024-03-18,United Kingdom,916.27
+2024-03-19,United Kingdom,1334.64
+2024-03-20,United Kingdom,1117.92
+2024-03-21,United Kingdom,1197.47
+2024-03-22,United Kingdom,1008.78
+2024-03-23,United Kingdom,902.83
+2024-03-24,United Kingdom,1092.63
+2024-03-25,United Kingdom,1007.36
+2024-03-26,United Kingdom,892.24
+2024-03-27,United Kingdom,1047.6
+2024-03-28,United Kingdom,1164.74
+2024-03-29,United Kingdom,1031.51
+2024-03-30,United Kingdom,745.11
+2024-03-31,United Kingdom,860.19
+2024-04-01,United Kingdom,967.33
+2024-04-02,United Kingdom,1087.87
+2024-04-03,United Kingdom,970.23
+2024-04-04,United Kingdom,1012.18
+2024-04-05,United Kingdom,900.23
+2024-04-06,United Kingdom,1004.06
+2024-04-07,United Kingdom,1034.69
+2024-04-08,United Kingdom,1022.53
+2024-04-09,United Kingdom,1084.75
+2024-04-10,United Kingdom,1181.8
+2024-04-11,United Kingdom,987.3
+2024-04-12,United Kingdom,850.32
+2024-04-13,United Kingdom,814.65
+2024-04-14,United Kingdom,870.31
+2024-04-15,United Kingdom,894.17
+2024-04-16,United Kingdom,1158.44
+2024-04-17,United Kingdom,1261.48
+2024-04-18,United Kingdom,884.01
+2024-04-19,United Kingdom,986.36
+2024-04-20,United Kingdom,891.37
+2024-04-21,United Kingdom,977.47
+2024-04-22,United Kingdom,1033.93
+2024-04-23,United Kingdom,934.47
+2024-04-24,United Kingdom,980.07
+2024-04-25,United Kingdom,1090.91
+2024-04-26,United Kingdom,1099.49
+2024-04-27,United Kingdom,668.84
+2024-04-28,United Kingdom,972.66
+2024-04-29,United Kingdom,1176.61
+2024-04-30,United Kingdom,1104.46
+2024-05-01,United Kingdom,1223.55
+2024-05-02,United Kingdom,988.79
+2024-05-03,United Kingdom,958.01
+2024-05-04,United Kingdom,728.42
+2024-05-05,United Kingdom,666.17
+2024-05-06,United Kingdom,1137.22
+2024-05-07,United Kingdom,984.15
+2024-05-08,United Kingdom,1075.99
+2024-05-09,United Kingdom,892.48
+2024-05-10,United Kingdom,800.3
+2024-05-11,United Kingdom,877.33
+2024-05-12,United Kingdom,837.79
+2024-05-13,United Kingdom,1057.6
+2024-05-14,United Kingdom,1164.92
+2024-05-15,United Kingdom,1169.9
+2024-05-16,United Kingdom,1089.65
+2024-05-17,United Kingdom,1133.3
+2024-05-18,United Kingdom,772.59
+2024-05-19,United Kingdom,901.8
+2024-05-20,United Kingdom,1135.92
+2024-05-21,United Kingdom,1257.52
+2024-05-22,United Kingdom,923.04
+2024-05-23,United Kingdom,1007.04
+2024-05-24,United Kingdom,1094.24
+2024-05-25,United Kingdom,928.08
+2024-05-26,United Kingdom,916.92
+2024-05-27,United Kingdom,960.92
+2024-05-28,United Kingdom,1027.45
+2024-05-29,United Kingdom,1135.55
+2024-05-30,United Kingdom,1000.37
+2024-05-31,United Kingdom,922.78
+2024-06-01,United Kingdom,870.24
+2024-06-02,United Kingdom,810.96
+2024-06-03,United Kingdom,1034.08
+2024-06-04,United Kingdom,1431.78
+2024-06-05,United Kingdom,850.33
+2024-06-06,United Kingdom,1055.11
+2024-06-07,United Kingdom,829.67
+2024-06-08,United Kingdom,907.19
+2024-06-09,United Kingdom,873.44
+2024-06-10,United Kingdom,1043.61
+2024-06-11,United Kingdom,1190.52
+2024-06-12,United Kingdom,1087.35
+2024-06-13,United Kingdom,1134.19
+2024-06-14,United Kingdom,644.98
+2024-06-15,United Kingdom,992.99
+2024-06-16,United Kingdom,891.95
+2024-06-17,United Kingdom,1060.99
+2024-06-18,United Kingdom,874.91
+2024-06-19,United Kingdom,939.84
+2024-06-20,United Kingdom,997.81
+2024-06-21,United Kingdom,879.42
+2024-06-22,United Kingdom,846.48
+2024-06-23,United Kingdom,946.94
+2024-06-24,United Kingdom,726.8
+2024-06-25,United Kingdom,1123.45
+2024-06-26,United Kingdom,1025.42
+2024-06-27,United Kingdom,938.67
+2024-06-28,United Kingdom,711.94
+2024-06-29,United Kingdom,851.6
+2024-06-30,United Kingdom,583.8
+2024-07-01,United Kingdom,974.82
+2024-07-02,United Kingdom,809.89
+2024-07-03,United Kingdom,1011.04
+2024-07-04,United Kingdom,930.04
+2024-07-05,United Kingdom,966.71
+2024-07-06,United Kingdom,770.55
+2024-07-07,United Kingdom,738.68
+2024-07-08,United Kingdom,832.79
+2024-07-09,United Kingdom,1114.85
+2024-07-10,United Kingdom,1048.18
+2024-07-11,United Kingdom,882.11
+2024-07-12,United Kingdom,807.41
+2024-07-13,United Kingdom,626.71
+2024-07-14,United Kingdom,826.69
+2024-07-15,United Kingdom,685.62
+2024-07-16,United Kingdom,1033.53
+2024-07-17,United Kingdom,980.25
+2024-07-18,United Kingdom,1166.36
+2024-07-19,United Kingdom,707.07
+2024-07-20,United Kingdom,747.36
+2024-07-21,United Kingdom,941.46
+2024-07-22,United Kingdom,973.96
+2024-07-23,United Kingdom,851.83
+2024-07-24,United Kingdom,971.98
+2024-07-25,United Kingdom,889.27
+2024-07-26,United Kingdom,825.89
+2024-07-27,United Kingdom,679.89
+2024-07-28,United Kingdom,751.37
+2024-07-29,United Kingdom,675.59
+2024-07-30,United Kingdom,926.64
+2024-07-31,United Kingdom,978.84
+2024-08-01,United Kingdom,848.59
+2024-08-02,United Kingdom,632.05
+2024-08-03,United Kingdom,814.8
+2024-08-04,United Kingdom,778.2
+2024-08-05,United Kingdom,749.18
+2024-08-06,United Kingdom,865.26
+2024-08-07,United Kingdom,747.84
+2024-08-08,United Kingdom,751.51
+2024-08-09,United Kingdom,720.54
+2024-08-10,United Kingdom,821.27
+2024-08-11,United Kingdom,676.56
+2024-08-12,United Kingdom,868.75
+2024-08-13,United Kingdom,823.54
+2024-08-14,United Kingdom,923.71
+2024-08-15,United Kingdom,828.68
+2024-08-16,United Kingdom,837.27
+2024-08-17,United Kingdom,659.22
+2024-08-18,United Kingdom,585.25
+2024-08-19,United Kingdom,662.65
+2024-08-20,United Kingdom,811.79
+2024-08-21,United Kingdom,751.27
+2024-08-22,United Kingdom,871.61
+2024-08-23,United Kingdom,705.3
+2024-08-24,United Kingdom,892.5
+2024-08-25,United Kingdom,563.13
+2024-08-26,United Kingdom,802.91
+2024-08-27,United Kingdom,739.96
+2024-08-28,United Kingdom,820.79
+2024-08-29,United Kingdom,834.31
+2024-08-30,United Kingdom,532.07
+2024-08-31,United Kingdom,705.9
+2024-09-01,United Kingdom,863.97
+2024-09-02,United Kingdom,732.89
+2024-09-03,United Kingdom,872.99
+2024-09-04,United Kingdom,969.57
+2024-09-05,United Kingdom,796.18
+2024-09-06,United Kingdom,679.92
+2024-09-07,United Kingdom,494.32
+2024-09-08,United Kingdom,750.71
+2024-09-09,United Kingdom,758.02
+2024-09-10,United Kingdom,737.67
+2024-09-11,United Kingdom,869.71
+2024-09-12,United Kingdom,749.73
+2024-09-13,United Kingdom,679.78
+2024-09-14,United Kingdom,724.73
+2024-09-15,United Kingdom,581.56
+2024-09-16,United Kingdom,860.1
+2024-09-17,United Kingdom,695.19
+2024-09-18,United Kingdom,784.74
+2024-09-19,United Kingdom,987.84
+2024-09-20,United Kingdom,820.7
+2024-09-21,United Kingdom,681.06
+2024-09-22,United Kingdom,612.71
+2024-09-23,United Kingdom,713.62
+2024-09-24,United Kingdom,840.73
+2024-09-25,United Kingdom,854.84
+2024-09-26,United Kingdom,792.8
+2024-09-27,United Kingdom,719.58
+2024-09-28,United Kingdom,655.56
+2024-09-29,United Kingdom,571.15
+2024-09-30,United Kingdom,715.11
+2024-10-01,United Kingdom,925.71
+2024-10-02,United Kingdom,712.23
+2024-10-03,United Kingdom,784.72
+2024-10-04,United Kingdom,652.67
+2024-10-05,United Kingdom,683.71
+2024-10-06,United Kingdom,660.54
+2024-10-07,United Kingdom,900.77
+2024-10-08,United Kingdom,888.47
+2024-10-09,United Kingdom,721.26
+2024-10-10,United Kingdom,871.99
+2024-10-11,United Kingdom,660.16
+2024-10-12,United Kingdom,631.67
+2024-10-13,United Kingdom,723.49
+2024-10-14,United Kingdom,724.85
+2024-10-15,United Kingdom,933.99
+2024-10-16,United Kingdom,782.4
+2024-10-17,United Kingdom,753.1
+2024-10-18,United Kingdom,676.21
+2024-10-19,United Kingdom,638.27
+2024-10-20,United Kingdom,796.61
+2024-10-21,United Kingdom,836.57
+2024-10-22,United Kingdom,1027.12
+2024-10-23,United Kingdom,1108.99
+2024-10-24,United Kingdom,720.8
+2024-10-25,United Kingdom,748.73
+2024-10-26,United Kingdom,595.09
+2024-10-27,United Kingdom,645.96
+2024-10-28,United Kingdom,728.18
+2024-10-29,United Kingdom,753.86
+2024-10-30,United Kingdom,771.99
+2024-10-31,United Kingdom,819.49
+2024-11-01,United Kingdom,643.08
+2024-11-02,United Kingdom,774.05
+2024-11-03,United Kingdom,643.46
+2024-11-04,United Kingdom,1069.48
+2024-11-05,United Kingdom,829.43
+2024-11-06,United Kingdom,905.43
+2024-11-07,United Kingdom,715.83
+2024-11-08,United Kingdom,922.35
+2024-11-09,United Kingdom,811.04
+2024-11-10,United Kingdom,761.86
+2024-11-11,United Kingdom,682.41
+2024-11-12,United Kingdom,915.27
+2024-11-13,United Kingdom,791.08
+2024-11-14,United Kingdom,1014.83
+2024-11-15,United Kingdom,855.8
+2024-11-16,United Kingdom,737.02
+2024-11-17,United Kingdom,530.68
+2024-11-18,United Kingdom,732.04
+2024-11-19,United Kingdom,985.66
+2024-11-20,United Kingdom,1068.29
+2024-11-21,United Kingdom,998.24
+2024-11-22,United Kingdom,644.08
+2024-11-23,United Kingdom,770.84
+2024-11-24,United Kingdom,859.11
+2024-11-25,United Kingdom,679.01
+2024-11-26,United Kingdom,929.26
+2024-11-27,United Kingdom,984.16
+2024-11-28,United Kingdom,867.83
+2024-11-29,United Kingdom,632.93
+2024-11-30,United Kingdom,730.79
+2024-12-01,United Kingdom,752.25
+2024-12-02,United Kingdom,851.49
+2024-12-03,United Kingdom,887.01
+2024-12-04,United Kingdom,922.89
+2024-12-05,United Kingdom,916.7
+2024-12-06,United Kingdom,876.9
+2024-12-07,United Kingdom,749.82
+2024-12-08,United Kingdom,761.97
+2024-12-09,United Kingdom,897.14
+2024-12-10,United Kingdom,749.36
+2024-12-11,United Kingdom,1054.96
+2024-12-12,United Kingdom,942.97
+2024-12-13,United Kingdom,856.65
+2024-12-14,United Kingdom,888.78
+2024-12-15,United Kingdom,628.32
+2024-12-16,United Kingdom,693.45
+2024-12-17,United Kingdom,1030.11
+2024-12-18,United Kingdom,1021.09
+2024-12-19,United Kingdom,985.59
+2024-12-20,United Kingdom,824.83
+2024-12-21,United Kingdom,881.31
+2024-12-22,United Kingdom,934.6
+2024-12-23,United Kingdom,984.79
+2024-12-24,United Kingdom,989.57
+2024-12-25,United Kingdom,782.01
+2024-12-26,United Kingdom,1080.6
+2024-12-27,United Kingdom,1025.53
+2024-12-28,United Kingdom,900.64
+2024-12-29,United Kingdom,769.97
+2024-12-30,United Kingdom,1030.24
+2024-12-31,United Kingdom,1154.15
+2025-01-01,United Kingdom,1269.45
+2025-01-02,United Kingdom,904.39
+2025-01-03,United Kingdom,888.83
+2025-01-04,United Kingdom,930.5
+2025-01-05,United Kingdom,885.31
+2025-01-06,United Kingdom,842.98
+2025-01-07,United Kingdom,1121.5
+2025-01-08,United Kingdom,1170.57
+2025-01-09,United Kingdom,1045.23
+2025-01-10,United Kingdom,959.6
+2025-01-11,United Kingdom,846.62
+2025-01-12,United Kingdom,1059.13
+2025-01-13,United Kingdom,888.23
+2025-01-14,United Kingdom,1015.74
+2025-01-15,United Kingdom,1120.9
+2025-01-16,United Kingdom,1169.22
+2025-01-17,United Kingdom,784.18
+2025-01-18,United Kingdom,752.78
+2025-01-19,United Kingdom,694.64
+2025-01-20,United Kingdom,1021.75
+2025-01-21,United Kingdom,966.76
+2025-01-22,United Kingdom,1090.89
+2025-01-23,United Kingdom,1166.13
+2025-01-24,United Kingdom,901.15
+2025-01-25,United Kingdom,937.41
+2025-01-26,United Kingdom,905.01
+2025-01-27,United Kingdom,1122.67
+2025-01-28,United Kingdom,1204.53
+2025-01-29,United Kingdom,1070.06
+2025-01-30,United Kingdom,1079.86
+2025-01-31,United Kingdom,1120.52
+2025-02-01,United Kingdom,974.01
+2025-02-02,United Kingdom,796.63
+2025-02-03,United Kingdom,1142.26
+2025-02-04,United Kingdom,1010.17
+2025-02-05,United Kingdom,1390.52
+2025-02-06,United Kingdom,1260.7
+2025-02-07,United Kingdom,1049.42
+2025-02-08,United Kingdom,964.89
+2025-02-09,United Kingdom,949.81
+2025-02-10,United Kingdom,1165.45
+2025-02-11,United Kingdom,1129.03
+2025-02-12,United Kingdom,1243.64
+2025-02-13,United Kingdom,1261.24
+2025-02-14,United Kingdom,961.58
+2025-02-15,United Kingdom,891.43
+2025-02-16,United Kingdom,848.14
+2025-02-17,United Kingdom,955.02
+2025-02-18,United Kingdom,936.81
+2025-02-19,United Kingdom,1335.65
+2025-02-20,United Kingdom,1410.67
+2025-02-21,United Kingdom,1225.41
+2025-02-22,United Kingdom,786.09
+2025-02-23,United Kingdom,1091.56
+2025-02-24,United Kingdom,1299.73
+2025-02-25,United Kingdom,1149.97
+2025-02-26,United Kingdom,1259.82
+2025-02-27,United Kingdom,891.41
+2025-02-28,United Kingdom,1093.88
+2025-03-01,United Kingdom,862.78
+2025-03-02,United Kingdom,1040.97
+2025-03-03,United Kingdom,913.14
+2025-03-04,United Kingdom,1311.16
+2025-03-05,United Kingdom,1413.71
+2025-03-06,United Kingdom,1075.89
+2025-03-07,United Kingdom,925.29
+2025-03-08,United Kingdom,740.88
+2025-03-09,United Kingdom,994.22
+2025-03-10,United Kingdom,1055.65
+2025-03-11,United Kingdom,1011.55
+2025-03-12,United Kingdom,1339.81
+2025-03-13,United Kingdom,1133.55
+2025-03-14,United Kingdom,941.33
+2025-03-15,United Kingdom,940.83
+2025-03-16,United Kingdom,1168.52
+2025-03-17,United Kingdom,1226.49
+2025-03-18,United Kingdom,1232.68
+2025-03-19,United Kingdom,1374.97
+2025-03-20,United Kingdom,1038.44
+2025-03-21,United Kingdom,1092.2
+2025-03-22,United Kingdom,1032.15
+2025-03-23,United Kingdom,982.86
+2025-03-24,United Kingdom,1210.29
+2025-03-25,United Kingdom,1140.99
+2025-03-26,United Kingdom,1365.0
+2025-03-27,United Kingdom,1292.46
+2025-03-28,United Kingdom,710.21
+2025-03-29,United Kingdom,1163.8
+2025-03-30,United Kingdom,663.14
+2025-03-31,United Kingdom,1068.82
+2025-04-01,United Kingdom,1418.19
+2025-04-02,United Kingdom,1240.79
+2025-04-03,United Kingdom,1001.38
+2025-04-04,United Kingdom,951.37
+2025-04-05,United Kingdom,1145.95
+2025-04-06,United Kingdom,805.65
+2025-04-07,United Kingdom,1312.09
+2025-04-08,United Kingdom,1255.58
+2025-04-09,United Kingdom,1105.97
+2025-04-10,United Kingdom,1130.45
+2025-04-11,United Kingdom,961.37
+2025-04-12,United Kingdom,1125.86
+2025-04-13,United Kingdom,1138.34
+2025-04-14,United Kingdom,916.23
+2025-04-15,United Kingdom,1201.15
+2025-04-16,United Kingdom,1155.08
+2025-04-17,United Kingdom,1401.46
+2025-04-18,United Kingdom,915.57
+2025-04-19,United Kingdom,1213.07
+2025-04-20,United Kingdom,1039.2
+2025-04-21,United Kingdom,990.27
+2025-04-22,United Kingdom,1155.65
+2025-04-23,United Kingdom,1160.18
+2025-04-24,United Kingdom,1023.38
+2025-04-25,United Kingdom,1100.15
+2025-04-26,United Kingdom,863.27
+2025-04-27,United Kingdom,766.52
+2025-04-28,United Kingdom,1092.45
+2025-04-29,United Kingdom,980.21
+2025-04-30,United Kingdom,1160.9
+2025-05-01,United Kingdom,1069.69
+2025-05-02,United Kingdom,967.71
+2025-05-03,United Kingdom,1247.02
+2025-05-04,United Kingdom,1037.75
+2025-05-05,United Kingdom,1169.6
+2025-05-06,United Kingdom,976.63
+2025-05-07,United Kingdom,1166.57
+2025-05-08,United Kingdom,1221.54
+2025-05-09,United Kingdom,939.74
+2025-05-10,United Kingdom,1105.31
+2025-05-11,United Kingdom,873.99
+2025-05-12,United Kingdom,1086.82
+2025-05-13,United Kingdom,1142.79
+2025-05-14,United Kingdom,1278.06
+2025-05-15,United Kingdom,1088.04
+2025-05-16,United Kingdom,1025.79
+2025-05-17,United Kingdom,958.06
+2025-05-18,United Kingdom,921.14
+2025-05-19,United Kingdom,1177.6
+2025-05-20,United Kingdom,1249.84
+2025-05-21,United Kingdom,1225.41
+2025-05-22,United Kingdom,1104.3
+2025-05-23,United Kingdom,1147.33
+2025-05-24,United Kingdom,946.09
+2025-05-25,United Kingdom,960.55
+2025-05-26,United Kingdom,1112.13
+2025-05-27,United Kingdom,1443.05
+2025-05-28,United Kingdom,1025.33
+2025-05-29,United Kingdom,1254.55
+2025-05-30,United Kingdom,798.01
+2025-05-31,United Kingdom,984.84
+2025-06-01,United Kingdom,1168.64
+2025-06-02,United Kingdom,1145.7
+2025-06-03,United Kingdom,1205.32
+2025-06-04,United Kingdom,1122.5
+2025-06-05,United Kingdom,1135.1
+2025-06-06,United Kingdom,985.84
+2025-06-07,United Kingdom,855.64
+2025-06-08,United Kingdom,933.59
+2025-06-09,United Kingdom,1090.17
+2025-06-10,United Kingdom,1054.92
+2025-06-11,United Kingdom,1069.08
+2025-06-12,United Kingdom,930.53
+2025-06-13,United Kingdom,1046.33
+2025-06-14,United Kingdom,989.44
+2025-06-15,United Kingdom,977.04
+2025-06-16,United Kingdom,1167.52
+2025-06-17,United Kingdom,1153.58
+2025-06-18,United Kingdom,1217.37
+2025-06-19,United Kingdom,1132.04
+2025-06-20,United Kingdom,970.72
+2025-06-21,United Kingdom,853.75
+2025-06-22,United Kingdom,1181.21
+2025-06-23,United Kingdom,971.38
+2025-06-24,United Kingdom,1030.86
+2025-06-25,United Kingdom,1200.42
+2025-06-26,United Kingdom,1104.1
+2025-06-27,United Kingdom,800.63
+2025-06-28,United Kingdom,1015.03
+2025-06-29,United Kingdom,905.08
+2025-06-30,United Kingdom,873.07
+2025-07-01,United Kingdom,1255.52
+2025-07-02,United Kingdom,1202.89
+2025-07-03,United Kingdom,891.4
+2025-07-04,United Kingdom,1145.51
+2025-07-05,United Kingdom,946.31
+2025-07-06,United Kingdom,896.32
+2025-07-07,United Kingdom,1175.94
+2025-07-08,United Kingdom,1097.64
+2025-07-09,United Kingdom,1093.01
+2025-07-10,United Kingdom,948.38
+2025-07-11,United Kingdom,989.98
+2025-07-12,United Kingdom,908.67
+2025-07-13,United Kingdom,881.07
+2025-07-14,United Kingdom,876.05
+2025-07-15,United Kingdom,1072.0
+2025-07-16,United Kingdom,1065.8
+2025-07-17,United Kingdom,847.9
+2025-07-18,United Kingdom,746.73
+2025-07-19,United Kingdom,899.51
+2025-07-20,United Kingdom,592.87
+2025-07-21,United Kingdom,971.94
+2025-07-22,United Kingdom,975.25
+2025-07-23,United Kingdom,1218.93
+2025-07-24,United Kingdom,930.91
+2025-07-25,United Kingdom,959.43
+2025-07-26,United Kingdom,786.53
+2025-07-27,United Kingdom,856.72
+2025-07-28,United Kingdom,1012.35
+2025-07-29,United Kingdom,958.26
+2025-07-30,United Kingdom,1156.8
+2025-07-31,United Kingdom,854.81
+2025-08-01,United Kingdom,902.96
+2025-08-02,United Kingdom,899.93
+2025-08-03,United Kingdom,894.97
+2025-08-04,United Kingdom,1122.65
+2025-08-05,United Kingdom,904.55
+2025-08-06,United Kingdom,846.39
+2025-08-07,United Kingdom,839.16
+2025-08-08,United Kingdom,924.24
+2025-08-09,United Kingdom,843.27
+2025-08-10,United Kingdom,824.59
+2025-08-11,United Kingdom,775.9
+2025-08-12,United Kingdom,1068.55
+2025-08-13,United Kingdom,850.36
+2025-08-14,United Kingdom,1066.99
+2025-08-15,United Kingdom,1130.79
+2025-08-16,United Kingdom,817.01
+2025-08-17,United Kingdom,857.41
+2025-08-18,United Kingdom,830.18
+2025-08-19,United Kingdom,753.86
+2025-08-20,United Kingdom,910.4
+2025-08-21,United Kingdom,801.44
+2025-08-22,United Kingdom,685.4
+2025-08-23,United Kingdom,930.43
+2025-08-24,United Kingdom,815.62
+2025-08-25,United Kingdom,909.49
+2025-08-26,United Kingdom,914.48
+2025-08-27,United Kingdom,947.97
+2025-08-28,United Kingdom,1015.52
+2025-08-29,United Kingdom,815.49
+2025-08-30,United Kingdom,809.81
+2025-08-31,United Kingdom,761.69
+2025-09-01,United Kingdom,824.15
+2025-09-02,United Kingdom,780.17
+2025-09-03,United Kingdom,729.97
+2025-09-04,United Kingdom,871.96
+2025-09-05,United Kingdom,815.5
+2025-09-06,United Kingdom,637.25
+2025-09-07,United Kingdom,769.16
+2025-09-08,United Kingdom,856.79
+2025-09-09,United Kingdom,689.47
+2025-09-10,United Kingdom,844.59
+2025-09-11,United Kingdom,936.35
+2025-09-12,United Kingdom,840.91
+2025-09-13,United Kingdom,644.33
+2025-09-14,United Kingdom,781.43
+2025-09-15,United Kingdom,949.32
+2025-09-16,United Kingdom,1010.43
+2025-09-17,United Kingdom,932.41
+2025-09-18,United Kingdom,837.98
+2025-09-19,United Kingdom,739.15
+2025-09-20,United Kingdom,786.21
+2025-09-21,United Kingdom,781.52
+2025-09-22,United Kingdom,906.03
+2025-09-23,United Kingdom,935.75
+2025-09-24,United Kingdom,1032.89
+2025-09-25,United Kingdom,895.73
+2025-09-26,United Kingdom,873.08
+2025-09-27,United Kingdom,820.94
+2025-09-28,United Kingdom,689.16
+2025-09-29,United Kingdom,659.19
+2025-09-30,United Kingdom,1091.58
+2025-10-01,United Kingdom,969.7
+2025-10-02,United Kingdom,703.96
+2025-10-03,United Kingdom,730.44
+2025-10-04,United Kingdom,813.42
+2025-10-05,United Kingdom,738.72
+2025-10-06,United Kingdom,792.12
+2025-10-07,United Kingdom,1079.02
+2025-10-08,United Kingdom,825.32
+2025-10-09,United Kingdom,804.53
+2025-10-10,United Kingdom,822.69
+2025-10-11,United Kingdom,783.08
+2025-10-12,United Kingdom,814.15
+2025-10-13,United Kingdom,941.6
+2025-10-14,United Kingdom,951.56
+2025-10-15,United Kingdom,1005.97
+2025-10-16,United Kingdom,868.13
+2025-10-17,United Kingdom,814.41
+2025-10-18,United Kingdom,763.68
+2025-10-19,United Kingdom,794.79
+2025-10-20,United Kingdom,935.61
+2025-10-21,United Kingdom,1000.45
+2025-10-22,United Kingdom,964.41
+2025-10-23,United Kingdom,817.14
+2025-10-24,United Kingdom,823.42
+2025-10-25,United Kingdom,759.6
+2025-10-26,United Kingdom,801.71
+2025-10-27,United Kingdom,1095.63
+2025-10-28,United Kingdom,889.65
+2025-10-29,United Kingdom,1020.53
+2025-10-30,United Kingdom,1034.21
+2025-10-31,United Kingdom,837.37
+2025-11-01,United Kingdom,989.31
+2025-11-02,United Kingdom,758.51
+2025-11-03,United Kingdom,912.92
+2025-11-04,United Kingdom,871.01
+2025-11-05,United Kingdom,944.42
+2025-11-06,United Kingdom,958.69
+2025-11-07,United Kingdom,926.13
+2025-11-08,United Kingdom,815.14
+2025-11-09,United Kingdom,929.71
+2025-11-10,United Kingdom,883.36
+2025-11-11,United Kingdom,940.83
+2025-11-12,United Kingdom,1328.79
+2025-11-13,United Kingdom,992.27
+2025-11-14,United Kingdom,782.06
+2025-11-15,United Kingdom,732.9
+2025-11-16,United Kingdom,729.69
+2025-11-17,United Kingdom,1012.82
+2025-11-18,United Kingdom,955.07
+2025-11-19,United Kingdom,1038.46
+2025-11-20,United Kingdom,958.81
+2025-11-21,United Kingdom,949.74
+2025-11-22,United Kingdom,732.83
+2025-11-23,United Kingdom,731.26
+2025-11-24,United Kingdom,954.38
+2025-11-25,United Kingdom,1093.19
+2025-11-26,United Kingdom,1086.15
+2025-11-27,United Kingdom,890.96
+2025-11-28,United Kingdom,964.44
+2025-11-29,United Kingdom,759.06
+2025-11-30,United Kingdom,804.35
+2025-12-01,United Kingdom,842.32
+2025-12-02,United Kingdom,1205.14
+2025-12-03,United Kingdom,1149.09
+2025-12-04,United Kingdom,1082.38
+2025-12-05,United Kingdom,1048.75
+2025-12-06,United Kingdom,1140.28
+2025-12-07,United Kingdom,697.76
+2025-12-08,United Kingdom,885.78
+2025-12-09,United Kingdom,987.76
+2025-12-10,United Kingdom,981.29
+2025-12-11,United Kingdom,899.25
+2025-12-12,United Kingdom,900.13
+2025-12-13,United Kingdom,745.28
+2025-12-14,United Kingdom,934.75
+2025-12-15,United Kingdom,1001.19
+2025-12-16,United Kingdom,1155.1
+2025-12-17,United Kingdom,1187.16
+2025-12-18,United Kingdom,1134.05
+2025-12-19,United Kingdom,913.26
+2025-12-20,United Kingdom,1121.12
+2025-12-21,United Kingdom,946.11
+2025-12-22,United Kingdom,791.22
+2025-12-23,United Kingdom,983.83
+2025-12-24,United Kingdom,906.59
+2025-12-25,United Kingdom,1085.25
+2025-12-26,United Kingdom,964.8
+2025-12-27,United Kingdom,863.71
+2025-12-28,United Kingdom,1169.74
+2025-12-29,United Kingdom,1112.16
+2025-12-30,United Kingdom,1244.94
+2025-12-31,United Kingdom,1042.25
+2023-01-01,Canada,472.0
+2023-01-02,Canada,596.48
+2023-01-03,Canada,665.33
+2023-01-04,Canada,519.11
+2023-01-05,Canada,617.54
+2023-01-06,Canada,571.61
+2023-01-07,Canada,519.59
+2023-01-08,Canada,495.59
+2023-01-09,Canada,568.71
+2023-01-10,Canada,653.17
+2023-01-11,Canada,691.17
+2023-01-12,Canada,692.99
+2023-01-13,Canada,659.8
+2023-01-14,Canada,526.53
+2023-01-15,Canada,531.18
+2023-01-16,Canada,654.78
+2023-01-17,Canada,732.68
+2023-01-18,Canada,662.87
+2023-01-19,Canada,723.4
+2023-01-20,Canada,667.38
+2023-01-21,Canada,644.49
+2023-01-22,Canada,696.97
+2023-01-23,Canada,569.69
+2023-01-24,Canada,698.7
+2023-01-25,Canada,715.4
+2023-01-26,Canada,666.95
+2023-01-27,Canada,562.36
+2023-01-28,Canada,468.18
+2023-01-29,Canada,592.9
+2023-01-30,Canada,589.09
+2023-01-31,Canada,719.15
+2023-02-01,Canada,659.45
+2023-02-02,Canada,597.58
+2023-02-03,Canada,639.45
+2023-02-04,Canada,591.44
+2023-02-05,Canada,639.29
+2023-02-06,Canada,834.83
+2023-02-07,Canada,749.4
+2023-02-08,Canada,785.74
+2023-02-09,Canada,610.46
+2023-02-10,Canada,535.49
+2023-02-11,Canada,703.67
+2023-02-12,Canada,540.92
+2023-02-13,Canada,588.61
+2023-02-14,Canada,734.29
+2023-02-15,Canada,746.94
+2023-02-16,Canada,635.62
+2023-02-17,Canada,620.14
+2023-02-18,Canada,689.57
+2023-02-19,Canada,558.23
+2023-02-20,Canada,569.13
+2023-02-21,Canada,833.82
+2023-02-22,Canada,811.79
+2023-02-23,Canada,669.52
+2023-02-24,Canada,529.07
+2023-02-25,Canada,555.02
+2023-02-26,Canada,622.53
+2023-02-27,Canada,789.69
+2023-02-28,Canada,664.7
+2023-03-01,Canada,768.69
+2023-03-02,Canada,792.03
+2023-03-03,Canada,472.29
+2023-03-04,Canada,693.49
+2023-03-05,Canada,544.16
+2023-03-06,Canada,728.78
+2023-03-07,Canada,790.48
+2023-03-08,Canada,887.34
+2023-03-09,Canada,789.51
+2023-03-10,Canada,477.55
+2023-03-11,Canada,564.52
+2023-03-12,Canada,651.0
+2023-03-13,Canada,690.99
+2023-03-14,Canada,819.26
+2023-03-15,Canada,867.2
+2023-03-16,Canada,801.47
+2023-03-17,Canada,656.39
+2023-03-18,Canada,489.02
+2023-03-19,Canada,610.03
+2023-03-20,Canada,748.38
+2023-03-21,Canada,678.21
+2023-03-22,Canada,857.92
+2023-03-23,Canada,833.69
+2023-03-24,Canada,688.15
+2023-03-25,Canada,399.55
+2023-03-26,Canada,549.33
+2023-03-27,Canada,878.62
+2023-03-28,Canada,732.68
+2023-03-29,Canada,610.38
+2023-03-30,Canada,866.82
+2023-03-31,Canada,681.57
+2023-04-01,Canada,718.19
+2023-04-02,Canada,672.6
+2023-04-03,Canada,758.11
+2023-04-04,Canada,820.42
+2023-04-05,Canada,870.2
+2023-04-06,Canada,963.15
+2023-04-07,Canada,761.05
+2023-04-08,Canada,514.56
+2023-04-09,Canada,686.58
+2023-04-10,Canada,817.6
+2023-04-11,Canada,900.02
+2023-04-12,Canada,761.96
+2023-04-13,Canada,861.99
+2023-04-14,Canada,757.11
+2023-04-15,Canada,830.3
+2023-04-16,Canada,592.32
+2023-04-17,Canada,674.32
+2023-04-18,Canada,756.26
+2023-04-19,Canada,754.25
+2023-04-20,Canada,673.87
+2023-04-21,Canada,454.18
+2023-04-22,Canada,599.53
+2023-04-23,Canada,677.49
+2023-04-24,Canada,673.09
+2023-04-25,Canada,963.63
+2023-04-26,Canada,799.27
+2023-04-27,Canada,867.37
+2023-04-28,Canada,697.34
+2023-04-29,Canada,691.68
+2023-04-30,Canada,666.82
+2023-05-01,Canada,828.16
+2023-05-02,Canada,782.5
+2023-05-03,Canada,840.14
+2023-05-04,Canada,778.83
+2023-05-05,Canada,648.22
+2023-05-06,Canada,655.09
+2023-05-07,Canada,812.05
+2023-05-08,Canada,682.88
+2023-05-09,Canada,809.82
+2023-05-10,Canada,904.98
+2023-05-11,Canada,840.79
+2023-05-12,Canada,666.39
+2023-05-13,Canada,441.95
+2023-05-14,Canada,673.62
+2023-05-15,Canada,512.76
+2023-05-16,Canada,897.93
+2023-05-17,Canada,794.05
+2023-05-18,Canada,819.58
+2023-05-19,Canada,587.01
+2023-05-20,Canada,498.1
+2023-05-21,Canada,646.73
+2023-05-22,Canada,688.02
+2023-05-23,Canada,709.77
+2023-05-24,Canada,776.63
+2023-05-25,Canada,962.8
+2023-05-26,Canada,715.08
+2023-05-27,Canada,680.4
+2023-05-28,Canada,681.6
+2023-05-29,Canada,802.64
+2023-05-30,Canada,727.09
+2023-05-31,Canada,571.28
+2023-06-01,Canada,696.54
+2023-06-02,Canada,703.17
+2023-06-03,Canada,526.27
+2023-06-04,Canada,596.96
+2023-06-05,Canada,615.77
+2023-06-06,Canada,864.95
+2023-06-07,Canada,813.83
+2023-06-08,Canada,756.51
+2023-06-09,Canada,677.78
+2023-06-10,Canada,583.52
+2023-06-11,Canada,614.32
+2023-06-12,Canada,566.67
+2023-06-13,Canada,531.71
+2023-06-14,Canada,747.53
+2023-06-15,Canada,716.73
+2023-06-16,Canada,710.04
+2023-06-17,Canada,684.77
+2023-06-18,Canada,700.86
+2023-06-19,Canada,571.39
+2023-06-20,Canada,678.26
+2023-06-21,Canada,762.9
+2023-06-22,Canada,883.49
+2023-06-23,Canada,717.08
+2023-06-24,Canada,641.71
+2023-06-25,Canada,552.06
+2023-06-26,Canada,569.7
+2023-06-27,Canada,760.95
+2023-06-28,Canada,614.43
+2023-06-29,Canada,645.94
+2023-06-30,Canada,589.28
+2023-07-01,Canada,661.15
+2023-07-02,Canada,543.86
+2023-07-03,Canada,442.14
+2023-07-04,Canada,723.14
+2023-07-05,Canada,636.12
+2023-07-06,Canada,655.52
+2023-07-07,Canada,579.89
+2023-07-08,Canada,526.44
+2023-07-09,Canada,609.86
+2023-07-10,Canada,500.22
+2023-07-11,Canada,627.11
+2023-07-12,Canada,736.72
+2023-07-13,Canada,592.34
+2023-07-14,Canada,463.62
+2023-07-15,Canada,576.5
+2023-07-16,Canada,619.76
+2023-07-17,Canada,597.76
+2023-07-18,Canada,501.3
+2023-07-19,Canada,724.12
+2023-07-20,Canada,502.11
+2023-07-21,Canada,584.25
+2023-07-22,Canada,467.6
+2023-07-23,Canada,461.04
+2023-07-24,Canada,558.15
+2023-07-25,Canada,628.79
+2023-07-26,Canada,604.15
+2023-07-27,Canada,658.48
+2023-07-28,Canada,523.08
+2023-07-29,Canada,573.82
+2023-07-30,Canada,543.22
+2023-07-31,Canada,529.95
+2023-08-01,Canada,565.4
+2023-08-02,Canada,515.6
+2023-08-03,Canada,624.79
+2023-08-04,Canada,519.49
+2023-08-05,Canada,360.62
+2023-08-06,Canada,482.88
+2023-08-07,Canada,506.65
+2023-08-08,Canada,737.03
+2023-08-09,Canada,502.4
+2023-08-10,Canada,490.67
+2023-08-11,Canada,604.33
+2023-08-12,Canada,576.3
+2023-08-13,Canada,462.07
+2023-08-14,Canada,516.32
+2023-08-15,Canada,654.83
+2023-08-16,Canada,447.79
+2023-08-17,Canada,453.49
+2023-08-18,Canada,507.29
+2023-08-19,Canada,578.76
+2023-08-20,Canada,473.64
+2023-08-21,Canada,557.07
+2023-08-22,Canada,682.6
+2023-08-23,Canada,767.22
+2023-08-24,Canada,535.85
+2023-08-25,Canada,516.72
+2023-08-26,Canada,586.7
+2023-08-27,Canada,403.11
+2023-08-28,Canada,610.33
+2023-08-29,Canada,520.82
+2023-08-30,Canada,612.35
+2023-08-31,Canada,552.3
+2023-09-01,Canada,452.95
+2023-09-02,Canada,419.88
+2023-09-03,Canada,504.02
+2023-09-04,Canada,601.85
+2023-09-05,Canada,578.15
+2023-09-06,Canada,604.03
+2023-09-07,Canada,602.12
+2023-09-08,Canada,448.02
+2023-09-09,Canada,513.8
+2023-09-10,Canada,531.36
+2023-09-11,Canada,700.02
+2023-09-12,Canada,556.58
+2023-09-13,Canada,562.04
+2023-09-14,Canada,611.38
+2023-09-15,Canada,553.5
+2023-09-16,Canada,439.01
+2023-09-17,Canada,457.88
+2023-09-18,Canada,565.14
+2023-09-19,Canada,522.58
+2023-09-20,Canada,563.06
+2023-09-21,Canada,563.62
+2023-09-22,Canada,562.31
+2023-09-23,Canada,433.84
+2023-09-24,Canada,373.86
+2023-09-25,Canada,407.81
+2023-09-26,Canada,491.74
+2023-09-27,Canada,498.36
+2023-09-28,Canada,546.91
+2023-09-29,Canada,430.53
+2023-09-30,Canada,428.43
+2023-10-01,Canada,435.68
+2023-10-02,Canada,502.19
+2023-10-03,Canada,672.28
+2023-10-04,Canada,639.87
+2023-10-05,Canada,559.72
+2023-10-06,Canada,475.79
+2023-10-07,Canada,445.07
+2023-10-08,Canada,501.12
+2023-10-09,Canada,569.83
+2023-10-10,Canada,519.48
+2023-10-11,Canada,598.48
+2023-10-12,Canada,424.84
+2023-10-13,Canada,519.61
+2023-10-14,Canada,515.77
+2023-10-15,Canada,469.21
+2023-10-16,Canada,653.41
+2023-10-17,Canada,525.43
+2023-10-18,Canada,616.52
+2023-10-19,Canada,564.29
+2023-10-20,Canada,505.24
+2023-10-21,Canada,470.56
+2023-10-22,Canada,496.72
+2023-10-23,Canada,597.25
+2023-10-24,Canada,692.17
+2023-10-25,Canada,607.47
+2023-10-26,Canada,629.46
+2023-10-27,Canada,474.01
+2023-10-28,Canada,527.49
+2023-10-29,Canada,451.33
+2023-10-30,Canada,621.2
+2023-10-31,Canada,761.84
+2023-11-01,Canada,607.17
+2023-11-02,Canada,428.62
+2023-11-03,Canada,490.73
+2023-11-04,Canada,562.92
+2023-11-05,Canada,537.96
+2023-11-06,Canada,574.72
+2023-11-07,Canada,685.97
+2023-11-08,Canada,662.84
+2023-11-09,Canada,677.95
+2023-11-10,Canada,593.3
+2023-11-11,Canada,590.18
+2023-11-12,Canada,535.63
+2023-11-13,Canada,629.94
+2023-11-14,Canada,600.27
+2023-11-15,Canada,592.15
+2023-11-16,Canada,726.28
+2023-11-17,Canada,558.83
+2023-11-18,Canada,558.01
+2023-11-19,Canada,531.52
+2023-11-20,Canada,538.89
+2023-11-21,Canada,636.81
+2023-11-22,Canada,763.66
+2023-11-23,Canada,656.43
+2023-11-24,Canada,441.98
+2023-11-25,Canada,506.31
+2023-11-26,Canada,649.48
+2023-11-27,Canada,577.12
+2023-11-28,Canada,509.53
+2023-11-29,Canada,817.12
+2023-11-30,Canada,680.71
+2023-12-01,Canada,563.98
+2023-12-02,Canada,507.85
+2023-12-03,Canada,618.37
+2023-12-04,Canada,566.54
+2023-12-05,Canada,756.64
+2023-12-06,Canada,725.71
+2023-12-07,Canada,662.84
+2023-12-08,Canada,592.32
+2023-12-09,Canada,532.7
+2023-12-10,Canada,630.6
+2023-12-11,Canada,556.0
+2023-12-12,Canada,548.42
+2023-12-13,Canada,749.21
+2023-12-14,Canada,709.42
+2023-12-15,Canada,630.6
+2023-12-16,Canada,584.59
+2023-12-17,Canada,551.85
+2023-12-18,Canada,695.59
+2023-12-19,Canada,693.76
+2023-12-20,Canada,673.03
+2023-12-21,Canada,650.31
+2023-12-22,Canada,758.95
+2023-12-23,Canada,452.1
+2023-12-24,Canada,623.25
+2023-12-25,Canada,519.91
+2023-12-26,Canada,705.37
+2023-12-27,Canada,694.2
+2023-12-28,Canada,518.95
+2023-12-29,Canada,654.97
+2023-12-30,Canada,558.22
+2023-12-31,Canada,450.57
+2024-01-01,Canada,734.68
+2024-01-02,Canada,858.67
+2024-01-03,Canada,884.8
+2024-01-04,Canada,739.89
+2024-01-05,Canada,644.82
+2024-01-06,Canada,694.88
+2024-01-07,Canada,741.72
+2024-01-08,Canada,776.23
+2024-01-09,Canada,665.13
+2024-01-10,Canada,786.82
+2024-01-11,Canada,764.25
+2024-01-12,Canada,513.73
+2024-01-13,Canada,647.8
+2024-01-14,Canada,803.58
+2024-01-15,Canada,752.63
+2024-01-16,Canada,902.56
+2024-01-17,Canada,802.91
+2024-01-18,Canada,735.79
+2024-01-19,Canada,701.6
+2024-01-20,Canada,565.51
+2024-01-21,Canada,570.66
+2024-01-22,Canada,822.78
+2024-01-23,Canada,912.65
+2024-01-24,Canada,707.13
+2024-01-25,Canada,846.22
+2024-01-26,Canada,677.96
+2024-01-27,Canada,666.12
+2024-01-28,Canada,695.08
+2024-01-29,Canada,815.93
+2024-01-30,Canada,807.51
+2024-01-31,Canada,957.33
+2024-02-01,Canada,802.01
+2024-02-02,Canada,750.97
+2024-02-03,Canada,587.28
+2024-02-04,Canada,845.35
+2024-02-05,Canada,784.76
+2024-02-06,Canada,884.37
+2024-02-07,Canada,673.08
+2024-02-08,Canada,709.78
+2024-02-09,Canada,817.0
+2024-02-10,Canada,687.1
+2024-02-11,Canada,526.38
+2024-02-12,Canada,850.0
+2024-02-13,Canada,774.59
+2024-02-14,Canada,991.81
+2024-02-15,Canada,792.23
+2024-02-16,Canada,740.78
+2024-02-17,Canada,770.46
+2024-02-18,Canada,619.4
+2024-02-19,Canada,676.19
+2024-02-20,Canada,821.56
+2024-02-21,Canada,946.43
+2024-02-22,Canada,682.77
+2024-02-23,Canada,586.71
+2024-02-24,Canada,752.27
+2024-02-25,Canada,652.94
+2024-02-26,Canada,741.54
+2024-02-27,Canada,662.7
+2024-02-28,Canada,801.21
+2024-02-29,Canada,822.23
+2024-03-01,Canada,825.67
+2024-03-02,Canada,628.86
+2024-03-03,Canada,853.97
+2024-03-04,Canada,722.59
+2024-03-05,Canada,791.71
+2024-03-06,Canada,1044.66
+2024-03-07,Canada,852.96
+2024-03-08,Canada,700.82
+2024-03-09,Canada,687.03
+2024-03-10,Canada,836.15
+2024-03-11,Canada,934.64
+2024-03-12,Canada,785.09
+2024-03-13,Canada,885.33
+2024-03-14,Canada,848.14
+2024-03-15,Canada,667.24
+2024-03-16,Canada,700.97
+2024-03-17,Canada,725.37
+2024-03-18,Canada,910.26
+2024-03-19,Canada,1003.6
+2024-03-20,Canada,860.52
+2024-03-21,Canada,822.82
+2024-03-22,Canada,822.18
+2024-03-23,Canada,659.98
+2024-03-24,Canada,780.41
+2024-03-25,Canada,796.39
+2024-03-26,Canada,778.42
+2024-03-27,Canada,796.68
+2024-03-28,Canada,995.38
+2024-03-29,Canada,750.14
+2024-03-30,Canada,852.64
+2024-03-31,Canada,686.27
+2024-04-01,Canada,835.52
+2024-04-02,Canada,1136.87
+2024-04-03,Canada,787.69
+2024-04-04,Canada,656.31
+2024-04-05,Canada,884.06
+2024-04-06,Canada,642.64
+2024-04-07,Canada,730.34
+2024-04-08,Canada,751.14
+2024-04-09,Canada,912.12
+2024-04-10,Canada,799.38
+2024-04-11,Canada,831.37
+2024-04-12,Canada,806.78
+2024-04-13,Canada,626.6
+2024-04-14,Canada,669.91
+2024-04-15,Canada,773.17
+2024-04-16,Canada,730.9
+2024-04-17,Canada,854.8
+2024-04-18,Canada,859.81
+2024-04-19,Canada,726.82
+2024-04-20,Canada,687.6
+2024-04-21,Canada,727.21
+2024-04-22,Canada,740.65
+2024-04-23,Canada,951.59
+2024-04-24,Canada,1051.19
+2024-04-25,Canada,796.88
+2024-04-26,Canada,803.99
+2024-04-27,Canada,686.78
+2024-04-28,Canada,756.81
+2024-04-29,Canada,949.5
+2024-04-30,Canada,926.76
+2024-05-01,Canada,701.41
+2024-05-02,Canada,884.01
+2024-05-03,Canada,866.15
+2024-05-04,Canada,683.37
+2024-05-05,Canada,805.57
+2024-05-06,Canada,727.44
+2024-05-07,Canada,711.97
+2024-05-08,Canada,898.58
+2024-05-09,Canada,655.94
+2024-05-10,Canada,726.3
+2024-05-11,Canada,803.01
+2024-05-12,Canada,549.45
+2024-05-13,Canada,664.82
+2024-05-14,Canada,751.53
+2024-05-15,Canada,867.9
+2024-05-16,Canada,786.28
+2024-05-17,Canada,863.94
+2024-05-18,Canada,766.68
+2024-05-19,Canada,746.61
+2024-05-20,Canada,789.88
+2024-05-21,Canada,887.61
+2024-05-22,Canada,774.61
+2024-05-23,Canada,895.78
+2024-05-24,Canada,632.96
+2024-05-25,Canada,747.16
+2024-05-26,Canada,794.52
+2024-05-27,Canada,785.37
+2024-05-28,Canada,818.46
+2024-05-29,Canada,893.01
+2024-05-30,Canada,525.86
+2024-05-31,Canada,746.16
+2024-06-01,Canada,660.17
+2024-06-02,Canada,681.16
+2024-06-03,Canada,818.57
+2024-06-04,Canada,816.13
+2024-06-05,Canada,724.24
+2024-06-06,Canada,775.06
+2024-06-07,Canada,714.48
+2024-06-08,Canada,667.72
+2024-06-09,Canada,687.4
+2024-06-10,Canada,834.89
+2024-06-11,Canada,704.4
+2024-06-12,Canada,842.47
+2024-06-13,Canada,895.17
+2024-06-14,Canada,551.68
+2024-06-15,Canada,661.28
+2024-06-16,Canada,616.07
+2024-06-17,Canada,696.89
+2024-06-18,Canada,709.29
+2024-06-19,Canada,793.92
+2024-06-20,Canada,929.49
+2024-06-21,Canada,580.31
+2024-06-22,Canada,546.35
+2024-06-23,Canada,548.84
+2024-06-24,Canada,864.26
+2024-06-25,Canada,737.57
+2024-06-26,Canada,792.81
+2024-06-27,Canada,710.87
+2024-06-28,Canada,595.11
+2024-06-29,Canada,605.88
+2024-06-30,Canada,826.27
+2024-07-01,Canada,819.43
+2024-07-02,Canada,687.47
+2024-07-03,Canada,840.48
+2024-07-04,Canada,659.39
+2024-07-05,Canada,517.82
+2024-07-06,Canada,686.08
+2024-07-07,Canada,712.64
+2024-07-08,Canada,774.77
+2024-07-09,Canada,708.46
+2024-07-10,Canada,749.22
+2024-07-11,Canada,782.63
+2024-07-12,Canada,675.42
+2024-07-13,Canada,570.91
+2024-07-14,Canada,494.05
+2024-07-15,Canada,683.97
+2024-07-16,Canada,831.25
+2024-07-17,Canada,641.71
+2024-07-18,Canada,757.81
+2024-07-19,Canada,657.56
+2024-07-20,Canada,640.3
+2024-07-21,Canada,664.05
+2024-07-22,Canada,606.4
+2024-07-23,Canada,581.56
+2024-07-24,Canada,687.77
+2024-07-25,Canada,763.83
+2024-07-26,Canada,579.83
+2024-07-27,Canada,528.13
+2024-07-28,Canada,460.75
+2024-07-29,Canada,785.39
+2024-07-30,Canada,778.03
+2024-07-31,Canada,787.56
+2024-08-01,Canada,755.9
+2024-08-02,Canada,650.74
+2024-08-03,Canada,548.89
+2024-08-04,Canada,567.43
+2024-08-05,Canada,604.42
+2024-08-06,Canada,914.89
+2024-08-07,Canada,755.31
+2024-08-08,Canada,628.24
+2024-08-09,Canada,631.36
+2024-08-10,Canada,488.25
+2024-08-11,Canada,671.59
+2024-08-12,Canada,576.62
+2024-08-13,Canada,724.58
+2024-08-14,Canada,785.45
+2024-08-15,Canada,684.64
+2024-08-16,Canada,595.01
+2024-08-17,Canada,547.57
+2024-08-18,Canada,556.22
+2024-08-19,Canada,574.02
+2024-08-20,Canada,636.86
+2024-08-21,Canada,807.86
+2024-08-22,Canada,636.5
+2024-08-23,Canada,525.26
+2024-08-24,Canada,505.81
+2024-08-25,Canada,625.28
+2024-08-26,Canada,657.77
+2024-08-27,Canada,709.04
+2024-08-28,Canada,656.36
+2024-08-29,Canada,680.7
+2024-08-30,Canada,528.68
+2024-08-31,Canada,516.26
+2024-09-01,Canada,609.57
+2024-09-02,Canada,664.82
+2024-09-03,Canada,579.79
+2024-09-04,Canada,601.44
+2024-09-05,Canada,638.71
+2024-09-06,Canada,684.92
+2024-09-07,Canada,406.56
+2024-09-08,Canada,559.24
+2024-09-09,Canada,498.05
+2024-09-10,Canada,602.26
+2024-09-11,Canada,635.98
+2024-09-12,Canada,594.28
+2024-09-13,Canada,527.36
+2024-09-14,Canada,524.92
+2024-09-15,Canada,503.31
+2024-09-16,Canada,489.07
+2024-09-17,Canada,709.13
+2024-09-18,Canada,721.63
+2024-09-19,Canada,686.14
+2024-09-20,Canada,457.44
+2024-09-21,Canada,541.34
+2024-09-22,Canada,579.67
+2024-09-23,Canada,518.37
+2024-09-24,Canada,647.7
+2024-09-25,Canada,651.43
+2024-09-26,Canada,759.8
+2024-09-27,Canada,690.18
+2024-09-28,Canada,418.03
+2024-09-29,Canada,696.63
+2024-09-30,Canada,526.83
+2024-10-01,Canada,723.77
+2024-10-02,Canada,738.58
+2024-10-03,Canada,548.89
+2024-10-04,Canada,595.22
+2024-10-05,Canada,517.02
+2024-10-06,Canada,573.65
+2024-10-07,Canada,610.42
+2024-10-08,Canada,743.55
+2024-10-09,Canada,670.55
+2024-10-10,Canada,613.86
+2024-10-11,Canada,639.33
+2024-10-12,Canada,563.55
+2024-10-13,Canada,588.81
+2024-10-14,Canada,550.31
+2024-10-15,Canada,572.76
+2024-10-16,Canada,624.01
+2024-10-17,Canada,584.5
+2024-10-18,Canada,623.6
+2024-10-19,Canada,593.84
+2024-10-20,Canada,536.19
+2024-10-21,Canada,707.57
+2024-10-22,Canada,770.26
+2024-10-23,Canada,696.53
+2024-10-24,Canada,575.57
+2024-10-25,Canada,685.34
+2024-10-26,Canada,533.96
+2024-10-27,Canada,561.45
+2024-10-28,Canada,586.62
+2024-10-29,Canada,598.7
+2024-10-30,Canada,565.01
+2024-10-31,Canada,696.56
+2024-11-01,Canada,529.63
+2024-11-02,Canada,746.13
+2024-11-03,Canada,488.19
+2024-11-04,Canada,527.23
+2024-11-05,Canada,722.45
+2024-11-06,Canada,824.77
+2024-11-07,Canada,663.09
+2024-11-08,Canada,635.16
+2024-11-09,Canada,432.26
+2024-11-10,Canada,524.67
+2024-11-11,Canada,550.48
+2024-11-12,Canada,535.42
+2024-11-13,Canada,719.58
+2024-11-14,Canada,489.83
+2024-11-15,Canada,509.48
+2024-11-16,Canada,529.22
+2024-11-17,Canada,524.12
+2024-11-18,Canada,674.98
+2024-11-19,Canada,732.77
+2024-11-20,Canada,801.61
+2024-11-21,Canada,745.67
+2024-11-22,Canada,702.71
+2024-11-23,Canada,577.38
+2024-11-24,Canada,616.15
+2024-11-25,Canada,698.48
+2024-11-26,Canada,734.36
+2024-11-27,Canada,704.45
+2024-11-28,Canada,671.05
+2024-11-29,Canada,569.79
+2024-11-30,Canada,620.27
+2024-12-01,Canada,601.0
+2024-12-02,Canada,619.43
+2024-12-03,Canada,679.85
+2024-12-04,Canada,646.77
+2024-12-05,Canada,799.05
+2024-12-06,Canada,652.53
+2024-12-07,Canada,541.62
+2024-12-08,Canada,682.47
+2024-12-09,Canada,642.51
+2024-12-10,Canada,628.41
+2024-12-11,Canada,869.57
+2024-12-12,Canada,684.91
+2024-12-13,Canada,629.4
+2024-12-14,Canada,621.71
+2024-12-15,Canada,724.41
+2024-12-16,Canada,707.12
+2024-12-17,Canada,662.84
+2024-12-18,Canada,845.15
+2024-12-19,Canada,706.18
+2024-12-20,Canada,831.51
+2024-12-21,Canada,633.57
+2024-12-22,Canada,477.51
+2024-12-23,Canada,753.53
+2024-12-24,Canada,978.1
+2024-12-25,Canada,966.29
+2024-12-26,Canada,936.73
+2024-12-27,Canada,609.37
+2024-12-28,Canada,720.02
+2024-12-29,Canada,610.38
+2024-12-30,Canada,759.88
+2024-12-31,Canada,688.07
+2025-01-01,Canada,766.0
+2025-01-02,Canada,720.91
+2025-01-03,Canada,785.77
+2025-01-04,Canada,726.61
+2025-01-05,Canada,705.25
+2025-01-06,Canada,633.28
+2025-01-07,Canada,798.36
+2025-01-08,Canada,773.65
+2025-01-09,Canada,886.75
+2025-01-10,Canada,828.45
+2025-01-11,Canada,764.29
+2025-01-12,Canada,635.05
+2025-01-13,Canada,518.95
+2025-01-14,Canada,668.45
+2025-01-15,Canada,1017.28
+2025-01-16,Canada,781.55
+2025-01-17,Canada,675.26
+2025-01-18,Canada,830.11
+2025-01-19,Canada,822.17
+2025-01-20,Canada,792.42
+2025-01-21,Canada,836.31
+2025-01-22,Canada,873.77
+2025-01-23,Canada,861.58
+2025-01-24,Canada,903.45
+2025-01-25,Canada,743.97
+2025-01-26,Canada,792.24
+2025-01-27,Canada,919.66
+2025-01-28,Canada,760.49
+2025-01-29,Canada,987.99
+2025-01-30,Canada,825.39
+2025-01-31,Canada,539.64
+2025-02-01,Canada,537.66
+2025-02-02,Canada,652.21
+2025-02-03,Canada,874.48
+2025-02-04,Canada,913.86
+2025-02-05,Canada,943.45
+2025-02-06,Canada,1075.64
+2025-02-07,Canada,667.39
+2025-02-08,Canada,732.77
+2025-02-09,Canada,783.95
+2025-02-10,Canada,762.72
+2025-02-11,Canada,920.42
+2025-02-12,Canada,758.65
+2025-02-13,Canada,1036.34
+2025-02-14,Canada,734.98
+2025-02-15,Canada,929.45
+2025-02-16,Canada,765.58
+2025-02-17,Canada,954.83
+2025-02-18,Canada,925.72
+2025-02-19,Canada,949.87
+2025-02-20,Canada,836.74
+2025-02-21,Canada,823.97
+2025-02-22,Canada,787.13
+2025-02-23,Canada,706.22
+2025-02-24,Canada,848.98
+2025-02-25,Canada,875.36
+2025-02-26,Canada,1232.9
+2025-02-27,Canada,901.87
+2025-02-28,Canada,975.44
+2025-03-01,Canada,749.76
+2025-03-02,Canada,813.77
+2025-03-03,Canada,733.99
+2025-03-04,Canada,904.35
+2025-03-05,Canada,1002.02
+2025-03-06,Canada,1097.32
+2025-03-07,Canada,853.96
+2025-03-08,Canada,904.73
+2025-03-09,Canada,858.62
+2025-03-10,Canada,1053.05
+2025-03-11,Canada,958.02
+2025-03-12,Canada,1269.44
+2025-03-13,Canada,876.04
+2025-03-14,Canada,761.91
+2025-03-15,Canada,668.83
+2025-03-16,Canada,1028.65
+2025-03-17,Canada,975.21
+2025-03-18,Canada,933.14
+2025-03-19,Canada,1142.52
+2025-03-20,Canada,1013.93
+2025-03-21,Canada,1043.88
+2025-03-22,Canada,641.11
+2025-03-23,Canada,782.85
+2025-03-24,Canada,843.35
+2025-03-25,Canada,745.83
+2025-03-26,Canada,1125.63
+2025-03-27,Canada,910.5
+2025-03-28,Canada,923.6
+2025-03-29,Canada,1014.42
+2025-03-30,Canada,777.22
+2025-03-31,Canada,850.69
+2025-04-01,Canada,994.3
+2025-04-02,Canada,1120.0
+2025-04-03,Canada,879.22
+2025-04-04,Canada,785.77
+2025-04-05,Canada,892.49
+2025-04-06,Canada,849.8
+2025-04-07,Canada,676.95
+2025-04-08,Canada,836.93
+2025-04-09,Canada,1182.45
+2025-04-10,Canada,989.13
+2025-04-11,Canada,772.35
+2025-04-12,Canada,775.54
+2025-04-13,Canada,813.6
+2025-04-14,Canada,975.29
+2025-04-15,Canada,820.21
+2025-04-16,Canada,899.38
+2025-04-17,Canada,972.64
+2025-04-18,Canada,838.03
+2025-04-19,Canada,843.89
+2025-04-20,Canada,690.48
+2025-04-21,Canada,931.6
+2025-04-22,Canada,1104.43
+2025-04-23,Canada,1054.74
+2025-04-24,Canada,953.59
+2025-04-25,Canada,834.74
+2025-04-26,Canada,707.24
+2025-04-27,Canada,798.96
+2025-04-28,Canada,1022.89
+2025-04-29,Canada,957.16
+2025-04-30,Canada,884.86
+2025-05-01,Canada,877.05
+2025-05-02,Canada,859.18
+2025-05-03,Canada,745.65
+2025-05-04,Canada,846.81
+2025-05-05,Canada,937.35
+2025-05-06,Canada,1066.37
+2025-05-07,Canada,1150.63
+2025-05-08,Canada,1034.89
+2025-05-09,Canada,738.55
+2025-05-10,Canada,689.86
+2025-05-11,Canada,785.72
+2025-05-12,Canada,826.44
+2025-05-13,Canada,823.93
+2025-05-14,Canada,921.42
+2025-05-15,Canada,862.89
+2025-05-16,Canada,756.73
+2025-05-17,Canada,736.44
+2025-05-18,Canada,895.1
+2025-05-19,Canada,884.56
+2025-05-20,Canada,1223.08
+2025-05-21,Canada,981.21
+2025-05-22,Canada,872.51
+2025-05-23,Canada,813.38
+2025-05-24,Canada,779.12
+2025-05-25,Canada,814.62
+2025-05-26,Canada,1065.13
+2025-05-27,Canada,836.35
+2025-05-28,Canada,1046.33
+2025-05-29,Canada,913.79
+2025-05-30,Canada,650.49
+2025-05-31,Canada,814.03
+2025-06-01,Canada,879.08
+2025-06-02,Canada,753.74
+2025-06-03,Canada,915.95
+2025-06-04,Canada,740.82
+2025-06-05,Canada,745.31
+2025-06-06,Canada,888.45
+2025-06-07,Canada,692.37
+2025-06-08,Canada,650.97
+2025-06-09,Canada,849.4
+2025-06-10,Canada,845.45
+2025-06-11,Canada,866.94
+2025-06-12,Canada,939.89
+2025-06-13,Canada,667.74
+2025-06-14,Canada,642.61
+2025-06-15,Canada,751.62
+2025-06-16,Canada,906.78
+2025-06-17,Canada,1017.87
+2025-06-18,Canada,830.57
+2025-06-19,Canada,943.28
+2025-06-20,Canada,690.26
+2025-06-21,Canada,863.0
+2025-06-22,Canada,625.93
+2025-06-23,Canada,924.45
+2025-06-24,Canada,801.26
+2025-06-25,Canada,1099.76
+2025-06-26,Canada,891.02
+2025-06-27,Canada,656.42
+2025-06-28,Canada,650.91
+2025-06-29,Canada,777.28
+2025-06-30,Canada,880.82
+2025-07-01,Canada,845.76
+2025-07-02,Canada,873.26
+2025-07-03,Canada,890.04
+2025-07-04,Canada,744.55
+2025-07-05,Canada,575.14
+2025-07-06,Canada,628.72
+2025-07-07,Canada,788.24
+2025-07-08,Canada,958.08
+2025-07-09,Canada,1016.49
+2025-07-10,Canada,874.39
+2025-07-11,Canada,743.15
+2025-07-12,Canada,727.21
+2025-07-13,Canada,628.16
+2025-07-14,Canada,737.5
+2025-07-15,Canada,738.4
+2025-07-16,Canada,709.36
+2025-07-17,Canada,815.0
+2025-07-18,Canada,719.72
+2025-07-19,Canada,707.91
+2025-07-20,Canada,713.05
+2025-07-21,Canada,757.82
+2025-07-22,Canada,856.83
+2025-07-23,Canada,813.69
+2025-07-24,Canada,806.23
+2025-07-25,Canada,630.05
+2025-07-26,Canada,669.57
+2025-07-27,Canada,708.75
+2025-07-28,Canada,664.03
+2025-07-29,Canada,792.53
+2025-07-30,Canada,742.1
+2025-07-31,Canada,705.85
+2025-08-01,Canada,585.65
+2025-08-02,Canada,724.53
+2025-08-03,Canada,726.12
+2025-08-04,Canada,754.27
+2025-08-05,Canada,955.98
+2025-08-06,Canada,769.49
+2025-08-07,Canada,1008.83
+2025-08-08,Canada,646.66
+2025-08-09,Canada,636.65
+2025-08-10,Canada,602.19
+2025-08-11,Canada,727.25
+2025-08-12,Canada,835.8
+2025-08-13,Canada,763.3
+2025-08-14,Canada,882.23
+2025-08-15,Canada,672.46
+2025-08-16,Canada,627.26
+2025-08-17,Canada,554.24
+2025-08-18,Canada,719.39
+2025-08-19,Canada,735.61
+2025-08-20,Canada,706.25
+2025-08-21,Canada,649.36
+2025-08-22,Canada,850.33
+2025-08-23,Canada,579.67
+2025-08-24,Canada,505.91
+2025-08-25,Canada,618.71
+2025-08-26,Canada,732.7
+2025-08-27,Canada,800.81
+2025-08-28,Canada,753.62
+2025-08-29,Canada,687.15
+2025-08-30,Canada,545.29
+2025-08-31,Canada,630.29
+2025-09-01,Canada,597.06
+2025-09-02,Canada,674.5
+2025-09-03,Canada,661.2
+2025-09-04,Canada,599.19
+2025-09-05,Canada,709.13
+2025-09-06,Canada,633.33
+2025-09-07,Canada,669.86
+2025-09-08,Canada,663.99
+2025-09-09,Canada,789.36
+2025-09-10,Canada,580.88
+2025-09-11,Canada,764.81
+2025-09-12,Canada,637.1
+2025-09-13,Canada,624.27
+2025-09-14,Canada,622.46
+2025-09-15,Canada,578.68
+2025-09-16,Canada,588.52
+2025-09-17,Canada,669.65
+2025-09-18,Canada,735.97
+2025-09-19,Canada,672.09
+2025-09-20,Canada,483.04
+2025-09-21,Canada,523.03
+2025-09-22,Canada,597.22
+2025-09-23,Canada,684.46
+2025-09-24,Canada,610.78
+2025-09-25,Canada,570.23
+2025-09-26,Canada,558.36
+2025-09-27,Canada,582.98
+2025-09-28,Canada,508.28
+2025-09-29,Canada,644.47
+2025-09-30,Canada,805.8
+2025-10-01,Canada,616.21
+2025-10-02,Canada,671.01
+2025-10-03,Canada,696.44
+2025-10-04,Canada,548.93
+2025-10-05,Canada,552.55
+2025-10-06,Canada,746.68
+2025-10-07,Canada,690.76
+2025-10-08,Canada,829.93
+2025-10-09,Canada,726.28
+2025-10-10,Canada,597.24
+2025-10-11,Canada,614.14
+2025-10-12,Canada,619.45
+2025-10-13,Canada,739.65
+2025-10-14,Canada,674.04
+2025-10-15,Canada,741.28
+2025-10-16,Canada,690.45
+2025-10-17,Canada,680.54
+2025-10-18,Canada,513.3
+2025-10-19,Canada,674.89
+2025-10-20,Canada,701.91
+2025-10-21,Canada,613.09
+2025-10-22,Canada,852.71
+2025-10-23,Canada,890.93
+2025-10-24,Canada,710.32
+2025-10-25,Canada,692.99
+2025-10-26,Canada,614.51
+2025-10-27,Canada,538.41
+2025-10-28,Canada,573.88
+2025-10-29,Canada,777.13
+2025-10-30,Canada,661.08
+2025-10-31,Canada,572.0
+2025-11-01,Canada,595.24
+2025-11-02,Canada,662.39
+2025-11-03,Canada,563.26
+2025-11-04,Canada,707.58
+2025-11-05,Canada,904.15
+2025-11-06,Canada,629.41
+2025-11-07,Canada,720.81
+2025-11-08,Canada,574.01
+2025-11-09,Canada,668.08
+2025-11-10,Canada,785.02
+2025-11-11,Canada,828.37
+2025-11-12,Canada,863.82
+2025-11-13,Canada,633.88
+2025-11-14,Canada,753.3
+2025-11-15,Canada,557.17
+2025-11-16,Canada,658.62
+2025-11-17,Canada,728.73
+2025-11-18,Canada,820.47
+2025-11-19,Canada,826.14
+2025-11-20,Canada,674.1
+2025-11-21,Canada,568.01
+2025-11-22,Canada,699.54
+2025-11-23,Canada,666.35
+2025-11-24,Canada,820.99
+2025-11-25,Canada,787.33
+2025-11-26,Canada,674.11
+2025-11-27,Canada,854.9
+2025-11-28,Canada,661.64
+2025-11-29,Canada,673.58
+2025-11-30,Canada,614.36
+2025-12-01,Canada,882.95
+2025-12-02,Canada,724.1
+2025-12-03,Canada,795.47
+2025-12-04,Canada,793.5
+2025-12-05,Canada,615.36
+2025-12-06,Canada,688.09
+2025-12-07,Canada,813.26
+2025-12-08,Canada,710.09
+2025-12-09,Canada,867.3
+2025-12-10,Canada,568.49
+2025-12-11,Canada,798.03
+2025-12-12,Canada,697.62
+2025-12-13,Canada,610.94
+2025-12-14,Canada,788.14
+2025-12-15,Canada,742.21
+2025-12-16,Canada,829.73
+2025-12-17,Canada,829.37
+2025-12-18,Canada,632.14
+2025-12-19,Canada,641.41
+2025-12-20,Canada,773.77
+2025-12-21,Canada,533.51
+2025-12-22,Canada,718.29
+2025-12-23,Canada,826.55
+2025-12-24,Canada,1075.74
+2025-12-25,Canada,918.29
+2025-12-26,Canada,709.28
+2025-12-27,Canada,821.66
+2025-12-28,Canada,666.55
+2025-12-29,Canada,908.11
+2025-12-30,Canada,744.04
+2025-12-31,Canada,1028.2
+2023-01-01,Australia,415.05
+2023-01-02,Australia,423.51
+2023-01-03,Australia,516.46
+2023-01-04,Australia,561.44
+2023-01-05,Australia,483.03
+2023-01-06,Australia,495.12
+2023-01-07,Australia,403.56
+2023-01-08,Australia,480.06
+2023-01-09,Australia,520.96
+2023-01-10,Australia,538.95
+2023-01-11,Australia,526.79
+2023-01-12,Australia,535.2
+2023-01-13,Australia,506.53
+2023-01-14,Australia,553.92
+2023-01-15,Australia,508.71
+2023-01-16,Australia,565.4
+2023-01-17,Australia,761.2
+2023-01-18,Australia,604.15
+2023-01-19,Australia,568.8
+2023-01-20,Australia,526.89
+2023-01-21,Australia,399.0
+2023-01-22,Australia,442.41
+2023-01-23,Australia,485.83
+2023-01-24,Australia,611.59
+2023-01-25,Australia,569.09
+2023-01-26,Australia,558.18
+2023-01-27,Australia,560.92
+2023-01-28,Australia,511.54
+2023-01-29,Australia,467.8
+2023-01-30,Australia,485.49
+2023-01-31,Australia,657.99
+2023-02-01,Australia,648.07
+2023-02-02,Australia,452.12
+2023-02-03,Australia,486.99
+2023-02-04,Australia,482.0
+2023-02-05,Australia,531.75
+2023-02-06,Australia,596.81
+2023-02-07,Australia,610.15
+2023-02-08,Australia,646.51
+2023-02-09,Australia,574.79
+2023-02-10,Australia,473.55
+2023-02-11,Australia,466.02
+2023-02-12,Australia,496.04
+2023-02-13,Australia,545.17
+2023-02-14,Australia,464.4
+2023-02-15,Australia,585.02
+2023-02-16,Australia,583.84
+2023-02-17,Australia,506.0
+2023-02-18,Australia,474.4
+2023-02-19,Australia,532.23
+2023-02-20,Australia,484.02
+2023-02-21,Australia,490.37
+2023-02-22,Australia,597.54
+2023-02-23,Australia,642.48
+2023-02-24,Australia,638.89
+2023-02-25,Australia,542.39
+2023-02-26,Australia,419.99
+2023-02-27,Australia,547.91
+2023-02-28,Australia,636.62
+2023-03-01,Australia,645.24
+2023-03-02,Australia,634.65
+2023-03-03,Australia,478.76
+2023-03-04,Australia,505.84
+2023-03-05,Australia,541.93
+2023-03-06,Australia,626.69
+2023-03-07,Australia,564.22
+2023-03-08,Australia,612.31
+2023-03-09,Australia,407.0
+2023-03-10,Australia,503.05
+2023-03-11,Australia,475.11
+2023-03-12,Australia,457.25
+2023-03-13,Australia,587.07
+2023-03-14,Australia,626.15
+2023-03-15,Australia,469.75
+2023-03-16,Australia,623.39
+2023-03-17,Australia,487.05
+2023-03-18,Australia,540.86
+2023-03-19,Australia,444.24
+2023-03-20,Australia,581.97
+2023-03-21,Australia,613.27
+2023-03-22,Australia,672.42
+2023-03-23,Australia,620.74
+2023-03-24,Australia,534.57
+2023-03-25,Australia,419.28
+2023-03-26,Australia,434.3
+2023-03-27,Australia,542.04
+2023-03-28,Australia,637.29
+2023-03-29,Australia,604.19
+2023-03-30,Australia,660.25
+2023-03-31,Australia,535.06
+2023-04-01,Australia,456.15
+2023-04-02,Australia,511.93
+2023-04-03,Australia,600.45
+2023-04-04,Australia,664.54
+2023-04-05,Australia,800.53
+2023-04-06,Australia,566.0
+2023-04-07,Australia,549.66
+2023-04-08,Australia,543.01
+2023-04-09,Australia,528.67
+2023-04-10,Australia,549.88
+2023-04-11,Australia,520.91
+2023-04-12,Australia,613.29
+2023-04-13,Australia,535.99
+2023-04-14,Australia,439.42
+2023-04-15,Australia,466.88
+2023-04-16,Australia,463.01
+2023-04-17,Australia,625.09
+2023-04-18,Australia,684.8
+2023-04-19,Australia,581.26
+2023-04-20,Australia,594.62
+2023-04-21,Australia,429.49
+2023-04-22,Australia,484.07
+2023-04-23,Australia,553.05
+2023-04-24,Australia,639.67
+2023-04-25,Australia,581.77
+2023-04-26,Australia,731.16
+2023-04-27,Australia,499.87
+2023-04-28,Australia,467.71
+2023-04-29,Australia,555.55
+2023-04-30,Australia,630.17
+2023-05-01,Australia,612.97
+2023-05-02,Australia,629.31
+2023-05-03,Australia,475.16
+2023-05-04,Australia,459.64
+2023-05-05,Australia,554.74
+2023-05-06,Australia,486.42
+2023-05-07,Australia,451.84
+2023-05-08,Australia,578.71
+2023-05-09,Australia,635.93
+2023-05-10,Australia,712.2
+2023-05-11,Australia,611.57
+2023-05-12,Australia,621.19
+2023-05-13,Australia,504.07
+2023-05-14,Australia,508.89
+2023-05-15,Australia,641.22
+2023-05-16,Australia,548.07
+2023-05-17,Australia,846.96
+2023-05-18,Australia,622.17
+2023-05-19,Australia,560.01
+2023-05-20,Australia,529.39
+2023-05-21,Australia,625.11
+2023-05-22,Australia,615.46
+2023-05-23,Australia,495.44
+2023-05-24,Australia,730.82
+2023-05-25,Australia,563.96
+2023-05-26,Australia,535.6
+2023-05-27,Australia,416.16
+2023-05-28,Australia,535.33
+2023-05-29,Australia,511.2
+2023-05-30,Australia,612.61
+2023-05-31,Australia,595.85
+2023-06-01,Australia,713.73
+2023-06-02,Australia,645.3
+2023-06-03,Australia,487.24
+2023-06-04,Australia,499.97
+2023-06-05,Australia,521.83
+2023-06-06,Australia,675.36
+2023-06-07,Australia,583.49
+2023-06-08,Australia,541.98
+2023-06-09,Australia,573.39
+2023-06-10,Australia,446.06
+2023-06-11,Australia,486.0
+2023-06-12,Australia,435.47
+2023-06-13,Australia,636.01
+2023-06-14,Australia,736.54
+2023-06-15,Australia,609.86
+2023-06-16,Australia,592.95
+2023-06-17,Australia,421.13
+2023-06-18,Australia,493.4
+2023-06-19,Australia,468.34
+2023-06-20,Australia,560.42
+2023-06-21,Australia,641.22
+2023-06-22,Australia,558.01
+2023-06-23,Australia,411.42
+2023-06-24,Australia,387.61
+2023-06-25,Australia,392.98
+2023-06-26,Australia,549.0
+2023-06-27,Australia,705.6
+2023-06-28,Australia,670.11
+2023-06-29,Australia,417.9
+2023-06-30,Australia,569.0
+2023-07-01,Australia,502.31
+2023-07-02,Australia,376.44
+2023-07-03,Australia,490.07
+2023-07-04,Australia,627.66
+2023-07-05,Australia,602.22
+2023-07-06,Australia,447.24
+2023-07-07,Australia,511.67
+2023-07-08,Australia,329.25
+2023-07-09,Australia,441.06
+2023-07-10,Australia,566.79
+2023-07-11,Australia,545.14
+2023-07-12,Australia,520.74
+2023-07-13,Australia,575.76
+2023-07-14,Australia,522.1
+2023-07-15,Australia,502.44
+2023-07-16,Australia,490.95
+2023-07-17,Australia,552.4
+2023-07-18,Australia,580.23
+2023-07-19,Australia,560.41
+2023-07-20,Australia,515.59
+2023-07-21,Australia,445.29
+2023-07-22,Australia,363.82
+2023-07-23,Australia,385.78
+2023-07-24,Australia,463.29
+2023-07-25,Australia,538.22
+2023-07-26,Australia,624.79
+2023-07-27,Australia,497.85
+2023-07-28,Australia,503.76
+2023-07-29,Australia,471.8
+2023-07-30,Australia,415.65
+2023-07-31,Australia,504.11
+2023-08-01,Australia,498.33
+2023-08-02,Australia,605.78
+2023-08-03,Australia,528.65
+2023-08-04,Australia,378.36
+2023-08-05,Australia,418.09
+2023-08-06,Australia,502.88
+2023-08-07,Australia,452.11
+2023-08-08,Australia,531.37
+2023-08-09,Australia,547.35
+2023-08-10,Australia,422.64
+2023-08-11,Australia,460.46
+2023-08-12,Australia,335.76
+2023-08-13,Australia,381.84
+2023-08-14,Australia,513.21
+2023-08-15,Australia,517.3
+2023-08-16,Australia,486.98
+2023-08-17,Australia,500.48
+2023-08-18,Australia,424.02
+2023-08-19,Australia,397.61
+2023-08-20,Australia,438.64
+2023-08-21,Australia,408.7
+2023-08-22,Australia,491.19
+2023-08-23,Australia,479.55
+2023-08-24,Australia,379.25
+2023-08-25,Australia,374.7
+2023-08-26,Australia,465.38
+2023-08-27,Australia,419.77
+2023-08-28,Australia,371.82
+2023-08-29,Australia,393.48
+2023-08-30,Australia,485.51
+2023-08-31,Australia,549.51
+2023-09-01,Australia,407.03
+2023-09-02,Australia,448.02
+2023-09-03,Australia,413.65
+2023-09-04,Australia,462.12
+2023-09-05,Australia,401.21
+2023-09-06,Australia,542.14
+2023-09-07,Australia,440.02
+2023-09-08,Australia,455.33
+2023-09-09,Australia,346.42
+2023-09-10,Australia,401.96
+2023-09-11,Australia,452.26
+2023-09-12,Australia,465.45
+2023-09-13,Australia,507.34
+2023-09-14,Australia,440.81
+2023-09-15,Australia,378.07
+2023-09-16,Australia,455.2
+2023-09-17,Australia,440.72
+2023-09-18,Australia,392.32
+2023-09-19,Australia,504.22
+2023-09-20,Australia,438.88
+2023-09-21,Australia,389.16
+2023-09-22,Australia,459.33
+2023-09-23,Australia,302.74
+2023-09-24,Australia,433.92
+2023-09-25,Australia,417.81
+2023-09-26,Australia,459.32
+2023-09-27,Australia,504.95
+2023-09-28,Australia,484.97
+2023-09-29,Australia,368.03
+2023-09-30,Australia,413.43
+2023-10-01,Australia,396.07
+2023-10-02,Australia,366.34
+2023-10-03,Australia,462.41
+2023-10-04,Australia,562.2
+2023-10-05,Australia,545.92
+2023-10-06,Australia,445.02
+2023-10-07,Australia,327.39
+2023-10-08,Australia,415.35
+2023-10-09,Australia,477.46
+2023-10-10,Australia,515.58
+2023-10-11,Australia,530.44
+2023-10-12,Australia,476.98
+2023-10-13,Australia,408.67
+2023-10-14,Australia,356.39
+2023-10-15,Australia,305.04
+2023-10-16,Australia,454.24
+2023-10-17,Australia,488.7
+2023-10-18,Australia,521.52
+2023-10-19,Australia,387.06
+2023-10-20,Australia,448.25
+2023-10-21,Australia,483.85
+2023-10-22,Australia,402.74
+2023-10-23,Australia,437.76
+2023-10-24,Australia,501.15
+2023-10-25,Australia,614.91
+2023-10-26,Australia,409.17
+2023-10-27,Australia,431.36
+2023-10-28,Australia,355.3
+2023-10-29,Australia,377.61
+2023-10-30,Australia,444.24
+2023-10-31,Australia,569.05
+2023-11-01,Australia,609.65
+2023-11-02,Australia,498.66
+2023-11-03,Australia,408.03
+2023-11-04,Australia,518.34
+2023-11-05,Australia,389.37
+2023-11-06,Australia,422.89
+2023-11-07,Australia,391.79
+2023-11-08,Australia,595.01
+2023-11-09,Australia,537.15
+2023-11-10,Australia,560.85
+2023-11-11,Australia,338.31
+2023-11-12,Australia,490.88
+2023-11-13,Australia,466.17
+2023-11-14,Australia,556.09
+2023-11-15,Australia,416.56
+2023-11-16,Australia,576.82
+2023-11-17,Australia,484.97
+2023-11-18,Australia,412.06
+2023-11-19,Australia,459.08
+2023-11-20,Australia,428.29
+2023-11-21,Australia,481.42
+2023-11-22,Australia,500.49
+2023-11-23,Australia,389.37
+2023-11-24,Australia,499.31
+2023-11-25,Australia,483.3
+2023-11-26,Australia,398.66
+2023-11-27,Australia,502.02
+2023-11-28,Australia,511.93
+2023-11-29,Australia,563.05
+2023-11-30,Australia,473.33
+2023-12-01,Australia,413.66
+2023-12-02,Australia,487.03
+2023-12-03,Australia,441.84
+2023-12-04,Australia,612.6
+2023-12-05,Australia,544.03
+2023-12-06,Australia,492.74
+2023-12-07,Australia,601.01
+2023-12-08,Australia,509.47
+2023-12-09,Australia,481.29
+2023-12-10,Australia,520.96
+2023-12-11,Australia,465.21
+2023-12-12,Australia,545.53
+2023-12-13,Australia,555.99
+2023-12-14,Australia,453.41
+2023-12-15,Australia,469.73
+2023-12-16,Australia,526.13
+2023-12-17,Australia,480.22
+2023-12-18,Australia,433.53
+2023-12-19,Australia,461.56
+2023-12-20,Australia,697.72
+2023-12-21,Australia,543.68
+2023-12-22,Australia,458.35
+2023-12-23,Australia,449.25
+2023-12-24,Australia,393.56
+2023-12-25,Australia,620.17
+2023-12-26,Australia,553.99
+2023-12-27,Australia,693.53
+2023-12-28,Australia,566.57
+2023-12-29,Australia,596.42
+2023-12-30,Australia,490.5
+2023-12-31,Australia,540.17
+2024-01-01,Australia,589.85
+2024-01-02,Australia,640.53
+2024-01-03,Australia,636.14
+2024-01-04,Australia,560.96
+2024-01-05,Australia,641.63
+2024-01-06,Australia,434.54
+2024-01-07,Australia,502.33
+2024-01-08,Australia,556.89
+2024-01-09,Australia,639.51
+2024-01-10,Australia,592.81
+2024-01-11,Australia,612.92
+2024-01-12,Australia,523.07
+2024-01-13,Australia,404.21
+2024-01-14,Australia,514.25
+2024-01-15,Australia,493.54
+2024-01-16,Australia,494.1
+2024-01-17,Australia,649.68
+2024-01-18,Australia,639.27
+2024-01-19,Australia,580.32
+2024-01-20,Australia,544.71
+2024-01-21,Australia,403.23
+2024-01-22,Australia,486.18
+2024-01-23,Australia,788.48
+2024-01-24,Australia,570.89
+2024-01-25,Australia,662.02
+2024-01-26,Australia,511.43
+2024-01-27,Australia,525.68
+2024-01-28,Australia,495.17
+2024-01-29,Australia,633.01
+2024-01-30,Australia,661.18
+2024-01-31,Australia,630.29
+2024-02-01,Australia,549.84
+2024-02-02,Australia,586.65
+2024-02-03,Australia,453.62
+2024-02-04,Australia,574.27
+2024-02-05,Australia,794.86
+2024-02-06,Australia,770.16
+2024-02-07,Australia,737.03
+2024-02-08,Australia,634.12
+2024-02-09,Australia,444.08
+2024-02-10,Australia,454.65
+2024-02-11,Australia,641.48
+2024-02-12,Australia,556.64
+2024-02-13,Australia,617.6
+2024-02-14,Australia,676.31
+2024-02-15,Australia,568.37
+2024-02-16,Australia,501.63
+2024-02-17,Australia,545.8
+2024-02-18,Australia,504.33
+2024-02-19,Australia,568.99
+2024-02-20,Australia,620.36
+2024-02-21,Australia,744.35
+2024-02-22,Australia,642.63
+2024-02-23,Australia,583.99
+2024-02-24,Australia,596.86
+2024-02-25,Australia,562.88
+2024-02-26,Australia,611.95
+2024-02-27,Australia,732.88
+2024-02-28,Australia,766.55
+2024-02-29,Australia,657.72
+2024-03-01,Australia,610.12
+2024-03-02,Australia,510.9
+2024-03-03,Australia,519.65
+2024-03-04,Australia,699.6
+2024-03-05,Australia,739.08
+2024-03-06,Australia,756.72
+2024-03-07,Australia,699.57
+2024-03-08,Australia,614.0
+2024-03-09,Australia,617.14
+2024-03-10,Australia,650.9
+2024-03-11,Australia,717.32
+2024-03-12,Australia,699.56
+2024-03-13,Australia,844.45
+2024-03-14,Australia,701.34
+2024-03-15,Australia,662.43
+2024-03-16,Australia,593.55
+2024-03-17,Australia,607.24
+2024-03-18,Australia,593.9
+2024-03-19,Australia,773.18
+2024-03-20,Australia,977.74
+2024-03-21,Australia,656.15
+2024-03-22,Australia,624.79
+2024-03-23,Australia,546.56
+2024-03-24,Australia,558.3
+2024-03-25,Australia,776.18
+2024-03-26,Australia,658.79
+2024-03-27,Australia,690.57
+2024-03-28,Australia,558.55
+2024-03-29,Australia,565.42
+2024-03-30,Australia,460.77
+2024-03-31,Australia,640.11
+2024-04-01,Australia,877.45
+2024-04-02,Australia,686.97
+2024-04-03,Australia,587.16
+2024-04-04,Australia,766.08
+2024-04-05,Australia,568.69
+2024-04-06,Australia,670.91
+2024-04-07,Australia,575.49
+2024-04-08,Australia,607.47
+2024-04-09,Australia,703.58
+2024-04-10,Australia,800.83
+2024-04-11,Australia,672.43
+2024-04-12,Australia,585.63
+2024-04-13,Australia,566.11
+2024-04-14,Australia,504.19
+2024-04-15,Australia,687.65
+2024-04-16,Australia,563.81
+2024-04-17,Australia,693.54
+2024-04-18,Australia,752.52
+2024-04-19,Australia,643.68
+2024-04-20,Australia,619.19
+2024-04-21,Australia,588.42
+2024-04-22,Australia,745.83
+2024-04-23,Australia,794.22
+2024-04-24,Australia,768.56
+2024-04-25,Australia,762.99
+2024-04-26,Australia,673.77
+2024-04-27,Australia,544.94
+2024-04-28,Australia,494.72
+2024-04-29,Australia,683.1
+2024-04-30,Australia,757.17
+2024-05-01,Australia,819.77
+2024-05-02,Australia,605.41
+2024-05-03,Australia,547.08
+2024-05-04,Australia,602.67
+2024-05-05,Australia,580.43
+2024-05-06,Australia,499.23
+2024-05-07,Australia,736.61
+2024-05-08,Australia,559.07
+2024-05-09,Australia,599.47
+2024-05-10,Australia,707.07
+2024-05-11,Australia,689.83
+2024-05-12,Australia,495.31
+2024-05-13,Australia,613.72
+2024-05-14,Australia,701.41
+2024-05-15,Australia,863.57
+2024-05-16,Australia,629.48
+2024-05-17,Australia,567.38
+2024-05-18,Australia,663.66
+2024-05-19,Australia,547.55
+2024-05-20,Australia,686.31
+2024-05-21,Australia,567.35
+2024-05-22,Australia,688.45
+2024-05-23,Australia,529.2
+2024-05-24,Australia,518.99
+2024-05-25,Australia,608.11
+2024-05-26,Australia,562.46
+2024-05-27,Australia,599.31
+2024-05-28,Australia,619.13
+2024-05-29,Australia,674.86
+2024-05-30,Australia,675.09
+2024-05-31,Australia,654.89
+2024-06-01,Australia,372.97
+2024-06-02,Australia,501.9
+2024-06-03,Australia,625.62
+2024-06-04,Australia,662.03
+2024-06-05,Australia,715.65
+2024-06-06,Australia,662.04
+2024-06-07,Australia,555.51
+2024-06-08,Australia,501.96
+2024-06-09,Australia,532.42
+2024-06-10,Australia,687.16
+2024-06-11,Australia,601.07
+2024-06-12,Australia,666.19
+2024-06-13,Australia,644.53
+2024-06-14,Australia,672.93
+2024-06-15,Australia,507.66
+2024-06-16,Australia,601.1
+2024-06-17,Australia,681.07
+2024-06-18,Australia,642.38
+2024-06-19,Australia,642.64
+2024-06-20,Australia,594.89
+2024-06-21,Australia,539.48
+2024-06-22,Australia,570.06
+2024-06-23,Australia,543.86
+2024-06-24,Australia,598.85
+2024-06-25,Australia,549.52
+2024-06-26,Australia,571.88
+2024-06-27,Australia,764.02
+2024-06-28,Australia,534.39
+2024-06-29,Australia,460.07
+2024-06-30,Australia,608.24
+2024-07-01,Australia,590.55
+2024-07-02,Australia,666.3
+2024-07-03,Australia,623.97
+2024-07-04,Australia,573.12
+2024-07-05,Australia,524.52
+2024-07-06,Australia,414.81
+2024-07-07,Australia,503.56
+2024-07-08,Australia,579.91
+2024-07-09,Australia,746.45
+2024-07-10,Australia,628.4
+2024-07-11,Australia,420.53
+2024-07-12,Australia,518.92
+2024-07-13,Australia,647.76
+2024-07-14,Australia,550.73
+2024-07-15,Australia,495.53
+2024-07-16,Australia,641.21
+2024-07-17,Australia,555.4
+2024-07-18,Australia,479.6
+2024-07-19,Australia,492.98
+2024-07-20,Australia,483.15
+2024-07-21,Australia,379.19
+2024-07-22,Australia,463.98
+2024-07-23,Australia,587.77
+2024-07-24,Australia,568.53
+2024-07-25,Australia,588.11
+2024-07-26,Australia,431.0
+2024-07-27,Australia,508.87
+2024-07-28,Australia,411.55
+2024-07-29,Australia,632.0
+2024-07-30,Australia,457.33
+2024-07-31,Australia,509.64
+2024-08-01,Australia,578.58
+2024-08-02,Australia,594.04
+2024-08-03,Australia,477.43
+2024-08-04,Australia,502.7
+2024-08-05,Australia,519.41
+2024-08-06,Australia,495.87
+2024-08-07,Australia,542.18
+2024-08-08,Australia,462.52
+2024-08-09,Australia,411.83
+2024-08-10,Australia,473.85
+2024-08-11,Australia,400.44
+2024-08-12,Australia,529.08
+2024-08-13,Australia,469.19
+2024-08-14,Australia,586.69
+2024-08-15,Australia,501.19
+2024-08-16,Australia,559.45
+2024-08-17,Australia,462.18
+2024-08-18,Australia,523.17
+2024-08-19,Australia,456.23
+2024-08-20,Australia,551.36
+2024-08-21,Australia,492.43
+2024-08-22,Australia,498.62
+2024-08-23,Australia,456.98
+2024-08-24,Australia,400.47
+2024-08-25,Australia,383.82
+2024-08-26,Australia,411.04
+2024-08-27,Australia,388.75
+2024-08-28,Australia,481.17
+2024-08-29,Australia,557.15
+2024-08-30,Australia,376.7
+2024-08-31,Australia,362.34
+2024-09-01,Australia,539.69
+2024-09-02,Australia,452.12
+2024-09-03,Australia,555.29
+2024-09-04,Australia,587.32
+2024-09-05,Australia,553.72
+2024-09-06,Australia,377.28
+2024-09-07,Australia,417.58
+2024-09-08,Australia,354.77
+2024-09-09,Australia,627.81
+2024-09-10,Australia,428.85
+2024-09-11,Australia,473.04
+2024-09-12,Australia,445.59
+2024-09-13,Australia,376.07
+2024-09-14,Australia,495.94
+2024-09-15,Australia,564.78
+2024-09-16,Australia,455.02
+2024-09-17,Australia,443.96
+2024-09-18,Australia,393.91
+2024-09-19,Australia,492.07
+2024-09-20,Australia,439.24
+2024-09-21,Australia,391.93
+2024-09-22,Australia,447.8
+2024-09-23,Australia,504.1
+2024-09-24,Australia,546.77
+2024-09-25,Australia,517.09
+2024-09-26,Australia,439.31
+2024-09-27,Australia,492.6
+2024-09-28,Australia,425.61
+2024-09-29,Australia,482.71
+2024-09-30,Australia,527.14
+2024-10-01,Australia,436.95
+2024-10-02,Australia,445.57
+2024-10-03,Australia,461.17
+2024-10-04,Australia,399.24
+2024-10-05,Australia,464.74
+2024-10-06,Australia,456.04
+2024-10-07,Australia,546.98
+2024-10-08,Australia,554.15
+2024-10-09,Australia,554.18
+2024-10-10,Australia,583.05
+2024-10-11,Australia,485.58
+2024-10-12,Australia,432.13
+2024-10-13,Australia,518.59
+2024-10-14,Australia,493.23
+2024-10-15,Australia,513.34
+2024-10-16,Australia,490.01
+2024-10-17,Australia,557.15
+2024-10-18,Australia,532.41
+2024-10-19,Australia,429.85
+2024-10-20,Australia,514.26
+2024-10-21,Australia,375.15
+2024-10-22,Australia,534.68
+2024-10-23,Australia,547.94
+2024-10-24,Australia,474.17
+2024-10-25,Australia,603.06
+2024-10-26,Australia,434.14
+2024-10-27,Australia,427.94
+2024-10-28,Australia,499.07
+2024-10-29,Australia,414.24
+2024-10-30,Australia,507.13
+2024-10-31,Australia,588.84
+2024-11-01,Australia,439.7
+2024-11-02,Australia,399.84
+2024-11-03,Australia,528.46
+2024-11-04,Australia,586.39
+2024-11-05,Australia,588.21
+2024-11-06,Australia,535.99
+2024-11-07,Australia,519.93
+2024-11-08,Australia,436.88
+2024-11-09,Australia,397.66
+2024-11-10,Australia,406.39
+2024-11-11,Australia,475.95
+2024-11-12,Australia,493.81
+2024-11-13,Australia,468.99
+2024-11-14,Australia,559.62
+2024-11-15,Australia,506.53
+2024-11-16,Australia,554.15
+2024-11-17,Australia,435.66
+2024-11-18,Australia,542.83
+2024-11-19,Australia,596.64
+2024-11-20,Australia,571.04
+2024-11-21,Australia,606.11
+2024-11-22,Australia,549.63
+2024-11-23,Australia,488.3
+2024-11-24,Australia,468.82
+2024-11-25,Australia,512.42
+2024-11-26,Australia,491.04
+2024-11-27,Australia,543.6
+2024-11-28,Australia,526.18
+2024-11-29,Australia,444.66
+2024-11-30,Australia,505.68
+2024-12-01,Australia,565.54
+2024-12-02,Australia,487.85
+2024-12-03,Australia,621.28
+2024-12-04,Australia,539.21
+2024-12-05,Australia,560.46
+2024-12-06,Australia,482.34
+2024-12-07,Australia,527.03
+2024-12-08,Australia,464.9
+2024-12-09,Australia,628.44
+2024-12-10,Australia,596.92
+2024-12-11,Australia,581.09
+2024-12-12,Australia,506.03
+2024-12-13,Australia,554.84
+2024-12-14,Australia,557.38
+2024-12-15,Australia,535.28
+2024-12-16,Australia,728.09
+2024-12-17,Australia,737.98
+2024-12-18,Australia,621.63
+2024-12-19,Australia,586.74
+2024-12-20,Australia,582.62
+2024-12-21,Australia,463.68
+2024-12-22,Australia,605.16
+2024-12-23,Australia,613.34
+2024-12-24,Australia,665.04
+2024-12-25,Australia,715.61
+2024-12-26,Australia,753.98
+2024-12-27,Australia,576.47
+2024-12-28,Australia,520.83
+2024-12-29,Australia,642.12
+2024-12-30,Australia,671.9
+2024-12-31,Australia,635.26
+2025-01-01,Australia,675.84
+2025-01-02,Australia,653.26
+2025-01-03,Australia,602.1
+2025-01-04,Australia,451.53
+2025-01-05,Australia,452.53
+2025-01-06,Australia,549.37
+2025-01-07,Australia,596.63
+2025-01-08,Australia,637.89
+2025-01-09,Australia,703.01
+2025-01-10,Australia,578.54
+2025-01-11,Australia,564.85
+2025-01-12,Australia,484.67
+2025-01-13,Australia,594.12
+2025-01-14,Australia,738.8
+2025-01-15,Australia,757.48
+2025-01-16,Australia,609.92
+2025-01-17,Australia,615.47
+2025-01-18,Australia,713.0
+2025-01-19,Australia,579.49
+2025-01-20,Australia,589.32
+2025-01-21,Australia,690.52
+2025-01-22,Australia,730.31
+2025-01-23,Australia,669.97
+2025-01-24,Australia,614.3
+2025-01-25,Australia,476.28
+2025-01-26,Australia,524.39
+2025-01-27,Australia,644.37
+2025-01-28,Australia,705.45
+2025-01-29,Australia,686.95
+2025-01-30,Australia,681.32
+2025-01-31,Australia,633.53
+2025-02-01,Australia,650.13
+2025-02-02,Australia,597.27
+2025-02-03,Australia,700.84
+2025-02-04,Australia,685.8
+2025-02-05,Australia,802.49
+2025-02-06,Australia,741.06
+2025-02-07,Australia,707.06
+2025-02-08,Australia,649.33
+2025-02-09,Australia,658.78
+2025-02-10,Australia,672.61
+2025-02-11,Australia,768.21
+2025-02-12,Australia,861.35
+2025-02-13,Australia,664.69
+2025-02-14,Australia,602.11
+2025-02-15,Australia,621.2
+2025-02-16,Australia,656.44
+2025-02-17,Australia,623.12
+2025-02-18,Australia,751.18
+2025-02-19,Australia,766.89
+2025-02-20,Australia,537.44
+2025-02-21,Australia,643.49
+2025-02-22,Australia,605.2
+2025-02-23,Australia,622.04
+2025-02-24,Australia,820.36
+2025-02-25,Australia,656.31
+2025-02-26,Australia,708.32
+2025-02-27,Australia,509.21
+2025-02-28,Australia,630.81
+2025-03-01,Australia,594.98
+2025-03-02,Australia,602.78
+2025-03-03,Australia,804.0
+2025-03-04,Australia,857.74
+2025-03-05,Australia,802.55
+2025-03-06,Australia,716.64
+2025-03-07,Australia,760.05
+2025-03-08,Australia,629.74
+2025-03-09,Australia,584.97
+2025-03-10,Australia,569.13
+2025-03-11,Australia,743.4
+2025-03-12,Australia,875.24
+2025-03-13,Australia,963.53
+2025-03-14,Australia,687.69
+2025-03-15,Australia,578.11
+2025-03-16,Australia,560.96
+2025-03-17,Australia,770.21
+2025-03-18,Australia,623.4
+2025-03-19,Australia,861.73
+2025-03-20,Australia,836.78
+2025-03-21,Australia,723.11
+2025-03-22,Australia,623.68
+2025-03-23,Australia,702.44
+2025-03-24,Australia,741.34
+2025-03-25,Australia,720.85
+2025-03-26,Australia,992.79
+2025-03-27,Australia,733.28
+2025-03-28,Australia,754.4
+2025-03-29,Australia,456.5
+2025-03-30,Australia,761.45
+2025-03-31,Australia,857.4
+2025-04-01,Australia,800.42
+2025-04-02,Australia,869.3
+2025-04-03,Australia,818.93
+2025-04-04,Australia,638.29
+2025-04-05,Australia,686.66
+2025-04-06,Australia,597.14
+2025-04-07,Australia,676.5
+2025-04-08,Australia,906.23
+2025-04-09,Australia,910.48
+2025-04-10,Australia,702.62
+2025-04-11,Australia,630.72
+2025-04-12,Australia,594.21
+2025-04-13,Australia,718.97
+2025-04-14,Australia,641.6
+2025-04-15,Australia,831.36
+2025-04-16,Australia,886.76
+2025-04-17,Australia,758.09
+2025-04-18,Australia,773.69
+2025-04-19,Australia,619.01
+2025-04-20,Australia,642.06
+2025-04-21,Australia,641.54
+2025-04-22,Australia,891.42
+2025-04-23,Australia,736.16
+2025-04-24,Australia,795.09
+2025-04-25,Australia,681.13
+2025-04-26,Australia,558.66
+2025-04-27,Australia,607.74
+2025-04-28,Australia,842.87
+2025-04-29,Australia,809.11
+2025-04-30,Australia,708.34
+2025-05-01,Australia,786.11
+2025-05-02,Australia,670.57
+2025-05-03,Australia,898.33
+2025-05-04,Australia,673.29
+2025-05-05,Australia,684.79
+2025-05-06,Australia,917.51
+2025-05-07,Australia,622.89
+2025-05-08,Australia,760.58
+2025-05-09,Australia,838.68
+2025-05-10,Australia,620.72
+2025-05-11,Australia,510.92
+2025-05-12,Australia,677.07
+2025-05-13,Australia,911.87
+2025-05-14,Australia,827.31
+2025-05-15,Australia,669.47
+2025-05-16,Australia,614.57
+2025-05-17,Australia,580.91
+2025-05-18,Australia,665.65
+2025-05-19,Australia,815.7
+2025-05-20,Australia,864.34
+2025-05-21,Australia,825.07
+2025-05-22,Australia,617.92
+2025-05-23,Australia,556.01
+2025-05-24,Australia,654.28
+2025-05-25,Australia,528.15
+2025-05-26,Australia,674.9
+2025-05-27,Australia,784.87
+2025-05-28,Australia,666.35
+2025-05-29,Australia,636.18
+2025-05-30,Australia,644.8
+2025-05-31,Australia,642.84
+2025-06-01,Australia,699.83
+2025-06-02,Australia,733.31
+2025-06-03,Australia,752.57
+2025-06-04,Australia,692.0
+2025-06-05,Australia,622.46
+2025-06-06,Australia,602.7
+2025-06-07,Australia,626.03
+2025-06-08,Australia,635.56
+2025-06-09,Australia,503.05
+2025-06-10,Australia,664.64
+2025-06-11,Australia,855.59
+2025-06-12,Australia,709.02
+2025-06-13,Australia,523.91
+2025-06-14,Australia,752.34
+2025-06-15,Australia,598.3
+2025-06-16,Australia,691.32
+2025-06-17,Australia,755.54
+2025-06-18,Australia,701.93
+2025-06-19,Australia,629.59
+2025-06-20,Australia,777.72
+2025-06-21,Australia,645.23
+2025-06-22,Australia,647.56
+2025-06-23,Australia,693.55
+2025-06-24,Australia,622.42
+2025-06-25,Australia,831.1
+2025-06-26,Australia,608.39
+2025-06-27,Australia,628.86
+2025-06-28,Australia,453.81
+2025-06-29,Australia,436.57
+2025-06-30,Australia,660.53
+2025-07-01,Australia,626.59
+2025-07-02,Australia,537.98
+2025-07-03,Australia,706.76
+2025-07-04,Australia,748.01
+2025-07-05,Australia,646.24
+2025-07-06,Australia,549.29
+2025-07-07,Australia,624.35
+2025-07-08,Australia,752.7
+2025-07-09,Australia,785.92
+2025-07-10,Australia,623.7
+2025-07-11,Australia,586.84
+2025-07-12,Australia,562.43
+2025-07-13,Australia,592.41
+2025-07-14,Australia,601.48
+2025-07-15,Australia,657.05
+2025-07-16,Australia,791.22
+2025-07-17,Australia,730.07
+2025-07-18,Australia,605.6
+2025-07-19,Australia,641.78
+2025-07-20,Australia,519.18
+2025-07-21,Australia,715.77
+2025-07-22,Australia,695.98
+2025-07-23,Australia,926.57
+2025-07-24,Australia,535.52
+2025-07-25,Australia,515.07
+2025-07-26,Australia,547.81
+2025-07-27,Australia,559.24
+2025-07-28,Australia,724.91
+2025-07-29,Australia,589.39
+2025-07-30,Australia,723.44
+2025-07-31,Australia,698.48
+2025-08-01,Australia,597.39
+2025-08-02,Australia,452.71
+2025-08-03,Australia,612.24
+2025-08-04,Australia,661.51
+2025-08-05,Australia,674.16
+2025-08-06,Australia,656.28
+2025-08-07,Australia,618.13
+2025-08-08,Australia,535.76
+2025-08-09,Australia,541.21
+2025-08-10,Australia,516.4
+2025-08-11,Australia,508.69
+2025-08-12,Australia,540.24
+2025-08-13,Australia,572.78
+2025-08-14,Australia,607.38
+2025-08-15,Australia,530.1
+2025-08-16,Australia,507.05
+2025-08-17,Australia,536.53
+2025-08-18,Australia,515.33
+2025-08-19,Australia,715.23
+2025-08-20,Australia,599.9
+2025-08-21,Australia,552.27
+2025-08-22,Australia,554.17
+2025-08-23,Australia,379.67
+2025-08-24,Australia,451.48
+2025-08-25,Australia,614.06
+2025-08-26,Australia,474.75
+2025-08-27,Australia,693.4
+2025-08-28,Australia,679.08
+2025-08-29,Australia,494.13
+2025-08-30,Australia,497.67
+2025-08-31,Australia,558.81
+2025-09-01,Australia,512.4
+2025-09-02,Australia,654.56
+2025-09-03,Australia,555.81
+2025-09-04,Australia,535.97
+2025-09-05,Australia,462.51
+2025-09-06,Australia,495.49
+2025-09-07,Australia,555.58
+2025-09-08,Australia,525.78
+2025-09-09,Australia,497.82
+2025-09-10,Australia,521.38
+2025-09-11,Australia,590.52
+2025-09-12,Australia,619.84
+2025-09-13,Australia,494.66
+2025-09-14,Australia,461.84
+2025-09-15,Australia,583.15
+2025-09-16,Australia,566.96
+2025-09-17,Australia,568.66
+2025-09-18,Australia,496.25
+2025-09-19,Australia,590.31
+2025-09-20,Australia,326.9
+2025-09-21,Australia,528.47
+2025-09-22,Australia,502.44
+2025-09-23,Australia,553.15
+2025-09-24,Australia,714.61
+2025-09-25,Australia,511.44
+2025-09-26,Australia,462.83
+2025-09-27,Australia,462.09
+2025-09-28,Australia,505.69
+2025-09-29,Australia,503.51
+2025-09-30,Australia,471.82
+2025-10-01,Australia,532.42
+2025-10-02,Australia,645.84
+2025-10-03,Australia,509.07
+2025-10-04,Australia,495.64
+2025-10-05,Australia,467.62
+2025-10-06,Australia,490.86
+2025-10-07,Australia,700.86
+2025-10-08,Australia,582.72
+2025-10-09,Australia,532.05
+2025-10-10,Australia,573.39
+2025-10-11,Australia,431.49
+2025-10-12,Australia,450.66
+2025-10-13,Australia,536.74
+2025-10-14,Australia,587.01
+2025-10-15,Australia,618.8
+2025-10-16,Australia,707.94
+2025-10-17,Australia,531.12
+2025-10-18,Australia,340.29
+2025-10-19,Australia,508.51
+2025-10-20,Australia,543.24
+2025-10-21,Australia,595.49
+2025-10-22,Australia,623.77
+2025-10-23,Australia,569.62
+2025-10-24,Australia,512.61
+2025-10-25,Australia,516.77
+2025-10-26,Australia,462.68
+2025-10-27,Australia,484.89
+2025-10-28,Australia,817.13
+2025-10-29,Australia,560.76
+2025-10-30,Australia,585.91
+2025-10-31,Australia,428.9
+2025-11-01,Australia,494.76
+2025-11-02,Australia,445.62
+2025-11-03,Australia,525.53
+2025-11-04,Australia,684.73
+2025-11-05,Australia,658.02
+2025-11-06,Australia,628.03
+2025-11-07,Australia,418.14
+2025-11-08,Australia,605.13
+2025-11-09,Australia,437.15
+2025-11-10,Australia,667.86
+2025-11-11,Australia,694.74
+2025-11-12,Australia,677.53
+2025-11-13,Australia,536.99
+2025-11-14,Australia,550.44
+2025-11-15,Australia,476.42
+2025-11-16,Australia,521.45
+2025-11-17,Australia,557.8
+2025-11-18,Australia,476.47
+2025-11-19,Australia,732.95
+2025-11-20,Australia,604.27
+2025-11-21,Australia,519.35
+2025-11-22,Australia,480.55
+2025-11-23,Australia,553.1
+2025-11-24,Australia,524.01
+2025-11-25,Australia,469.72
+2025-11-26,Australia,691.89
+2025-11-27,Australia,662.08
+2025-11-28,Australia,549.83
+2025-11-29,Australia,453.89
+2025-11-30,Australia,547.71
+2025-12-01,Australia,494.51
+2025-12-02,Australia,577.2
+2025-12-03,Australia,613.72
+2025-12-04,Australia,701.89
+2025-12-05,Australia,551.07
+2025-12-06,Australia,509.51
+2025-12-07,Australia,684.44
+2025-12-08,Australia,639.79
+2025-12-09,Australia,701.06
+2025-12-10,Australia,659.61
+2025-12-11,Australia,605.61
+2025-12-12,Australia,434.99
+2025-12-13,Australia,615.24
+2025-12-14,Australia,598.08
+2025-12-15,Australia,614.92
+2025-12-16,Australia,678.36
+2025-12-17,Australia,769.16
+2025-12-18,Australia,543.3
+2025-12-19,Australia,561.11
+2025-12-20,Australia,487.45
+2025-12-21,Australia,704.75
+2025-12-22,Australia,711.18
+2025-12-23,Australia,519.63
+2025-12-24,Australia,592.28
+2025-12-25,Australia,673.13
+2025-12-26,Australia,583.33
+2025-12-27,Australia,486.13
+2025-12-28,Australia,734.06
+2025-12-29,Australia,683.72
+2025-12-30,Australia,764.47
+2025-12-31,Australia,679.52
+2023-01-01,India,404.99
+2023-01-02,India,393.84
+2023-01-03,India,437.55
+2023-01-04,India,498.15
+2023-01-05,India,352.89
+2023-01-06,India,472.55
+2023-01-07,India,378.75
+2023-01-08,India,440.3
+2023-01-09,India,368.03
+2023-01-10,India,412.37
+2023-01-11,India,408.88
+2023-01-12,India,462.47
+2023-01-13,India,409.08
+2023-01-14,India,358.16
+2023-01-15,India,342.98
+2023-01-16,India,366.61
+2023-01-17,India,471.62
+2023-01-18,India,458.81
+2023-01-19,India,421.37
+2023-01-20,India,492.03
+2023-01-21,India,383.93
+2023-01-22,India,459.99
+2023-01-23,India,413.55
+2023-01-24,India,498.96
+2023-01-25,India,493.17
+2023-01-26,India,373.45
+2023-01-27,India,496.45
+2023-01-28,India,389.51
+2023-01-29,India,443.98
+2023-01-30,India,410.25
+2023-01-31,India,484.86
+2023-02-01,India,453.83
+2023-02-02,India,549.35
+2023-02-03,India,448.36
+2023-02-04,India,421.47
+2023-02-05,India,483.08
+2023-02-06,India,523.36
+2023-02-07,India,550.29
+2023-02-08,India,427.96
+2023-02-09,India,446.54
+2023-02-10,India,387.06
+2023-02-11,India,446.82
+2023-02-12,India,431.39
+2023-02-13,India,389.58
+2023-02-14,India,501.06
+2023-02-15,India,430.65
+2023-02-16,India,492.19
+2023-02-17,India,358.46
+2023-02-18,India,444.08
+2023-02-19,India,448.94
+2023-02-20,India,583.66
+2023-02-21,India,573.52
+2023-02-22,India,505.62
+2023-02-23,India,552.04
+2023-02-24,India,377.7
+2023-02-25,India,374.62
+2023-02-26,India,452.87
+2023-02-27,India,356.74
+2023-02-28,India,525.18
+2023-03-01,India,473.58
+2023-03-02,India,515.33
+2023-03-03,India,400.08
+2023-03-04,India,450.55
+2023-03-05,India,441.69
+2023-03-06,India,568.88
+2023-03-07,India,533.96
+2023-03-08,India,495.29
+2023-03-09,India,499.37
+2023-03-10,India,389.42
+2023-03-11,India,454.19
+2023-03-12,India,476.51
+2023-03-13,India,637.38
+2023-03-14,India,498.27
+2023-03-15,India,532.8
+2023-03-16,India,483.19
+2023-03-17,India,480.09
+2023-03-18,India,456.54
+2023-03-19,India,445.56
+2023-03-20,India,559.88
+2023-03-21,India,502.11
+2023-03-22,India,619.79
+2023-03-23,India,556.15
+2023-03-24,India,470.36
+2023-03-25,India,422.49
+2023-03-26,India,582.19
+2023-03-27,India,449.06
+2023-03-28,India,564.37
+2023-03-29,India,506.6
+2023-03-30,India,637.01
+2023-03-31,India,523.2
+2023-04-01,India,404.79
+2023-04-02,India,480.19
+2023-04-03,India,514.79
+2023-04-04,India,512.46
+2023-04-05,India,608.78
+2023-04-06,India,550.21
+2023-04-07,India,485.93
+2023-04-08,India,439.04
+2023-04-09,India,476.27
+2023-04-10,India,513.47
+2023-04-11,India,550.43
+2023-04-12,India,515.14
+2023-04-13,India,632.36
+2023-04-14,India,413.75
+2023-04-15,India,463.51
+2023-04-16,India,434.94
+2023-04-17,India,604.34
+2023-04-18,India,486.43
+2023-04-19,India,507.76
+2023-04-20,India,463.26
+2023-04-21,India,490.47
+2023-04-22,India,367.13
+2023-04-23,India,424.93
+2023-04-24,India,368.76
+2023-04-25,India,559.11
+2023-04-26,India,521.25
+2023-04-27,India,428.7
+2023-04-28,India,531.06
+2023-04-29,India,368.67
+2023-04-30,India,491.24
+2023-05-01,India,452.72
+2023-05-02,India,643.96
+2023-05-03,India,600.58
+2023-05-04,India,455.72
+2023-05-05,India,415.25
+2023-05-06,India,465.68
+2023-05-07,India,430.98
+2023-05-08,India,480.49
+2023-05-09,India,617.58
+2023-05-10,India,497.32
+2023-05-11,India,519.58
+2023-05-12,India,515.41
+2023-05-13,India,471.91
+2023-05-14,India,432.34
+2023-05-15,India,468.84
+2023-05-16,India,419.74
+2023-05-17,India,472.25
+2023-05-18,India,527.96
+2023-05-19,India,449.87
+2023-05-20,India,429.21
+2023-05-21,India,490.14
+2023-05-22,India,411.66
+2023-05-23,India,509.29
+2023-05-24,India,546.36
+2023-05-25,India,459.82
+2023-05-26,India,529.28
+2023-05-27,India,465.72
+2023-05-28,India,445.07
+2023-05-29,India,575.66
+2023-05-30,India,424.06
+2023-05-31,India,526.43
+2023-06-01,India,517.02
+2023-06-02,India,396.41
+2023-06-03,India,428.81
+2023-06-04,India,367.53
+2023-06-05,India,505.31
+2023-06-06,India,573.92
+2023-06-07,India,535.84
+2023-06-08,India,379.18
+2023-06-09,India,387.45
+2023-06-10,India,434.92
+2023-06-11,India,418.07
+2023-06-12,India,310.67
+2023-06-13,India,575.63
+2023-06-14,India,518.65
+2023-06-15,India,432.3
+2023-06-16,India,482.34
+2023-06-17,India,367.81
+2023-06-18,India,375.97
+2023-06-19,India,470.49
+2023-06-20,India,597.32
+2023-06-21,India,598.92
+2023-06-22,India,491.21
+2023-06-23,India,446.63
+2023-06-24,India,430.46
+2023-06-25,India,341.67
+2023-06-26,India,477.05
+2023-06-27,India,440.51
+2023-06-28,India,510.76
+2023-06-29,India,449.48
+2023-06-30,India,440.19
+2023-07-01,India,391.18
+2023-07-02,India,249.18
+2023-07-03,India,443.73
+2023-07-04,India,510.35
+2023-07-05,India,508.35
+2023-07-06,India,447.63
+2023-07-07,India,487.45
+2023-07-08,India,392.39
+2023-07-09,India,407.42
+2023-07-10,India,479.35
+2023-07-11,India,484.83
+2023-07-12,India,422.14
+2023-07-13,India,314.35
+2023-07-14,India,376.4
+2023-07-15,India,404.73
+2023-07-16,India,363.45
+2023-07-17,India,457.8
+2023-07-18,India,463.68
+2023-07-19,India,535.6
+2023-07-20,India,420.28
+2023-07-21,India,413.47
+2023-07-22,India,385.75
+2023-07-23,India,439.25
+2023-07-24,India,325.7
+2023-07-25,India,422.21
+2023-07-26,India,501.33
+2023-07-27,India,506.68
+2023-07-28,India,395.12
+2023-07-29,India,344.26
+2023-07-30,India,398.35
+2023-07-31,India,443.81
+2023-08-01,India,419.54
+2023-08-02,India,464.29
+2023-08-03,India,478.97
+2023-08-04,India,462.58
+2023-08-05,India,381.55
+2023-08-06,India,360.52
+2023-08-07,India,392.2
+2023-08-08,India,459.54
+2023-08-09,India,432.7
+2023-08-10,India,421.67
+2023-08-11,India,323.55
+2023-08-12,India,398.01
+2023-08-13,India,304.38
+2023-08-14,India,368.11
+2023-08-15,India,428.68
+2023-08-16,India,534.89
+2023-08-17,India,385.18
+2023-08-18,India,335.66
+2023-08-19,India,316.7
+2023-08-20,India,416.43
+2023-08-21,India,253.4
+2023-08-22,India,367.3
+2023-08-23,India,565.04
+2023-08-24,India,428.43
+2023-08-25,India,312.05
+2023-08-26,India,332.87
+2023-08-27,India,345.51
+2023-08-28,India,415.91
+2023-08-29,India,503.32
+2023-08-30,India,439.96
+2023-08-31,India,369.71
+2023-09-01,India,389.24
+2023-09-02,India,303.09
+2023-09-03,India,296.97
+2023-09-04,India,294.7
+2023-09-05,India,331.47
+2023-09-06,India,371.47
+2023-09-07,India,336.24
+2023-09-08,India,365.67
+2023-09-09,India,280.74
+2023-09-10,India,209.37
+2023-09-11,India,324.22
+2023-09-12,India,382.12
+2023-09-13,India,383.26
+2023-09-14,India,459.89
+2023-09-15,India,324.43
+2023-09-16,India,360.47
+2023-09-17,India,333.6
+2023-09-18,India,366.91
+2023-09-19,India,362.77
+2023-09-20,India,408.65
+2023-09-21,India,351.92
+2023-09-22,India,356.17
+2023-09-23,India,315.85
+2023-09-24,India,295.73
+2023-09-25,India,411.85
+2023-09-26,India,423.17
+2023-09-27,India,388.99
+2023-09-28,India,394.0
+2023-09-29,India,345.46
+2023-09-30,India,291.29
+2023-10-01,India,336.59
+2023-10-02,India,341.0
+2023-10-03,India,357.47
+2023-10-04,India,331.72
+2023-10-05,India,371.5
+2023-10-06,India,373.81
+2023-10-07,India,299.05
+2023-10-08,India,436.4
+2023-10-09,India,409.37
+2023-10-10,India,468.52
+2023-10-11,India,453.6
+2023-10-12,India,477.21
+2023-10-13,India,318.88
+2023-10-14,India,227.48
+2023-10-15,India,319.34
+2023-10-16,India,397.77
+2023-10-17,India,415.74
+2023-10-18,India,431.33
+2023-10-19,India,456.25
+2023-10-20,India,371.67
+2023-10-21,India,363.33
+2023-10-22,India,302.37
+2023-10-23,India,327.19
+2023-10-24,India,492.71
+2023-10-25,India,427.37
+2023-10-26,India,368.64
+2023-10-27,India,332.86
+2023-10-28,India,309.55
+2023-10-29,India,315.83
+2023-10-30,India,322.95
+2023-10-31,India,343.08
+2023-11-01,India,418.18
+2023-11-02,India,375.45
+2023-11-03,India,413.52
+2023-11-04,India,352.79
+2023-11-05,India,361.73
+2023-11-06,India,353.22
+2023-11-07,India,419.05
+2023-11-08,India,454.17
+2023-11-09,India,446.38
+2023-11-10,India,367.14
+2023-11-11,India,391.71
+2023-11-12,India,357.19
+2023-11-13,India,432.43
+2023-11-14,India,407.64
+2023-11-15,India,347.04
+2023-11-16,India,432.39
+2023-11-17,India,411.47
+2023-11-18,India,378.03
+2023-11-19,India,382.4
+2023-11-20,India,385.98
+2023-11-21,India,399.16
+2023-11-22,India,482.64
+2023-11-23,India,449.55
+2023-11-24,India,360.51
+2023-11-25,India,409.26
+2023-11-26,India,332.42
+2023-11-27,India,382.79
+2023-11-28,India,540.36
+2023-11-29,India,510.94
+2023-11-30,India,418.45
+2023-12-01,India,408.87
+2023-12-02,India,376.24
+2023-12-03,India,255.01
+2023-12-04,India,375.28
+2023-12-05,India,459.31
+2023-12-06,India,453.23
+2023-12-07,India,460.74
+2023-12-08,India,459.38
+2023-12-09,India,363.53
+2023-12-10,India,339.94
+2023-12-11,India,447.95
+2023-12-12,India,454.66
+2023-12-13,India,475.81
+2023-12-14,India,442.23
+2023-12-15,India,525.8
+2023-12-16,India,283.15
+2023-12-17,India,380.24
+2023-12-18,India,441.45
+2023-12-19,India,439.31
+2023-12-20,India,550.37
+2023-12-21,India,515.3
+2023-12-22,India,422.05
+2023-12-23,India,383.89
+2023-12-24,India,403.11
+2023-12-25,India,446.77
+2023-12-26,India,491.95
+2023-12-27,India,497.41
+2023-12-28,India,495.53
+2023-12-29,India,474.15
+2023-12-30,India,346.45
+2023-12-31,India,365.77
+2024-01-01,India,366.49
+2024-01-02,India,561.97
+2024-01-03,India,537.26
+2024-01-04,India,522.82
+2024-01-05,India,369.19
+2024-01-06,India,505.71
+2024-01-07,India,397.52
+2024-01-08,India,484.41
+2024-01-09,India,574.51
+2024-01-10,India,470.64
+2024-01-11,India,471.41
+2024-01-12,India,465.83
+2024-01-13,India,572.29
+2024-01-14,India,454.6
+2024-01-15,India,579.35
+2024-01-16,India,610.08
+2024-01-17,India,570.08
+2024-01-18,India,454.61
+2024-01-19,India,525.51
+2024-01-20,India,357.31
+2024-01-21,India,534.56
+2024-01-22,India,508.26
+2024-01-23,India,371.36
+2024-01-24,India,534.94
+2024-01-25,India,568.2
+2024-01-26,India,462.55
+2024-01-27,India,482.92
+2024-01-28,India,411.05
+2024-01-29,India,427.17
+2024-01-30,India,550.87
+2024-01-31,India,571.13
+2024-02-01,India,514.91
+2024-02-02,India,557.0
+2024-02-03,India,407.19
+2024-02-04,India,484.12
+2024-02-05,India,520.45
+2024-02-06,India,460.37
+2024-02-07,India,487.85
+2024-02-08,India,548.05
+2024-02-09,India,611.84
+2024-02-10,India,493.67
+2024-02-11,India,376.51
+2024-02-12,India,329.19
+2024-02-13,India,626.51
+2024-02-14,India,582.6
+2024-02-15,India,632.59
+2024-02-16,India,449.34
+2024-02-17,India,488.76
+2024-02-18,India,531.37
+2024-02-19,India,504.8
+2024-02-20,India,554.81
+2024-02-21,India,600.11
+2024-02-22,India,601.41
+2024-02-23,India,508.87
+2024-02-24,India,531.34
+2024-02-25,India,462.02
+2024-02-26,India,454.56
+2024-02-27,India,733.13
+2024-02-28,India,562.18
+2024-02-29,India,532.89
+2024-03-01,India,512.07
+2024-03-02,India,485.46
+2024-03-03,India,472.02
+2024-03-04,India,545.93
+2024-03-05,India,596.44
+2024-03-06,India,625.74
+2024-03-07,India,414.53
+2024-03-08,India,639.28
+2024-03-09,India,477.88
+2024-03-10,India,534.71
+2024-03-11,India,460.98
+2024-03-12,India,570.67
+2024-03-13,India,568.49
+2024-03-14,India,685.91
+2024-03-15,India,488.95
+2024-03-16,India,535.01
+2024-03-17,India,464.43
+2024-03-18,India,526.2
+2024-03-19,India,591.21
+2024-03-20,India,718.5
+2024-03-21,India,453.77
+2024-03-22,India,445.62
+2024-03-23,India,378.0
+2024-03-24,India,440.44
+2024-03-25,India,504.85
+2024-03-26,India,493.55
+2024-03-27,India,570.34
+2024-03-28,India,446.88
+2024-03-29,India,466.36
+2024-03-30,India,566.38
+2024-03-31,India,532.84
+2024-04-01,India,573.63
+2024-04-02,India,539.93
+2024-04-03,India,511.36
+2024-04-04,India,509.85
+2024-04-05,India,529.42
+2024-04-06,India,547.42
+2024-04-07,India,563.88
+2024-04-08,India,603.94
+2024-04-09,India,559.73
+2024-04-10,India,628.87
+2024-04-11,India,567.71
+2024-04-12,India,519.09
+2024-04-13,India,616.47
+2024-04-14,India,400.77
+2024-04-15,India,544.87
+2024-04-16,India,702.16
+2024-04-17,India,515.67
+2024-04-18,India,543.59
+2024-04-19,India,496.84
+2024-04-20,India,480.67
+2024-04-21,India,409.55
+2024-04-22,India,598.55
+2024-04-23,India,659.46
+2024-04-24,India,661.13
+2024-04-25,India,525.19
+2024-04-26,India,533.45
+2024-04-27,India,438.35
+2024-04-28,India,483.71
+2024-04-29,India,699.0
+2024-04-30,India,613.94
+2024-05-01,India,530.95
+2024-05-02,India,595.18
+2024-05-03,India,439.28
+2024-05-04,India,417.66
+2024-05-05,India,437.58
+2024-05-06,India,521.76
+2024-05-07,India,669.79
+2024-05-08,India,656.65
+2024-05-09,India,613.81
+2024-05-10,India,451.14
+2024-05-11,India,451.98
+2024-05-12,India,511.5
+2024-05-13,India,504.64
+2024-05-14,India,576.16
+2024-05-15,India,639.92
+2024-05-16,India,547.56
+2024-05-17,India,528.0
+2024-05-18,India,569.4
+2024-05-19,India,479.63
+2024-05-20,India,615.82
+2024-05-21,India,628.56
+2024-05-22,India,494.68
+2024-05-23,India,489.78
+2024-05-24,India,456.81
+2024-05-25,India,423.5
+2024-05-26,India,478.09
+2024-05-27,India,571.56
+2024-05-28,India,668.56
+2024-05-29,India,614.02
+2024-05-30,India,526.76
+2024-05-31,India,375.34
+2024-06-01,India,469.03
+2024-06-02,India,477.71
+2024-06-03,India,535.89
+2024-06-04,India,716.92
+2024-06-05,India,669.86
+2024-06-06,India,599.52
+2024-06-07,India,435.65
+2024-06-08,India,429.52
+2024-06-09,India,463.25
+2024-06-10,India,467.84
+2024-06-11,India,596.66
+2024-06-12,India,597.91
+2024-06-13,India,468.33
+2024-06-14,India,553.68
+2024-06-15,India,455.36
+2024-06-16,India,364.92
+2024-06-17,India,503.7
+2024-06-18,India,571.59
+2024-06-19,India,628.9
+2024-06-20,India,507.6
+2024-06-21,India,522.63
+2024-06-22,India,451.57
+2024-06-23,India,380.69
+2024-06-24,India,412.99
+2024-06-25,India,615.76
+2024-06-26,India,631.95
+2024-06-27,India,539.2
+2024-06-28,India,550.13
+2024-06-29,India,488.19
+2024-06-30,India,479.76
+2024-07-01,India,434.57
+2024-07-02,India,642.78
+2024-07-03,India,576.83
+2024-07-04,India,485.44
+2024-07-05,India,420.66
+2024-07-06,India,437.89
+2024-07-07,India,347.54
+2024-07-08,India,518.51
+2024-07-09,India,462.04
+2024-07-10,India,554.9
+2024-07-11,India,467.73
+2024-07-12,India,434.07
+2024-07-13,India,378.58
+2024-07-14,India,417.87
+2024-07-15,India,575.2
+2024-07-16,India,596.43
+2024-07-17,India,542.93
+2024-07-18,India,487.63
+2024-07-19,India,483.98
+2024-07-20,India,463.56
+2024-07-21,India,376.15
+2024-07-22,India,455.43
+2024-07-23,India,391.8
+2024-07-24,India,579.45
+2024-07-25,India,598.48
+2024-07-26,India,435.1
+2024-07-27,India,298.26
+2024-07-28,India,439.68
+2024-07-29,India,402.02
+2024-07-30,India,452.76
+2024-07-31,India,538.67
+2024-08-01,India,485.01
+2024-08-02,India,398.17
+2024-08-03,India,362.32
+2024-08-04,India,408.3
+2024-08-05,India,420.98
+2024-08-06,India,418.75
+2024-08-07,India,472.41
+2024-08-08,India,481.14
+2024-08-09,India,406.65
+2024-08-10,India,320.64
+2024-08-11,India,442.25
+2024-08-12,India,292.19
+2024-08-13,India,449.52
+2024-08-14,India,447.9
+2024-08-15,India,462.85
+2024-08-16,India,436.41
+2024-08-17,India,431.4
+2024-08-18,India,355.89
+2024-08-19,India,458.72
+2024-08-20,India,478.79
+2024-08-21,India,378.83
+2024-08-22,India,550.36
+2024-08-23,India,333.43
+2024-08-24,India,393.57
+2024-08-25,India,401.8
+2024-08-26,India,436.8
+2024-08-27,India,434.28
+2024-08-28,India,517.38
+2024-08-29,India,359.71
+2024-08-30,India,394.99
+2024-08-31,India,345.24
+2024-09-01,India,348.6
+2024-09-02,India,439.64
+2024-09-03,India,515.77
+2024-09-04,India,446.59
+2024-09-05,India,479.18
+2024-09-06,India,396.64
+2024-09-07,India,327.55
+2024-09-08,India,364.42
+2024-09-09,India,399.66
+2024-09-10,India,415.13
+2024-09-11,India,485.93
+2024-09-12,India,447.17
+2024-09-13,India,316.81
+2024-09-14,India,292.23
+2024-09-15,India,392.81
+2024-09-16,India,371.87
+2024-09-17,India,466.94
+2024-09-18,India,503.02
+2024-09-19,India,366.96
+2024-09-20,India,323.93
+2024-09-21,India,436.13
+2024-09-22,India,388.31
+2024-09-23,India,390.41
+2024-09-24,India,399.21
+2024-09-25,India,430.97
+2024-09-26,India,370.63
+2024-09-27,India,430.94
+2024-09-28,India,329.16
+2024-09-29,India,421.48
+2024-09-30,India,391.5
+2024-10-01,India,393.66
+2024-10-02,India,436.2
+2024-10-03,India,296.78
+2024-10-04,India,384.86
+2024-10-05,India,356.55
+2024-10-06,India,410.76
+2024-10-07,India,319.33
+2024-10-08,India,514.84
+2024-10-09,India,507.27
+2024-10-10,India,500.76
+2024-10-11,India,390.15
+2024-10-12,India,410.67
+2024-10-13,India,309.73
+2024-10-14,India,451.12
+2024-10-15,India,412.99
+2024-10-16,India,373.12
+2024-10-17,India,379.67
+2024-10-18,India,396.25
+2024-10-19,India,332.86
+2024-10-20,India,396.81
+2024-10-21,India,328.58
+2024-10-22,India,342.41
+2024-10-23,India,547.75
+2024-10-24,India,491.86
+2024-10-25,India,350.1
+2024-10-26,India,373.66
+2024-10-27,India,431.36
+2024-10-28,India,446.35
+2024-10-29,India,474.06
+2024-10-30,India,539.27
+2024-10-31,India,410.43
+2024-11-01,India,407.76
+2024-11-02,India,378.44
+2024-11-03,India,377.32
+2024-11-04,India,411.3
+2024-11-05,India,477.22
+2024-11-06,India,486.27
+2024-11-07,India,399.72
+2024-11-08,India,452.76
+2024-11-09,India,340.52
+2024-11-10,India,386.47
+2024-11-11,India,423.55
+2024-11-12,India,502.29
+2024-11-13,India,367.73
+2024-11-14,India,515.54
+2024-11-15,India,386.63
+2024-11-16,India,450.65
+2024-11-17,India,381.36
+2024-11-18,India,445.13
+2024-11-19,India,604.0
+2024-11-20,India,486.35
+2024-11-21,India,545.92
+2024-11-22,India,431.53
+2024-11-23,India,421.33
+2024-11-24,India,416.59
+2024-11-25,India,503.84
+2024-11-26,India,460.51
+2024-11-27,India,453.34
+2024-11-28,India,448.48
+2024-11-29,India,444.28
+2024-11-30,India,399.41
+2024-12-01,India,458.41
+2024-12-02,India,540.89
+2024-12-03,India,453.12
+2024-12-04,India,479.51
+2024-12-05,India,411.26
+2024-12-06,India,558.66
+2024-12-07,India,435.2
+2024-12-08,India,457.2
+2024-12-09,India,401.7
+2024-12-10,India,525.29
+2024-12-11,India,571.21
+2024-12-12,India,493.31
+2024-12-13,India,519.32
+2024-12-14,India,549.18
+2024-12-15,India,392.39
+2024-12-16,India,430.09
+2024-12-17,India,481.37
+2024-12-18,India,657.59
+2024-12-19,India,586.24
+2024-12-20,India,463.44
+2024-12-21,India,442.27
+2024-12-22,India,409.01
+2024-12-23,India,555.73
+2024-12-24,India,525.97
+2024-12-25,India,547.07
+2024-12-26,India,572.68
+2024-12-27,India,471.62
+2024-12-28,India,438.27
+2024-12-29,India,464.99
+2024-12-30,India,563.29
+2024-12-31,India,675.86
+2025-01-01,India,617.45
+2025-01-02,India,597.77
+2025-01-03,India,481.08
+2025-01-04,India,421.54
+2025-01-05,India,511.56
+2025-01-06,India,535.97
+2025-01-07,India,477.96
+2025-01-08,India,567.24
+2025-01-09,India,552.43
+2025-01-10,India,473.49
+2025-01-11,India,555.18
+2025-01-12,India,513.23
+2025-01-13,India,625.77
+2025-01-14,India,608.15
+2025-01-15,India,609.8
+2025-01-16,India,506.45
+2025-01-17,India,516.45
+2025-01-18,India,482.62
+2025-01-19,India,414.66
+2025-01-20,India,513.5
+2025-01-21,India,579.01
+2025-01-22,India,647.59
+2025-01-23,India,615.11
+2025-01-24,India,489.95
+2025-01-25,India,519.73
+2025-01-26,India,495.35
+2025-01-27,India,367.45
+2025-01-28,India,579.0
+2025-01-29,India,711.05
+2025-01-30,India,474.59
+2025-01-31,India,544.47
+2025-02-01,India,597.22
+2025-02-02,India,469.19
+2025-02-03,India,571.42
+2025-02-04,India,528.47
+2025-02-05,India,766.67
+2025-02-06,India,599.62
+2025-02-07,India,550.16
+2025-02-08,India,593.92
+2025-02-09,India,567.3
+2025-02-10,India,520.3
+2025-02-11,India,587.93
+2025-02-12,India,691.22
+2025-02-13,India,569.83
+2025-02-14,India,414.92
+2025-02-15,India,515.98
+2025-02-16,India,439.23
+2025-02-17,India,705.22
+2025-02-18,India,661.17
+2025-02-19,India,590.56
+2025-02-20,India,572.87
+2025-02-21,India,436.53
+2025-02-22,India,457.37
+2025-02-23,India,607.82
+2025-02-24,India,759.37
+2025-02-25,India,713.57
+2025-02-26,India,664.05
+2025-02-27,India,600.7
+2025-02-28,India,506.18
+2025-03-01,India,665.42
+2025-03-02,India,536.01
+2025-03-03,India,760.07
+2025-03-04,India,775.12
+2025-03-05,India,537.29
+2025-03-06,India,589.43
+2025-03-07,India,531.63
+2025-03-08,India,534.02
+2025-03-09,India,550.06
+2025-03-10,India,832.35
+2025-03-11,India,583.82
+2025-03-12,India,704.36
+2025-03-13,India,694.25
+2025-03-14,India,582.98
+2025-03-15,India,550.93
+2025-03-16,India,488.55
+2025-03-17,India,624.9
+2025-03-18,India,716.99
+2025-03-19,India,717.61
+2025-03-20,India,695.42
+2025-03-21,India,686.42
+2025-03-22,India,608.67
+2025-03-23,India,566.71
+2025-03-24,India,533.25
+2025-03-25,India,630.24
+2025-03-26,India,675.64
+2025-03-27,India,673.74
+2025-03-28,India,555.67
+2025-03-29,India,487.68
+2025-03-30,India,483.59
+2025-03-31,India,499.26
+2025-04-01,India,662.04
+2025-04-02,India,573.14
+2025-04-03,India,576.85
+2025-04-04,India,562.85
+2025-04-05,India,462.15
+2025-04-06,India,590.62
+2025-04-07,India,678.75
+2025-04-08,India,636.91
+2025-04-09,India,659.75
+2025-04-10,India,698.02
+2025-04-11,India,540.13
+2025-04-12,India,498.5
+2025-04-13,India,645.54
+2025-04-14,India,688.84
+2025-04-15,India,730.12
+2025-04-16,India,772.35
+2025-04-17,India,499.18
+2025-04-18,India,685.18
+2025-04-19,India,574.59
+2025-04-20,India,631.14
+2025-04-21,India,649.62
+2025-04-22,India,682.58
+2025-04-23,India,669.62
+2025-04-24,India,680.5
+2025-04-25,India,564.87
+2025-04-26,India,603.07
+2025-04-27,India,453.43
+2025-04-28,India,577.35
+2025-04-29,India,840.36
+2025-04-30,India,636.69
+2025-05-01,India,629.18
+2025-05-02,India,521.26
+2025-05-03,India,564.34
+2025-05-04,India,506.95
+2025-05-05,India,599.27
+2025-05-06,India,737.81
+2025-05-07,India,625.66
+2025-05-08,India,703.18
+2025-05-09,India,635.06
+2025-05-10,India,605.76
+2025-05-11,India,560.31
+2025-05-12,India,843.34
+2025-05-13,India,747.06
+2025-05-14,India,702.51
+2025-05-15,India,569.01
+2025-05-16,India,565.32
+2025-05-17,India,622.97
+2025-05-18,India,656.75
+2025-05-19,India,706.84
+2025-05-20,India,717.27
+2025-05-21,India,567.5
+2025-05-22,India,664.91
+2025-05-23,India,480.79
+2025-05-24,India,431.5
+2025-05-25,India,553.43
+2025-05-26,India,629.72
+2025-05-27,India,716.92
+2025-05-28,India,698.48
+2025-05-29,India,659.08
+2025-05-30,India,491.24
+2025-05-31,India,511.27
+2025-06-01,India,434.34
+2025-06-02,India,443.48
+2025-06-03,India,693.82
+2025-06-04,India,590.55
+2025-06-05,India,673.96
+2025-06-06,India,621.37
+2025-06-07,India,471.79
+2025-06-08,India,558.76
+2025-06-09,India,528.87
+2025-06-10,India,487.97
+2025-06-11,India,647.97
+2025-06-12,India,566.02
+2025-06-13,India,510.71
+2025-06-14,India,619.75
+2025-06-15,India,418.93
+2025-06-16,India,590.41
+2025-06-17,India,542.31
+2025-06-18,India,695.6
+2025-06-19,India,610.32
+2025-06-20,India,553.6
+2025-06-21,India,436.14
+2025-06-22,India,457.21
+2025-06-23,India,615.74
+2025-06-24,India,732.86
+2025-06-25,India,651.01
+2025-06-26,India,515.9
+2025-06-27,India,540.62
+2025-06-28,India,623.14
+2025-06-29,India,499.92
+2025-06-30,India,638.78
+2025-07-01,India,540.1
+2025-07-02,India,600.56
+2025-07-03,India,609.06
+2025-07-04,India,533.63
+2025-07-05,India,429.6
+2025-07-06,India,437.11
+2025-07-07,India,595.91
+2025-07-08,India,664.12
+2025-07-09,India,699.0
+2025-07-10,India,675.93
+2025-07-11,India,507.28
+2025-07-12,India,446.37
+2025-07-13,India,551.4
+2025-07-14,India,566.77
+2025-07-15,India,502.3
+2025-07-16,India,507.91
+2025-07-17,India,576.71
+2025-07-18,India,478.85
+2025-07-19,India,453.0
+2025-07-20,India,524.89
+2025-07-21,India,558.33
+2025-07-22,India,647.21
+2025-07-23,India,436.62
+2025-07-24,India,550.04
+2025-07-25,India,519.61
+2025-07-26,India,363.91
+2025-07-27,India,420.12
+2025-07-28,India,451.16
+2025-07-29,India,548.76
+2025-07-30,India,666.29
+2025-07-31,India,650.66
+2025-08-01,India,424.52
+2025-08-02,India,464.71
+2025-08-03,India,477.38
+2025-08-04,India,515.3
+2025-08-05,India,562.91
+2025-08-06,India,567.1
+2025-08-07,India,618.14
+2025-08-08,India,523.11
+2025-08-09,India,374.66
+2025-08-10,India,481.41
+2025-08-11,India,535.57
+2025-08-12,India,547.83
+2025-08-13,India,610.8
+2025-08-14,India,516.74
+2025-08-15,India,465.19
+2025-08-16,India,428.33
+2025-08-17,India,327.6
+2025-08-18,India,471.42
+2025-08-19,India,477.88
+2025-08-20,India,454.05
+2025-08-21,India,583.25
+2025-08-22,India,474.52
+2025-08-23,India,414.48
+2025-08-24,India,397.18
+2025-08-25,India,485.94
+2025-08-26,India,573.29
+2025-08-27,India,470.41
+2025-08-28,India,490.73
+2025-08-29,India,487.66
+2025-08-30,India,315.3
+2025-08-31,India,417.9
+2025-09-01,India,439.76
+2025-09-02,India,498.24
+2025-09-03,India,485.26
+2025-09-04,India,493.66
+2025-09-05,India,537.85
+2025-09-06,India,390.72
+2025-09-07,India,431.25
+2025-09-08,India,569.18
+2025-09-09,India,468.65
+2025-09-10,India,623.3
+2025-09-11,India,481.91
+2025-09-12,India,526.21
+2025-09-13,India,439.78
+2025-09-14,India,428.94
+2025-09-15,India,452.57
+2025-09-16,India,461.27
+2025-09-17,India,513.46
+2025-09-18,India,530.54
+2025-09-19,India,430.65
+2025-09-20,India,386.34
+2025-09-21,India,399.56
+2025-09-22,India,508.58
+2025-09-23,India,570.01
+2025-09-24,India,466.75
+2025-09-25,India,439.47
+2025-09-26,India,450.06
+2025-09-27,India,474.47
+2025-09-28,India,468.1
+2025-09-29,India,385.94
+2025-09-30,India,481.11
+2025-10-01,India,450.82
+2025-10-02,India,462.79
+2025-10-03,India,513.94
+2025-10-04,India,333.06
+2025-10-05,India,332.25
+2025-10-06,India,410.04
+2025-10-07,India,515.51
+2025-10-08,India,547.17
+2025-10-09,India,505.19
+2025-10-10,India,493.9
+2025-10-11,India,318.17
+2025-10-12,India,473.63
+2025-10-13,India,440.75
+2025-10-14,India,545.4
+2025-10-15,India,431.19
+2025-10-16,India,483.66
+2025-10-17,India,448.43
+2025-10-18,India,463.15
+2025-10-19,India,338.47
+2025-10-20,India,463.62
+2025-10-21,India,440.11
+2025-10-22,India,548.92
+2025-10-23,India,533.76
+2025-10-24,India,508.7
+2025-10-25,India,384.77
+2025-10-26,India,469.74
+2025-10-27,India,543.64
+2025-10-28,India,411.15
+2025-10-29,India,562.5
+2025-10-30,India,551.41
+2025-10-31,India,432.63
+2025-11-01,India,356.23
+2025-11-02,India,477.14
+2025-11-03,India,405.82
+2025-11-04,India,508.58
+2025-11-05,India,529.37
+2025-11-06,India,545.31
+2025-11-07,India,419.46
+2025-11-08,India,388.73
+2025-11-09,India,440.89
+2025-11-10,India,540.26
+2025-11-11,India,673.73
+2025-11-12,India,443.32
+2025-11-13,India,530.46
+2025-11-14,India,401.56
+2025-11-15,India,484.05
+2025-11-16,India,393.87
+2025-11-17,India,451.42
+2025-11-18,India,500.69
+2025-11-19,India,546.74
+2025-11-20,India,541.44
+2025-11-21,India,498.35
+2025-11-22,India,439.75
+2025-11-23,India,380.67
+2025-11-24,India,545.15
+2025-11-25,India,546.58
+2025-11-26,India,642.01
+2025-11-27,India,487.15
+2025-11-28,India,388.66
+2025-11-29,India,447.79
+2025-11-30,India,534.88
+2025-12-01,India,522.35
+2025-12-02,India,548.87
+2025-12-03,India,515.94
+2025-12-04,India,659.23
+2025-12-05,India,431.32
+2025-12-06,India,419.89
+2025-12-07,India,505.94
+2025-12-08,India,407.54
+2025-12-09,India,663.43
+2025-12-10,India,633.73
+2025-12-11,India,617.29
+2025-12-12,India,537.44
+2025-12-13,India,461.69
+2025-12-14,India,422.93
+2025-12-15,India,527.76
+2025-12-16,India,520.19
+2025-12-17,India,638.88
+2025-12-18,India,625.74
+2025-12-19,India,607.2
+2025-12-20,India,503.61
+2025-12-21,India,551.52
+2025-12-22,India,530.1
+2025-12-23,India,568.7
+2025-12-24,India,653.34
+2025-12-25,India,557.15
+2025-12-26,India,545.27
+2025-12-27,India,430.83
+2025-12-28,India,454.59
+2025-12-29,India,605.82
+2025-12-30,India,683.52
+2025-12-31,India,558.12
